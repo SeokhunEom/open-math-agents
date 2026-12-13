@@ -1,0 +1,6 @@
+SigmaExtensionAll.lean b78068414f896758dc4256241ad6533eff9f4be176ac842cf849512186294596
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+70 axiom checks matched
+replaying SigmaExtensionAll
+kernel replay succeeded

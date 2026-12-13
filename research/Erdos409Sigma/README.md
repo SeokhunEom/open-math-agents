@@ -1,6 +1,10 @@
 # Moving prime powers in the σ(n) − 1 iteration
 
-These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. These files use an external dependency and have a separate local verification path.
+These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
+
+## Recurrence of finite cofactor words
+
+[The independent Mathlib proof](words/README.md) shows that a nonperiodic uniformly recurrent word extracted from good stretches of an R2.H2 counterexample must have disconnected extension graphs at unbounded lengths. It also gives finite tests on repeated blocks. This proof has [its own checker](words/check.py) for Lean 4.33.1 and 4.34.1. The other applications below share a separate verification bundle.
 
 ## Cubefree intervals for R2.H2
 
