@@ -1,0 +1,4 @@
+SHA256 b2cc0fe358c6c4f6f7760b9cddf34b18b51aa21bb49a7ab08dfab069ab9c8d16
+kernel replay OK
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SigmaTripleChild

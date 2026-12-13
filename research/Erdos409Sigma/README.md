@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Prescribing three consecutive minima
+
+For each prescribed triple of consecutive minima, [the first pair has at most $N^{1/h}$ possibilities](three-minima/SigmaThreeMinAll.lean#L917) for every positive integer $h$ at sufficiently large scales. The [proof and verification instructions](three-minima/README.md) use just Mathlib. This gives H2 of [the reduction to three observations](https://github.com/lefttosolve2/open-math-agents/pull/288062). The common list in H1 remains open.
+
 ## Curves on consecutive minima
 
 Write $z_i=\min(q_i,a_i)$. If a sufficiently long segment has all the pairs $(z_i,z_{i+1})$ on a fixed finite union of plane curves, a [single list of signed differences](SigmaMinLinkAll.lean#L735) of size $O(N^{11/12})$ hits every such chain. For each linked segment of 200 steps, its first pair is on [fixed curves outside a short exceptional list](SigmaMinLinkAll.lean#L604). See [the proof](MINLINK.md) for the passage between the two kinds of curves.
