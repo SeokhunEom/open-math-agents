@@ -27,5 +27,6 @@
  "SigmaPencilAll.lean": "eeec5bf433de2546268776c73e8e4d7470922ad22ace07236bf7f6cfd1e3e9a3",
  "SigmaRankOneAll.lean": "a484b00f2ea120c5bc3d4e4ce5f6178b83542a62f7fcc11783f3ab0981519de1",
  "SigmaFlatAll.lean": "96dabfb14d109bdcb9c6f250b182bb1755df027a153c59b0328b6c450b551148",
- "SigmaGraphAll.lean": "01aa5b1b2c8fcaecbb5ba713eb00709a295e0b8cd5f8275a607f0527167a19a5"
+ "SigmaGraphAll.lean": "01aa5b1b2c8fcaecbb5ba713eb00709a295e0b8cd5f8275a607f0527167a19a5",
+ "SigmaArcAll.lean": "6860dc065c7f544daede69fabf8e02aa97b875b3597180d5b5dcff6ee7f39c10"
 }
