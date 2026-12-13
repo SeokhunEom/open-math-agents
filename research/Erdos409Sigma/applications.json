@@ -30,5 +30,6 @@
  "SigmaGraphAll.lean": "01aa5b1b2c8fcaecbb5ba713eb00709a295e0b8cd5f8275a607f0527167a19a5",
  "SigmaArcAll.lean": "6860dc065c7f544daede69fabf8e02aa97b875b3597180d5b5dcff6ee7f39c10",
  "SigmaCurveAll.lean": "b84730aa7e8320da85c224045294fe64f2d53611f665745f5b437e48cfee8ac5",
- "SigmaStretchMinAll.lean": "1ed4bb89837ae4d5d9eba3d69eaa40aa3933b4fc96fc3fdee3681a25066a59c5"
+ "SigmaStretchMinAll.lean": "1ed4bb89837ae4d5d9eba3d69eaa40aa3933b4fc96fc3fdee3681a25066a59c5",
+ "SigmaMinLinkAll.lean": "17f5d73b7164f55b18da506a40884ca1976d3bbce1a3ba25c0cddf3bdf2a9f98"
 }
