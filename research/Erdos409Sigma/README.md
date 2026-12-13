@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Two affine relations between consecutive square bases
+
+[The two-step estimate](ratios/README.md) allows each pair of bases to have its own rational slope and translation, with integer coefficients bounded in absolute value by $B$. Under the middle entry conditions in R2.H2.R3, the first base satisfies $q_0\le 4608B^{11}$ or $q_0^2\le 96B^6(a_0+1)$. See [the bound](ratios/SigmaRatioAll.lean#L554) and the [standalone checker](ratios/check.py).
+
 ## Four offsets of moving square factors
 
 [The four-step bound](offsets/README.md) applies to the prime equations in the quintic boxes of R2.H2.R3. If all four offsets of the square bases have size at most $R$ and the first other factor is at most the cube of the first base, then the first base is at most $(6R)^{15}$. [Lean source](offsets/SigmaOffsetAll.lean#L707) and [standalone checker](offsets/check.py) use Mathlib alone.
