@@ -1,4 +1,4 @@
-"""Recheck the Vojta dependency and Erdős 409 application modules from source."""
+"""Recheck the Vojta and abc dependencies and Erdős 409 application modules from source."""
 import argparse
 import concurrent.futures as cf
 import functools
@@ -12,7 +12,7 @@ import sys
 import tempfile
 
 BASE = Path(__file__).resolve().parent
-APPLICATIONS = ["SigmaVojtaAll","SigmaVojtaContinuation","SigmaVojtaOrbit","SigmaUltralogAll","SigmaUltralogRecurrence"]
+APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll"]
 
 
 def run(cmd, cwd=BASE, env=None):
@@ -49,7 +49,7 @@ def main():
     check(BASE/'graph.json', meta['graph'])
 
     graph = json.loads((BASE/'graph.json').read_text())
-    require(len(graph) == 871, 'incomplete closure')
+    require(len(graph) == 916, 'incomplete closure')
     paths = {n: n.replace('.', '/') + '.lean' for n in graph}
     require(set(paths.values()) == set(meta['modules']), 'wrong file list')
     for f, hashes in meta['modules'].items():

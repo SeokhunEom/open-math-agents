@@ -2,6 +2,30 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. These files use an external dependency and have a separate local verification path.
 
+## Long intervals with exponent one
+
+[**SigmaFrequentBase.unrestricted**](SigmaFrequentBaseAll.lean#L1016) applies to **every** initial integer $n>1$. Write $x_0=n$, $x_{i+1}=\sigma(x_i)-1$. If no term is prime, then for each positive integer $B$ at least one of these alternatives holds.
+
+1. Infinitely many terms have no expression $c p^e$ with $1\le c\le B$, $p$ prime, $p\nmid c$ and $e\ge1$.
+2. For any $L,R,T$, there is a block of $L$ consecutive terms starting after $T$, each of the form $c p$ with $1<c\le B$ and $p>R$ prime coprime to $c$.
+
+The cofactors and primes may change at each step. There is no residue hypothesis. Moreover, [System.long](SigmaFrequentBaseAll.lean#L986) works with *any* fixed choice of representations along a strictly increasing tail. It gives arbitrarily late blocks on which every chosen exponent is one.
+
+Here are the two main steps.
+
+* Mark indices with $e_i\ge2$. If successive marks are at most $L$ apart, [System.cross](SigmaFrequentBaseAll.lean#L835) eventually forces equal prime bases across each gap with $e_i+e_j\ge5$. This uses the estimate for a shifted product of two powers. [System.three_twos](SigmaFrequentBaseAll.lean#L894) and [System.square_jump](SigmaFrequentBaseAll.lean#L913) exclude the remaining pattern in an infinite sequence of short gaps. Thus the prime at every sufficiently late mark is the same $q$.
+* [System.fixed_stop](SigmaFrequentBasePure.lean#L628) excludes bounded gaps for this fixed $q$ using only Mathlib. A finite residue of the marked term determines the next cofactor and exponent increment. To see why, compare two intervening paths at a modulus divisible by enough powers of $B!$ and $q$. The small cofactor at each simple step is visible modulo $B!$, and divisibility by $q^B$ detects the next mark. After normalization by the preceding power of $q$, the next marked value is a bounded integer determined by its residue. Repeated states force an arithmetic progression of exponents. A large prime in the first simple follower then divides a later follower by periodicity modulo that prime, in conflict with strict growth and bounded cofactors.
+
+The proof does not exclude an infinite sequence of simple terms with changing cofactors.
+
+## Constant square cofactors
+
+[**SigmaProper.barrier**](SigmaProperAll.lean#L911) concerns a block of $\sigma(c)$ terms with the same square cofactor $c>1$. Suppose all terms have the form $c p_i$ with $p_i>\sigma(c)$ prime and $p_i\equiv1\bmod 12$, and the exact iteration holds between adjacent terms. For an absolute $K$, every factorization $c=m p^e$ with $p$ prime, $e>0$, $p\nmid m$ must satisfy $p^e\le K m^{72}$. In particular this excludes long constant blocks with a disproportionately large prime power in the cofactor.
+
+The file also distinguishes exact iteration from modular simulation. With $s=\sigma(c)$, the relation $c p_{i+1}+1=s(p_i+1)$ can be satisfied modulo any prescribed sequence of positive integers, with arbitrarily large increasing primes $p_i\equiv1\bmod 12$, exactly when $\gcd(c,s-1)=1$, $c+1\equiv2s\bmod12$ and every prime dividing $s-c$ divides $s-1$. Satisfying those congruences alone does not produce an exact trajectory.
+
+The accompanying abc applications include [single-prime estimates](SigmaDominant.lean#L336), [bounds over intervals](SigmaStretchAll.lean#L725), [aperiodicity for square cofactors](SigmaPulseWords.lean#L860), [an orbit estimate](SigmaSquareOrbit.lean#L1389) and [the application of aperiodicity to R2.H2](SigmaPulseAll.lean#L1477).
+
 ## What the estimates give
 
 Let $y=\sigma(x)-1$ and let $W(x,y)$ be the product of the primes occurring exactly once in $y$ that do not divide $x$.
@@ -43,7 +67,7 @@ Call a tail recurrent when each of its finite prefixes occurs again later. There
 
 ## Reproduction
 
-The five files build in this order. The first three are the earlier public proofs of [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). The fourth file is [SigmaUltralogAll.lean](SigmaUltralogAll.lean). The fifth is [SigmaUltralogRecurrence.lean](SigmaUltralogRecurrence.lean), which depends on the first three.
+The checker compiles the thirteen files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
 
 Use Lean 4.34.1 at commit **5045d0056413266e57c625dcd7c365b10e377c52**, [Mathlib at d13f23b](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612) with its cache or build products, and the [OpenAI Math checkout at 0a7d702](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean). Pass the directory containing OAI and the actual Lean binary. The checker uses a temporary build directory.
 
@@ -52,4 +76,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 871 OAI modules from source, compiles the five application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the thirteen application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-intervals.log) records the complete check. The two older logs cover earlier subsets.

@@ -1,0 +1,3 @@
+'SigmaStretch.interval_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStretch.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStretch.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]

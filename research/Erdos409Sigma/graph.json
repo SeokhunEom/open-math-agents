@@ -27,17 +27,56 @@
   "Mathlib.Analysis.Convex.Cone.Extension",
   "Mathlib.Topology.UrysohnsLemma"
  ],
+ "OAI.NumberTheory.ABC.Assembly.Assemble": [
+  "OAI.NumberTheory.ABC.Assembly.Spec",
+  "OAI.NumberTheory.ABC.Assembly.Network",
+  "OAI.NumberTheory.ABC.Decoder.Spec",
+  "OAI.NumberTheory.ABC.Assembly.Split",
+  "OAI.NumberTheory.ABC.Assembly.Decode"
+ ],
+ "OAI.NumberTheory.ABC.Assembly.Decode": [
+  "OAI.NumberTheory.ABC.Assembly.Estimates",
+  "OAI.NumberTheory.ABC.Decoder.Spec"
+ ],
  "OAI.NumberTheory.ABC.Assembly.Estimates": [
   "OAI.NumberTheory.ABC.Assembly.Setup"
+ ],
+ "OAI.NumberTheory.ABC.Assembly.Network": [
+  "OAI.NumberTheory.ABC.Assembly.Estimates",
+  "OAI.NumberTheory.ABC.Transport.ExpansionSpec"
+ ],
+ "OAI.NumberTheory.ABC.Assembly.NetworkProof": [
+  "OAI.NumberTheory.ABC.Assembly.Network",
+  "OAI.NumberTheory.ABC.Transport.Shuttle",
+  "OAI.NumberTheory.ABC.Decoder.Group"
  ],
  "OAI.NumberTheory.ABC.Assembly.Plan": [
   "OAI.NumberTheory.ABC.Seed",
   "OAI.NumberTheory.ABC.ScaleBounds",
   "OAI.NumberTheory.ABC.Polar.Moments"
  ],
+ "OAI.NumberTheory.ABC.Assembly.Reduction": [
+  "OAI.NumberTheory.ABC.Assembly.Spec",
+  "OAI.NumberTheory.ABC.Assembly.Assemble",
+  "OAI.NumberTheory.ABC.Assembly.NetworkProof",
+  "OAI.NumberTheory.ABC.Polar",
+  "OAI.NumberTheory.ABC.Decoder.Main",
+  "OAI.NumberTheory.ABC.Transport.BoxMain",
+  "OAI.NumberTheory.ABC.Transport.ExpansionMain"
+ ],
  "OAI.NumberTheory.ABC.Assembly.Setup": [
   "OAI.NumberTheory.ABC.Assembly.Plan",
   "OAI.NumberTheory.ABC.ScalePower"
+ ],
+ "OAI.NumberTheory.ABC.Assembly.Spec": [
+  "OAI.NumberTheory.ABC.Obstruction",
+  "OAI.NumberTheory.ABC.Cost.Data"
+ ],
+ "OAI.NumberTheory.ABC.Assembly.Split": [
+  "OAI.NumberTheory.ABC.Assembly.Network",
+  "OAI.NumberTheory.ABC.Cost.TailSplit",
+  "OAI.NumberTheory.ABC.Transport.Good",
+  "OAI.NumberTheory.Transcendence.MatrixApprox.Factor"
  ],
  "OAI.NumberTheory.ABC.Basic": [
   "Mathlib.Data.Nat.PrimeFin",
@@ -128,6 +167,16 @@
  "OAI.NumberTheory.ABC.Cost.LogCard": [
   "Mathlib.Analysis.SpecialFunctions.Log.Basic"
  ],
+ "OAI.NumberTheory.ABC.Cost.Main": [
+  "OAI.NumberTheory.ABC.Cost.FinalAssembly",
+  "OAI.NumberTheory.ABC.HeightPrice.Close",
+  "OAI.NumberTheory.ABC.Cost.UpperRecovery",
+  "OAI.NumberTheory.ABC.Cost.StackBoundApply",
+  "OAI.NumberTheory.ABC.Cost.MarkedResult",
+  "OAI.NumberTheory.ABC.Cost.TailResult",
+  "OAI.NumberTheory.ABC.Cost.RestoreResult",
+  "OAI.NumberTheory.ABC.Cost.FocusResult"
+ ],
  "OAI.NumberTheory.ABC.Cost.MarkedResult": [
   "OAI.NumberTheory.ABC.Cost.MarkedSpec",
   "OAI.NumberTheory.ABC.Cost.MarkedTools",
@@ -157,6 +206,10 @@
  "OAI.NumberTheory.ABC.Cost.RestoreDecoder": [
   "OAI.NumberTheory.ABC.Cost.Tail",
   "OAI.NumberTheory.ABC.Decoder.Decode"
+ ],
+ "OAI.NumberTheory.ABC.Cost.RestoreResult": [
+  "OAI.NumberTheory.ABC.Cost.RestoreSpec",
+  "OAI.NumberTheory.ABC.Cost.RestoreTest"
  ],
  "OAI.NumberTheory.ABC.Cost.RestoreRoute": [
   "Mathlib.LinearAlgebra.Matrix.Kronecker",
@@ -340,6 +393,12 @@
   "OAI.NumberTheory.ABC.Decoder.PacketFrame",
   "OAI.NumberTheory.ABC.Witt.WeightsBasic"
  ],
+ "OAI.NumberTheory.ABC.Decoder.Main": [
+  "OAI.NumberTheory.ABC.Decoder.Spec",
+  "OAI.NumberTheory.ABC.Decoder.OrbitProof",
+  "OAI.NumberTheory.ABC.Decoder.PacketRealize",
+  "OAI.NumberTheory.ABC.Decoder.Robust"
+ ],
  "OAI.NumberTheory.ABC.Decoder.Orbit": [
   "OAI.NumberTheory.ABC.Decoder.SlotDefs",
   "OAI.NumberTheory.ABC.Witt.Defs",
@@ -350,6 +409,16 @@
   "OAI.NumberTheory.ABC.Decoder.Group",
   "OAI.NumberTheory.ABC.Decoder.SlotDefs",
   "OAI.NumberTheory.ABC.Witt.Basic"
+ ],
+ "OAI.NumberTheory.ABC.Decoder.OrbitProof": [
+  "OAI.NumberTheory.ABC.Decoder.Orbit",
+  "OAI.NumberTheory.ABC.Decoder.OrbitWeights",
+  "OAI.NumberTheory.ABC.Decoder.Parameter",
+  "Mathlib.RingTheory.MvPolynomial.Basic"
+ ],
+ "OAI.NumberTheory.ABC.Decoder.OrbitWeights": [
+  "OAI.NumberTheory.ABC.Decoder.OrbitNormal",
+  "OAI.NumberTheory.ABC.Witt.Ops"
  ],
  "OAI.NumberTheory.ABC.Decoder.Packet": [
   "Mathlib.Algebra.Field.ZMod",
@@ -376,6 +445,11 @@
  "OAI.NumberTheory.ABC.Decoder.PacketOption": [
   "Mathlib.Algebra.MvPolynomial.Equiv",
   "Mathlib.Algebra.Polynomial.Taylor"
+ ],
+ "OAI.NumberTheory.ABC.Decoder.PacketRealize": [
+  "OAI.NumberTheory.ABC.Decoder.PacketFrame",
+  "OAI.NumberTheory.ABC.Decoder.Count",
+  "OAI.NumberTheory.ABC.Decoder.PacketLine"
  ],
  "OAI.NumberTheory.ABC.Decoder.PacketStrong": [
   "OAI.NumberTheory.ABC.Decoder.Packet",
@@ -421,6 +495,11 @@
   "OAI.NumberTheory.ABC.Polar.Statement",
   "OAI.NumberTheory.ABC.Witt.Eval",
   "OAI.NumberTheory.ABC.Witt.WeightsSubst"
+ ],
+ "OAI.NumberTheory.ABC.FiniteObstruction": [
+  "OAI.NumberTheory.ABC.Obstruction",
+  "OAI.NumberTheory.ABC.Assembly.Reduction",
+  "OAI.NumberTheory.ABC.Cost.Main"
  ],
  "OAI.NumberTheory.ABC.HeightBounds": [
   "OAI.NumberTheory.Transcendence.Arith.Place.Budget",
@@ -490,6 +569,17 @@
  "OAI.NumberTheory.ABC.LogRootDiscriminant": [
   "Mathlib.NumberTheory.NumberField.Discriminant.Defs",
   "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+ ],
+ "OAI.NumberTheory.ABC.Main": [
+  "OAI.NumberTheory.ABC.Basic",
+  "OAI.NumberTheory.ABC.Rational.ProbesGrouping",
+  "OAI.NumberTheory.ABC.Rational.Reduction",
+  "OAI.NumberTheory.ABC.FiniteObstruction"
+ ],
+ "OAI.NumberTheory.ABC.Obstruction": [
+  "OAI.NumberTheory.ABC.Seed",
+  "OAI.NumberTheory.ABC.Probes",
+  "OAI.NumberTheory.ABC.Certificate"
  ],
  "OAI.NumberTheory.ABC.PlaceExtension": [
   "OAI.NumberTheory.Transcendence.Arith.Place.Value",
@@ -657,6 +747,19 @@
   "OAI.NumberTheory.ABC.Scale",
   "OAI.NumberTheory.Transcendence.Arith.Gauge.NF"
  ],
+ "OAI.NumberTheory.ABC.Rational.Agreement": [
+  "OAI.NumberTheory.ABC.Rational.Representatives",
+  "OAI.NumberTheory.ABC.Count.Pull",
+  "OAI.NumberTheory.ABC.Residual.Extract",
+  "OAI.NumberTheory.ABC.Residual.Substitute"
+ ],
+ "OAI.NumberTheory.ABC.Rational.Assembly": [
+  "OAI.NumberTheory.ABC.Rational.Selection",
+  "OAI.NumberTheory.ABC.Rational.Probe",
+  "OAI.NumberTheory.ABC.Rational.IntegerObstruction",
+  "OAI.NumberTheory.ABC.Rational.ResidualLemma",
+  "OAI.NumberTheory.ABC.Rational.Splitting"
+ ],
  "OAI.NumberTheory.ABC.Rational.Base": [
   "OAI.NumberTheory.ABC.Basic"
  ],
@@ -667,17 +770,43 @@
   "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm",
   "Mathlib.Analysis.SpecialFunctions.Log.Basic"
  ],
+ "OAI.NumberTheory.ABC.Rational.Deduction": [
+  "OAI.NumberTheory.ABC.Rational.ListAux"
+ ],
+ "OAI.NumberTheory.ABC.Rational.Directions": [
+  "Mathlib.LinearAlgebra.Matrix.Notation",
+  "Mathlib.Tactic.FinCases"
+ ],
  "OAI.NumberTheory.ABC.Rational.Form": [
   "OAI.NumberTheory.Transcendence.PolyAction.Defs",
   "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse",
   "Mathlib.Algebra.Order.Archimedean.Real.Basic",
   "Mathlib.Data.Fintype.Sigma"
  ],
+ "OAI.NumberTheory.ABC.Rational.IntegerObstruction": [
+  "OAI.NumberTheory.ABC.Rational.Saving",
+  "OAI.NumberTheory.ABC.Certificate",
+  "OAI.NumberTheory.ABC.Seed",
+  "Mathlib.Algebra.Field.ZMod"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ListAux": [
+  "OAI.NumberTheory.ABC.Rational.ListBound",
+  "OAI.NumberTheory.ABC.ScaleBounds"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ListBound": [
+  "OAI.NumberTheory.ABC.Rational.BaseBounds",
+  "OAI.NumberTheory.ABC.Scale"
+ ],
  "OAI.NumberTheory.ABC.Rational.Probe": [
   "OAI.NumberTheory.ABC.Rational.Base",
   "OAI.NumberTheory.ABC.Rational.Form",
   "OAI.NumberTheory.ABC.Rational.Saving",
   "Mathlib.Data.Fintype.Option"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ProbesArch": [
+  "OAI.NumberTheory.ABC.Rational.ProbesRecord",
+  "OAI.NumberTheory.ABC.Rational.ProbesBounds",
+  "Mathlib.Tactic.LinearCombination"
  ],
  "OAI.NumberTheory.ABC.Rational.ProbesBounds": [
   "OAI.NumberTheory.ABC.Rational.Form",
@@ -699,12 +828,123 @@
   "OAI.NumberTheory.ABC.Rational.ProbesBounds",
   "OAI.NumberTheory.Transcendence.PolyAction.Coords"
  ],
+ "OAI.NumberTheory.ABC.Rational.ProbesDivisor": [
+  "OAI.NumberTheory.ABC.Rational.ProbesBounds",
+  "OAI.NumberTheory.ABC.Rational.ProbesGrouping",
+  "OAI.NumberTheory.ABC.Residual.HassePower",
+  "Mathlib.Tactic.LinearCombination"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ProbesGrouping": [
+  "OAI.NumberTheory.ABC.Rational.Form",
+  "OAI.NumberTheory.ABC.Basic"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ProbesMain": [
+  "OAI.NumberTheory.ABC.Rational.Probe",
+  "OAI.NumberTheory.ABC.Rational.ProbesRecord",
+  "OAI.NumberTheory.ABC.Rational.ProbesArch",
+  "OAI.NumberTheory.ABC.Rational.ProbesDivisor",
+  "OAI.NumberTheory.ABC.Rational.ProbesDimensions",
+  "Mathlib.Tactic.LinearCombination",
+  "Mathlib.Algebra.BigOperators.Field"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ProbesRecord": [
+  "OAI.NumberTheory.ABC.Rational.ProbesCodes",
+  "OAI.NumberTheory.ABC.Rational.ProbesGrouping"
+ ],
+ "OAI.NumberTheory.ABC.Rational.Reduction": [
+  "OAI.NumberTheory.ABC.Rational.ListBound",
+  "OAI.NumberTheory.ABC.Obstruction",
+  "OAI.NumberTheory.ABC.Rational.Assembly",
+  "OAI.NumberTheory.ABC.Rational.Deduction",
+  "OAI.NumberTheory.ABC.Rational.Transfer",
+  "OAI.NumberTheory.ABC.Vanishing.Stability",
+  "OAI.NumberTheory.ABC.Vanishing.Target",
+  "OAI.NumberTheory.ABC.Count.Main",
+  "OAI.NumberTheory.ABC.Zero.Main",
+  "OAI.NumberTheory.ABC.Rational.ProbesMain",
+  "OAI.NumberTheory.ABC.Rational.Residual",
+  "OAI.NumberTheory.ABC.Rational.Split"
+ ],
+ "OAI.NumberTheory.ABC.Rational.Representatives": [
+  "OAI.NumberTheory.ABC.Rational.ResidualLemma",
+  "OAI.NumberTheory.ABC.Residual.Formal"
+ ],
+ "OAI.NumberTheory.ABC.Rational.Residual": [
+  "OAI.NumberTheory.ABC.Rational.ResidualLemma",
+  "OAI.NumberTheory.ABC.Count.PullBounds",
+  "OAI.NumberTheory.ABC.Rational.Agreement",
+  "OAI.NumberTheory.ABC.Rational.ResidualBounds",
+  "OAI.NumberTheory.ABC.Witt.Expand"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ResidualBounds": [
+  "OAI.NumberTheory.ABC.Rational.Representatives",
+  "OAI.NumberTheory.ABC.Residual.Budget",
+  "OAI.NumberTheory.ABC.Witt.Expand"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ResidualCondition": [
+  "OAI.NumberTheory.ABC.Rational.Form",
+  "OAI.NumberTheory.ABC.Witt.Defs"
+ ],
+ "OAI.NumberTheory.ABC.Rational.ResidualLemma": [
+  "OAI.NumberTheory.ABC.Rational.ResidualCondition",
+  "OAI.NumberTheory.ABC.Rational.Directions",
+  "OAI.NumberTheory.ABC.Vanishing.Statement"
+ ],
  "OAI.NumberTheory.ABC.Rational.Saving": [
   "Mathlib.Analysis.SpecialFunctions.Log.Basic",
   "Mathlib.Data.Matrix.Basic"
  ],
+ "OAI.NumberTheory.ABC.Rational.Selection": [
+  "OAI.NumberTheory.ABC.Rational.ListAux",
+  "OAI.NumberTheory.ABC.Vanishing.Statement",
+  "Mathlib.Combinatorics.Pigeonhole"
+ ],
+ "OAI.NumberTheory.ABC.Rational.Split": [
+  "OAI.NumberTheory.ABC.Rational.Splitting",
+  "OAI.NumberTheory.ABC.Split.Encode",
+  "OAI.NumberTheory.ABC.Split.Pairing",
+  "OAI.NumberTheory.ABC.Witt.JetInverse",
+  "OAI.NumberTheory.ABC.Residual.HassePower"
+ ],
+ "OAI.NumberTheory.ABC.Rational.Splitting": [
+  "OAI.NumberTheory.ABC.Rational.ResidualCondition",
+  "OAI.NumberTheory.ABC.Certificate"
+ ],
+ "OAI.NumberTheory.ABC.Rational.Transfer": [
+  "OAI.NumberTheory.ABC.Rational.IntegerObstruction",
+  "OAI.NumberTheory.ABC.Obstruction",
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.Basic",
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws",
+  "OAI.NumberTheory.Transcendence.Arith.Place.Value"
+ ],
+ "OAI.NumberTheory.ABC.Residual.Budget": [
+  "OAI.NumberTheory.ABC.Residual.Formal",
+  "OAI.NumberTheory.ABC.Count.Statement",
+  "OAI.NumberTheory.ABC.Residual.CutCost",
+  "OAI.NumberTheory.ABC.Witt.Bounds"
+ ],
+ "OAI.NumberTheory.ABC.Residual.CutCost": [
+  "OAI.NumberTheory.ABC.Residual.Formal",
+  "OAI.NumberTheory.ABC.Witt.WeightsBasic",
+  "Mathlib.Tactic.Ring"
+ ],
+ "OAI.NumberTheory.ABC.Residual.Extract": [
+  "OAI.NumberTheory.ABC.Residual.Formal",
+  "OAI.NumberTheory.ABC.Vanishing.Statement",
+  "OAI.NumberTheory.ABC.Witt.WeightsBasic"
+ ],
+ "OAI.NumberTheory.ABC.Residual.Formal": [
+  "OAI.NumberTheory.ABC.Witt.Defs",
+  "OAI.NumberTheory.ABC.Witt.AxisPowers",
+  "Mathlib.LinearAlgebra.Matrix.Notation"
+ ],
  "OAI.NumberTheory.ABC.Residual.HassePower": [
   "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse"
+ ],
+ "OAI.NumberTheory.ABC.Residual.Substitute": [
+  "OAI.NumberTheory.ABC.Residual.Formal",
+  "OAI.NumberTheory.ABC.Witt.WeightsSubst",
+  "OAI.NumberTheory.ABC.Witt.Eval"
  ],
  "OAI.NumberTheory.ABC.Scale": [
   "Mathlib.Analysis.SpecialFunctions.Log.Basic"
@@ -734,6 +974,10 @@
   "OAI.NumberTheory.ABC.Split.Displacement",
   "OAI.NumberTheory.ABC.Residual.HassePower",
   "Mathlib.RingTheory.Congruence.Defs",
+  "OAI.NumberTheory.ABC.Split.Factor"
+ ],
+ "OAI.NumberTheory.ABC.Split.Encode": [
+  "OAI.NumberTheory.ABC.Split.Displacement",
   "OAI.NumberTheory.ABC.Split.Factor"
  ],
  "OAI.NumberTheory.ABC.Split.Factor": [
@@ -901,6 +1145,12 @@
  "OAI.NumberTheory.ABC.Vanishing.Statement": [
   "OAI.NumberTheory.ABC.Count.Statement",
   "Mathlib.FieldTheory.Perfect"
+ ],
+ "OAI.NumberTheory.ABC.Vanishing.Target": [
+  "OAI.NumberTheory.ABC.Vanishing.Statement",
+  "OAI.NumberTheory.ABC.Zero.Statement",
+  "OAI.NumberTheory.ABC.Vanishing.Bounds",
+  "OAI.NumberTheory.ABC.Witt.Bounds"
  ],
  "OAI.NumberTheory.ABC.Witt.AxisPowers": [
   "OAI.NumberTheory.ABC.Witt.Weight",

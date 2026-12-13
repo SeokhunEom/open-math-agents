@@ -33,17 +33,45 @@
    "git_blob": "4307b014e3f53a290935048529c0299a94799b7d",
    "4.34.1": "18c9803c792e6d73c7484e9a7a83b5d394737d04762bf7f51164e4107c34bffc"
   },
+  "OAI/NumberTheory/ABC/Assembly/Assemble.lean": {
+   "git_blob": "8db0c23fbe6431b6f73e82ba352287376f86a7f7",
+   "4.34.1": "bb0a018635fb3184931f6aa81fb65cc6d7e04869d1fe16a26f921f40c05ced3a"
+  },
+  "OAI/NumberTheory/ABC/Assembly/Decode.lean": {
+   "git_blob": "5fd99e059007950fd6f3adc88321e3b9ec9eae77",
+   "4.34.1": "35682d913ee69faa479b7c95da27ab6082f95c4d5a6f8cab00aec2b6c4e89dfe"
+  },
   "OAI/NumberTheory/ABC/Assembly/Estimates.lean": {
    "git_blob": "3c594f9c642aae938d4b408240e5f68480301ae2",
    "4.34.1": "a404873777cc63103522c01999dda77d4945c2267ee535981f5be03ba8bcf8c9"
+  },
+  "OAI/NumberTheory/ABC/Assembly/Network.lean": {
+   "git_blob": "8ee803b1c949b38230880e200862b2933b735bbe",
+   "4.34.1": "7c307487cac90795c8b52ebd30d90d49af315604fccb3fdba34062c7b80b6c0b"
+  },
+  "OAI/NumberTheory/ABC/Assembly/NetworkProof.lean": {
+   "git_blob": "4e521e10550ef670debef3c2dc417c7ee6edd874",
+   "4.34.1": "b8a519c92f451e99a6dd6c7e6201bf8cf606b0ae87c0b845d72fb10de0e3dd99"
   },
   "OAI/NumberTheory/ABC/Assembly/Plan.lean": {
    "git_blob": "3b44053705357476bf3603bb6c47827e232b368d",
    "4.34.1": "5ca8f852dfaa450ce2ab7c65f1cac278aa8df3aaf62c3fcc3f052413dbcf1b8e"
   },
+  "OAI/NumberTheory/ABC/Assembly/Reduction.lean": {
+   "git_blob": "bc598c5c7d3f5a9d221272b68f74e5849945983f",
+   "4.34.1": "583937763ab94bc169c814f098b8699283dc3b1b324035b7156c99eeaaeada15"
+  },
   "OAI/NumberTheory/ABC/Assembly/Setup.lean": {
    "git_blob": "67c727a576ca6d6356b5dab651e27c381eb3cad9",
    "4.34.1": "e40e2ed8ce4163a5a88be0c638de10fbd127807d9dbdea498c661f71e11da36d"
+  },
+  "OAI/NumberTheory/ABC/Assembly/Spec.lean": {
+   "git_blob": "0b4dae4ff5246c1a64807cd6e531356c2e57d219",
+   "4.34.1": "3c4a5c1d2aa68ce05b5fd278ca7703d492c0cbd7ba0900197691c16142ea81a3"
+  },
+  "OAI/NumberTheory/ABC/Assembly/Split.lean": {
+   "git_blob": "93aaf96dae96fbb244b74e9a17ae9a6ec1456c67",
+   "4.34.1": "596f2b9bb62b104b76102e881594631656040b3b6cb59d2a90456797d7fc73bc"
   },
   "OAI/NumberTheory/ABC/Basic.lean": {
    "git_blob": "cf144e7d451f9ab5c3f776253006a5a6eb203803",
@@ -113,6 +141,10 @@
    "git_blob": "3eb19b2f4140c25dd6e6c955525c745c936ed207",
    "4.34.1": "90c808ec05c50eb3129d936338661350d00d79bf2d3aedd8414435cb7c744516"
   },
+  "OAI/NumberTheory/ABC/Cost/Main.lean": {
+   "git_blob": "c32e23b3b959fa01e8640c0cf01a3c8153e62978",
+   "4.34.1": "5266b1b1c810b6e035c7d2284b1e03e10f446ff955d43d40fe715b03a5209352"
+  },
   "OAI/NumberTheory/ABC/Cost/MarkedResult.lean": {
    "git_blob": "bd2627833d354c8dbee44ec25098911b2f5fea6d",
    "4.34.1": "3fc50e3cdf4769bd1b47adc0c6df10057ab1ce039004e09e7fe03a331bc944b7"
@@ -136,6 +168,10 @@
   "OAI/NumberTheory/ABC/Cost/RestoreDecoder.lean": {
    "git_blob": "13fc551f9806a587602c776aed92761e3620ffee",
    "4.34.1": "5be702809ebae29bdbf1a026e1550271a062a5561f65335206b5f903a3350e58"
+  },
+  "OAI/NumberTheory/ABC/Cost/RestoreResult.lean": {
+   "git_blob": "961ae740298b693f115688676bcf34be72f26d47",
+   "4.34.1": "8563fbae188e0a0f4948db28042d00cc2fe07ec5d58bf9f3714c3c68ddf4a2a2"
   },
   "OAI/NumberTheory/ABC/Cost/RestoreRoute.lean": {
    "git_blob": "9f7dfb7cdd29ef330b6ee9f323ba44b80e5c0195",
@@ -293,6 +329,10 @@
    "git_blob": "d088609703c738c1b1c9ebbadcf527d80338756c",
    "4.34.1": "bfcd8e20691c0b32422de4df652ef0af3a64a514666a0d02f7fba84ad4517358"
   },
+  "OAI/NumberTheory/ABC/Decoder/Main.lean": {
+   "git_blob": "be5f978c973c50701ae8ef8eb43fdf4129252308",
+   "4.34.1": "e76e7d0913b87de481dbd91e0a7615b69aacd42ea59271dc9d7db23c4b2c5d2f"
+  },
   "OAI/NumberTheory/ABC/Decoder/Orbit.lean": {
    "git_blob": "d24c73db5d9f3ac55e1e0adfe7be916867db9228",
    "4.34.1": "607afe9307e045266815dd7f395fe07d72ab20f8b86beab281f0aec3512880fc"
@@ -300,6 +340,14 @@
   "OAI/NumberTheory/ABC/Decoder/OrbitNormal.lean": {
    "git_blob": "dd7a8bb651444cfb00b46e30c96769a48227ee6b",
    "4.34.1": "9e380abbd622b30458ef70f88f1eb3f5689771c0bddb609e6d6255121f2c8518"
+  },
+  "OAI/NumberTheory/ABC/Decoder/OrbitProof.lean": {
+   "git_blob": "67ac902c871dae4609b5e560d74eca3cf13d0c49",
+   "4.34.1": "4e17d9464192550f2feb1bf69fd21b1446452cf8b4df4d564514822c0dad6743"
+  },
+  "OAI/NumberTheory/ABC/Decoder/OrbitWeights.lean": {
+   "git_blob": "c9388ec33f3d4d4346ee93190f39abc4162a9633",
+   "4.34.1": "201b7256857fd7c6672ce4305a4a18b268e9637160fff3408c2a9ab9b58a3006"
   },
   "OAI/NumberTheory/ABC/Decoder/Packet.lean": {
    "git_blob": "da6b931c9984a17f06040bd5e018afaffe0d3a95",
@@ -324,6 +372,10 @@
   "OAI/NumberTheory/ABC/Decoder/PacketOption.lean": {
    "git_blob": "debfd5d1c5e315bf59053b5a57de4b5f08267852",
    "4.34.1": "169f337b3a0e209e8ede93875744d4049ee6a4efe3ef824738d9641d2be95a92"
+  },
+  "OAI/NumberTheory/ABC/Decoder/PacketRealize.lean": {
+   "git_blob": "d31eb75066dd281da5d6d75656948f72f645d655",
+   "4.34.1": "4ebc09638a384740c49d12c48465315069eb1c6fda6500fb1b1ed90d250f65f9"
   },
   "OAI/NumberTheory/ABC/Decoder/PacketStrong.lean": {
    "git_blob": "8e5d27ebf12cb83486c7e6e860bb21161b869e09",
@@ -360,6 +412,10 @@
   "OAI/NumberTheory/ABC/Decoder/Transfer.lean": {
    "git_blob": "611ffc56eb2e52ecfd379857749d1ac26edb0b33",
    "4.34.1": "98a05abf9e07c27d7f161235a4de313de8ae3c359c98b07861a3c9765bbbe004"
+  },
+  "OAI/NumberTheory/ABC/FiniteObstruction.lean": {
+   "git_blob": "3a70238a5d8ed8ee447a1e39cbd4477ff030d2c3",
+   "4.34.1": "e454c3305d31493d35e60d2a99252ad49559160d4a2dd694b4e4dee5b79d9c6d"
   },
   "OAI/NumberTheory/ABC/HeightBounds.lean": {
    "git_blob": "7a9585b2134ed4bb019946d690d2fcac73402625",
@@ -404,6 +460,14 @@
   "OAI/NumberTheory/ABC/LogRootDiscriminant.lean": {
    "git_blob": "fe56b482bebf4444858b570b212d9637bce6103e",
    "4.34.1": "b0a80bcc5fb7ea4822a32ff41eda16afdd76f49dd39305a6e35d6194d2a0fcd1"
+  },
+  "OAI/NumberTheory/ABC/Main.lean": {
+   "git_blob": "fe9a60fa35e0bef290d18abef6be023a296c2cd2",
+   "4.34.1": "0a3ea6207427faa73d7a11b4b4a56e72d818c62336975290b7a1f26b3c25926b"
+  },
+  "OAI/NumberTheory/ABC/Obstruction.lean": {
+   "git_blob": "f366bb8f2a86a68b859afb7d4e2d6e182eb6c514",
+   "4.34.1": "8ee1f4c492003787da531177b39b920d2e23962d3f7cb21c038824bca75a025e"
   },
   "OAI/NumberTheory/ABC/PlaceExtension.lean": {
    "git_blob": "e85239f233516b3c46057b29728b120fbce7379e",
@@ -525,6 +589,14 @@
    "git_blob": "89843a819950ce9fa648680fc29635882307af83",
    "4.34.1": "89c7ca8f8c47e6881582f3ffe2c8906184c603987f11126e84b884a07fa37146"
   },
+  "OAI/NumberTheory/ABC/Rational/Agreement.lean": {
+   "git_blob": "2c87207d0b072f6b789915b5b74bf4962b632311",
+   "4.34.1": "87347131bf15e18248819a4120a9e93619cce2d2a4cb29fa8a92ce615cf783ca"
+  },
+  "OAI/NumberTheory/ABC/Rational/Assembly.lean": {
+   "git_blob": "868ac86e884141e73cd3318f7e99c9f762616f52",
+   "4.34.1": "df367a1629b3b9f6f503721bd96de231232260921155aec961835925c53196a9"
+  },
   "OAI/NumberTheory/ABC/Rational/Base.lean": {
    "git_blob": "d98cfaa4a941718a07dd247de18259bc15947116",
    "4.34.1": "77d0acd8eb54842fbe5195a14573e3178c3461eac17a756a9d67e0a284bafbb5"
@@ -537,13 +609,37 @@
    "git_blob": "bec8bb18bc503eea2e0d7d3c6216756227061c26",
    "4.34.1": "2b4f1d3ae732bc3dc21b962114d58a9a1cd4f5079528457cfefa862de9fa1ffd"
   },
+  "OAI/NumberTheory/ABC/Rational/Deduction.lean": {
+   "git_blob": "99f19c6708ec42e4b2d4e9fee50c0756cc67660e",
+   "4.34.1": "a2d80f0a42637b8472fbc3ebe4b91755aa9f236618e672a9f83b7c86840e9531"
+  },
+  "OAI/NumberTheory/ABC/Rational/Directions.lean": {
+   "git_blob": "5ad671fd0d4073a1915e1a33d83b578bc701f92e",
+   "4.34.1": "2c9a9fdb3aff767f512e571aedb0794aacfc6ce42dc67c33e1cceb1ec07f831f"
+  },
   "OAI/NumberTheory/ABC/Rational/Form.lean": {
    "git_blob": "a4ea1c3b1ee58da00a0623ba92d926f8b4839b92",
    "4.34.1": "5228db71dd695e603fec82acc6e356304ab56e624f034240863a4387038d6d00"
   },
+  "OAI/NumberTheory/ABC/Rational/IntegerObstruction.lean": {
+   "git_blob": "bab3cdac07107d6ae5134304ce97dbd4b7f221c8",
+   "4.34.1": "189e2adb23cd2af0bc38e64d98e10c80316d0cf1935f801343db09be32fd350e"
+  },
+  "OAI/NumberTheory/ABC/Rational/ListAux.lean": {
+   "git_blob": "1f1add331b454586e79396b81f0061395e456543",
+   "4.34.1": "7087297bf2a61f8d785c7807c511627831e42a732b0f121872a4540ecc133cd2"
+  },
+  "OAI/NumberTheory/ABC/Rational/ListBound.lean": {
+   "git_blob": "0bea0991adede23cf2cb26233a78a0c97badd44b",
+   "4.34.1": "a1c6bfa28984f29f2b0885e7938e637e27b6a396b11f3295a2134fabbba47ee5"
+  },
   "OAI/NumberTheory/ABC/Rational/Probe.lean": {
    "git_blob": "043371c66e6b2c5116dc73eb7ecc63128b51c8e4",
    "4.34.1": "0e45e78f2c1736b5fded3f8c443943034be834dd3f1e1e131c8dc71dcb75b1f6"
+  },
+  "OAI/NumberTheory/ABC/Rational/ProbesArch.lean": {
+   "git_blob": "cecca08f3be55e233989c5d5799da2ec44a1bb5e",
+   "4.34.1": "97292b51e526d40a84512ebc5d999fe8c8f398fa9b73db3384ab1e7b4e362feb"
   },
   "OAI/NumberTheory/ABC/Rational/ProbesBounds.lean": {
    "git_blob": "6fbd57483194e485a756c40a7f99fe7988d0be53",
@@ -561,13 +657,89 @@
    "git_blob": "524b7920d1fb09179fb9315e310b6cd41714fc9f",
    "4.34.1": "9a4aade9ad697c7ffb28e43139963889df2aa00ac34308f8e3740381f02e556b"
   },
+  "OAI/NumberTheory/ABC/Rational/ProbesDivisor.lean": {
+   "git_blob": "9007aa9c40e4d49341bf92061c6b9c89cf78744b",
+   "4.34.1": "e84c98f664877e5a760e22b89d157db73ff409211fb4bdd1b1b32475fecd1691"
+  },
+  "OAI/NumberTheory/ABC/Rational/ProbesGrouping.lean": {
+   "git_blob": "1907c9657f8f6a22047e4a40fee62ca1df24fce8",
+   "4.34.1": "5e395fbfdf1a959fdecea9052024f385a0df5e6d79960dd02461d36f910944e7"
+  },
+  "OAI/NumberTheory/ABC/Rational/ProbesMain.lean": {
+   "git_blob": "2ae557b5134b2e601733ade83618bd37a8369842",
+   "4.34.1": "7eb52b8dc83114029592b8ae0c060b2792e04ad40c05dde18a3ebedd87326ef1"
+  },
+  "OAI/NumberTheory/ABC/Rational/ProbesRecord.lean": {
+   "git_blob": "8dd12be7d827e45e5e1bd775e8d17113b491bb21",
+   "4.34.1": "128f0cd68ec3d7a07cdb56d30a2d0ba25acff40d544a54955c6a41b899bbc87f"
+  },
+  "OAI/NumberTheory/ABC/Rational/Reduction.lean": {
+   "git_blob": "88edc93c8efb170d9426d7b889d92a5241f7b43a",
+   "4.34.1": "ef22f8f3d8b7cac18351321178dd8a4f8b1b63fee43967bb292916c47950b320"
+  },
+  "OAI/NumberTheory/ABC/Rational/Representatives.lean": {
+   "git_blob": "fc72d777844c0887db23631c95d923f6075ac839",
+   "4.34.1": "efa7963b6ab98e606c83daf0c610e73ad058fcd17212caffd13c6ec258af5883"
+  },
+  "OAI/NumberTheory/ABC/Rational/Residual.lean": {
+   "git_blob": "58ec3c9d7ad61c3e65fa6fbcf3558989750a0054",
+   "4.34.1": "fec5d80a4658c3341ea8c2e894b973aa60f2f6ee64c55369f861d95151b3cf18"
+  },
+  "OAI/NumberTheory/ABC/Rational/ResidualBounds.lean": {
+   "git_blob": "8194566a11c4bbd42392f9a946dec1bdbc9c5c07",
+   "4.34.1": "4b268ea48e2466bb92554da2152a86787fb19d0512f2aeefe011e96e637ef92c"
+  },
+  "OAI/NumberTheory/ABC/Rational/ResidualCondition.lean": {
+   "git_blob": "9d59e8a593e68f1911a281da968eac292d1f0c41",
+   "4.34.1": "9ad2403c61fcad77c9f08e6eb7a82e6fd54e6d697c7e5fbdcf88ad43daaa4f8a"
+  },
+  "OAI/NumberTheory/ABC/Rational/ResidualLemma.lean": {
+   "git_blob": "cd67f333962f8722a5b98587ff87f807f33b31c1",
+   "4.34.1": "b30b73bd4b34a3167c53e4e45ba2dbae2725e145e7362ba1516bcecceeb14628"
+  },
   "OAI/NumberTheory/ABC/Rational/Saving.lean": {
    "git_blob": "d4fdb1ed82f699786a87b292bff87f3e34e3af36",
    "4.34.1": "d0d40332d2f7150c00576978c9f2f6ae42032d51a2fbf789873d11463b475208"
   },
+  "OAI/NumberTheory/ABC/Rational/Selection.lean": {
+   "git_blob": "f2a6896971ef7488dc4bfdd32755ef4e9ed7c7fb",
+   "4.34.1": "d4e3eea76eea2fec4494b04ee8e36942eed5d3cbaabb4215924a23d75eec9c66"
+  },
+  "OAI/NumberTheory/ABC/Rational/Split.lean": {
+   "git_blob": "b621689bdedf49103be916bb1da6799708da13a9",
+   "4.34.1": "b182593c2de26f7cedb5cd8d0dabab0c610db3cb046f71a1b4f48c81bdce6787"
+  },
+  "OAI/NumberTheory/ABC/Rational/Splitting.lean": {
+   "git_blob": "c42185f51b9788915fdeceabae1cafd422866365",
+   "4.34.1": "aa0c71b7bc2cd83b150be3f73a7e9f03558200d000fe8b766865870c7b5aa4a7"
+  },
+  "OAI/NumberTheory/ABC/Rational/Transfer.lean": {
+   "git_blob": "fa500163f79e258d9e5bccde6da03d75003d0291",
+   "4.34.1": "578ea7f4771b7a4da8d451cfce77373ec02918768f2a8d4986f50b87c605c790"
+  },
+  "OAI/NumberTheory/ABC/Residual/Budget.lean": {
+   "git_blob": "4b87c6e7260a549cf99afa2f7c1ad29ca5407ef1",
+   "4.34.1": "62a7f353f072545403c13d6327c9071019313fb8eb0b1a1bf56082a37bd81d64"
+  },
+  "OAI/NumberTheory/ABC/Residual/CutCost.lean": {
+   "git_blob": "33c9d95546297d5aa6439f4abd9273a35db584a8",
+   "4.34.1": "1a782209f30ccbe752a5479bab74852a45d92c4eebf39800cac7e5d62d9444ad"
+  },
+  "OAI/NumberTheory/ABC/Residual/Extract.lean": {
+   "git_blob": "a7d7b7e5f03c7b89647906bd70c58970790ff546",
+   "4.34.1": "3e66a82be5dee3cd0b66afe207c349ba109fca48b8ea50eda1c90b1321724dd0"
+  },
+  "OAI/NumberTheory/ABC/Residual/Formal.lean": {
+   "git_blob": "705576e2d09630f606a7eee429d579b10a24ab7c",
+   "4.34.1": "d8dcf26f31e8381ecd22eed7e2a50cc4302bd05bce123db00ceae52ac2a04449"
+  },
   "OAI/NumberTheory/ABC/Residual/HassePower.lean": {
    "git_blob": "8b49156e07c24113026f848121303a58049de02f",
    "4.34.1": "3c65991b28d7806525905cc7a918421da72866c75383d7b3329e7f7c4ab2fb3d"
+  },
+  "OAI/NumberTheory/ABC/Residual/Substitute.lean": {
+   "git_blob": "499d8df2fe283dbf27d4daa5cbf7c2004c6b1ba4",
+   "4.34.1": "bcc11d87a95fe30ac9021f96f1664d6d841a1f4be680b9a80a64ea000c23203f"
   },
   "OAI/NumberTheory/ABC/Scale.lean": {
    "git_blob": "aa2f4f8eac4b61e92f601b8ff2233eadd52e93a1",
@@ -600,6 +772,10 @@
   "OAI/NumberTheory/ABC/Split/DisplacementEncoding.lean": {
    "git_blob": "9eaa5d5dd4dd3995bbbc5edf2745e157b43849e8",
    "4.34.1": "ec756ca9b2b8d9a5216e52de02e9d46934423df4dfe351b904fbc1effcf2b0de"
+  },
+  "OAI/NumberTheory/ABC/Split/Encode.lean": {
+   "git_blob": "ab03397bb8dcb1d4c50b071a002a988f4f331713",
+   "4.34.1": "321899b721c167b2784a50de432248fa84d0d88fd701b7841a56c78a5733cd57"
   },
   "OAI/NumberTheory/ABC/Split/Factor.lean": {
    "git_blob": "b206bb270316330c56fc4c3ea86669e1e972b693",
@@ -732,6 +908,10 @@
   "OAI/NumberTheory/ABC/Vanishing/Statement.lean": {
    "git_blob": "f3115dd4e9724de52dd8cf694bceea5485bf8a32",
    "4.34.1": "48bd9fee3e9f2b8144ff4e70222c50d9ecb0979d67db4d42fb1e42ce235fcabb"
+  },
+  "OAI/NumberTheory/ABC/Vanishing/Target.lean": {
+   "git_blob": "1258ebd1f5d3889144c4c1f1f85e4e7ad998cfa6",
+   "4.34.1": "a8657953280a7d26cac58c54cea5a67f1a9db5eea5b34813884cced34562deda"
   },
   "OAI/NumberTheory/ABC/Witt/AxisPowers.lean": {
    "git_blob": "f50f43fee7f960a154d3aa45279c067e7512296c",
@@ -3494,5 +3674,5 @@
    "4.34.1": "f6b46851474bf4eff457a7f340fb64a4248fc6821b3bc4e93325f95828ddf87d"
   }
  },
- "graph": "213b7b8f20be8ee673dbc8108f1547843aa7f9f44b65b9c0cca890a36ec1ef3d"
+ "graph": "9d152764a48833f35a2f5121827e3d358e64765a53502cfc5cf40ea8e34869fb"
 }

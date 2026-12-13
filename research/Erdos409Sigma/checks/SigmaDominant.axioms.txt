@@ -1,0 +1,3 @@
+'SigmaDominant.dominant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDominant.repeated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDominant.fresh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
