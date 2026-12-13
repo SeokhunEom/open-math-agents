@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Four offsets of moving square factors
+
+[The four-step bound](offsets/README.md) applies to the prime equations in the quintic boxes of R2.H2.R3. If all four offsets of the square bases have size at most $R$ and the first other factor is at most the cube of the first base, then the first base is at most $(6R)^{15}$. [Lean source](offsets/SigmaOffsetAll.lean#L707) and [standalone checker](offsets/check.py) use Mathlib alone.
+
 ## Recurrence of finite cofactor words
 
 [The independent Mathlib proof](words/README.md) shows that a nonperiodic uniformly recurrent word extracted from good stretches of an R2.H2 counterexample must have disconnected extension graphs at unbounded lengths. It also gives finite tests on repeated blocks. This proof has [its own checker](words/check.py) for Lean 4.33.1 and 4.34.1. The other applications below share a separate verification bundle.
