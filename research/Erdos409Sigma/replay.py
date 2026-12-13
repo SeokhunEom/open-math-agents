@@ -12,7 +12,7 @@ import sys
 import tempfile
 
 BASE = Path(__file__).resolve().parent
-APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll", "SigmaUltralogCatalogAll", "SigmaRatioAll", "SigmaCubicsAll", "SigmaRankAll", "SigmaExtensionAll", "SigmaPeriodAll", "SigmaSumAll", "SigmaBlocksAll"]
+APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll", "SigmaUltralogCatalogAll", "SigmaRatioAll", "SigmaCubicsAll", "SigmaRankAll", "SigmaExtensionAll", "SigmaPeriodAll", "SigmaSumAll", "SigmaBlocksAll", "SigmaLinearAll"]
 
 
 def application_path(name):
