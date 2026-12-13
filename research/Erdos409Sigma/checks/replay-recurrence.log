@@ -1,0 +1,176 @@
+Source hashes checked for 871 modules, Lean 4.34.1
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release) d13f23b723b8a846827a245b89c10fc7d3f11612
+Built 50/871
+Built 100/871
+Built 150/871
+Built 200/871
+Built 250/871
+Built 300/871
+Built 350/871
+Built 400/871
+Built 450/871
+Built 500/871
+Built 550/871
+Built 600/871
+Built 650/871
+Built 700/871
+Built 750/871
+Built 800/871
+Built 850/871
+Built 871/871
+a8745d229069ccb0286fcd8a350aa55af8dcdda2331901986571cb20a8e0079c
+SigmaVojtaAll.lean
+'SigmaVojta.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Frame.jac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Frame.logdet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.cheap_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.ord.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.ord.nonunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.local_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.local_default' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Pair.finite_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Pair.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.losses_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.uniform_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.link_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Half.finish' depends on axioms: [propext, Quot.sound]
+'SigmaVojta.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+350e1024921ffbff8fec9445a199bd09b945e07c5f779bd18109ea45f21d73b5
+SigmaVojtaContinuation.lean
+'SigmaVojta.Shift.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.cert_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.Data.local_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.Data.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.bad_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.Arc.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.Arc.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.small_side' depends on axioms: [propext, Quot.sound]
+'SigmaVojta.Shift.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.all_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.odd_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Shift.pair_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Sparse.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Sparse.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Sparse.Powerful.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Sparse.square_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Sparse.high_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Sparse.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+8e9e5dd8ff5380326e444865552b5da1314f3639d65b7f7688f46949b97321a8
+SigmaVojtaOrbit.lean
+'SigmaPrimePell.repunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPrimePell.pure_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPrimePell.prime_at_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.strict_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.Chain.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.Row.powerful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.Row.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.Row.square' depends on axioms: [propext]
+'SigmaVojta.Orbit.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.first_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.Row.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.Orbit.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+80da2bfb15c32be49d0726f67184e646126df10e6d7e1e92f95fb89ca9e624fe
+SigmaUltralogAll.lean
+'SigmaUltralog.little_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.lift_little' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.little_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.sparse_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.sparse_of_little' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.fee_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.det_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.jac_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.single_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.bound_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.LogBasis.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.LogBasis.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.Model.mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.in_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.mon_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.mon_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.coprime_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.Coordinates.param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.Coordinates.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.Link.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.Link.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.cost_rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.makeModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.link_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.limit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.uniform_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.link_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.sigma_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.input_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.by_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+71e1fd9902247fe4ffa2db73d5f17bf6ed5d8f463a2411e64c2279cf5348d16e
+SigmaUltralogRecurrence.lean
+'SigmaRecurrent.Tail.divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrent.Tail.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.repeated_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.no_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.labels_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.unrepeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.simple_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.c_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.e_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.r_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.r_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.r_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrent.Returns.with_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.impossible_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.forced_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.recur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Kernel replay OK: OAI, 871 module(s)
+Kernel replay OK: SigmaVojtaAll, 1 module(s)
+Kernel replay OK: SigmaVojtaContinuation, 1 module(s)
+Kernel replay OK: SigmaVojtaOrbit, 1 module(s)
+Kernel replay OK: SigmaUltralogAll, 1 module(s)
+Kernel replay OK: SigmaUltralogRecurrence, 1 module(s)

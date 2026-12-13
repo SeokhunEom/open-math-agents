@@ -2,5 +2,6 @@
  "SigmaVojtaAll.lean": "a8745d229069ccb0286fcd8a350aa55af8dcdda2331901986571cb20a8e0079c",
  "SigmaVojtaContinuation.lean": "350e1024921ffbff8fec9445a199bd09b945e07c5f779bd18109ea45f21d73b5",
  "SigmaVojtaOrbit.lean": "8e9e5dd8ff5380326e444865552b5da1314f3639d65b7f7688f46949b97321a8",
- "SigmaUltralogAll.lean": "80da2bfb15c32be49d0726f67184e646126df10e6d7e1e92f95fb89ca9e624fe"
+ "SigmaUltralogAll.lean": "80da2bfb15c32be49d0726f67184e646126df10e6d7e1e92f95fb89ca9e624fe",
+ "SigmaUltralogRecurrence.lean": "71e1fd9902247fe4ffa2db73d5f17bf6ed5d8f463a2411e64c2279cf5348d16e"
 }

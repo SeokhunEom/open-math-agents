@@ -12,7 +12,7 @@ import sys
 import tempfile
 
 BASE = Path(__file__).resolve().parent
-APPLICATIONS = ["SigmaVojtaAll","SigmaVojtaContinuation","SigmaVojtaOrbit","SigmaUltralogAll"]
+APPLICATIONS = ["SigmaVojtaAll","SigmaVojtaContinuation","SigmaVojtaOrbit","SigmaUltralogAll","SigmaUltralogRecurrence"]
 
 
 def run(cmd, cwd=BASE, env=None):
