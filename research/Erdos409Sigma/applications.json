@@ -12,5 +12,6 @@
  "SigmaSquareOrbit.lean": "0fb8a66c813fc75344b5eb66b40c8823ca1e5c3888307c2c90f243457bebd04d",
  "SigmaPulseAll.lean": "5226b730187579b5a6dede1ae72bb2253d0be347796e1a959f9563c618518e02",
  "SigmaProperAll.lean": "ac1577cc0aa66821f0d30d0fa5a2897a598db207bcf297267551995ba243c1ac",
- "SigmaFrequentBaseWindows.lean": "e2e9e0b16f310c6c12dd1a1c57c8634bc23ec9804ba8e59ad5f9b77b202fbeef"
+ "SigmaFrequentBaseWindows.lean": "e2e9e0b16f310c6c12dd1a1c57c8634bc23ec9804ba8e59ad5f9b77b202fbeef",
+ "SigmaUltralogAffineAll.lean": "d2583810b3d97abf59d3e59525becb758e8a0ba35ca22219653c71a40953bd4b"
 }

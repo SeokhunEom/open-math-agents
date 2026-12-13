@@ -12,7 +12,7 @@ import sys
 import tempfile
 
 BASE = Path(__file__).resolve().parent
-APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows"]
+APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll"]
 
 
 def run(cmd, cwd=BASE, env=None):
@@ -135,7 +135,7 @@ def main():
             print(hashlib.sha256((src/f).read_bytes()).hexdigest(), f, output, sep='\n', flush=True)
             expected = (BASE/'checks'/(n+'.axioms.txt')).read_text()
             require('depends on axioms:' in output and output.strip() == expected.strip() and
-                    all(l.endswith((' depends on axioms: [propext, Classical.choice, Quot.sound]', ' depends on axioms: [propext, Quot.sound]', ' depends on axioms: [propext]'))
+                    all(l.endswith((' does not depend on any axioms',' depends on axioms: [propext, Classical.choice, Quot.sound]', ' depends on axioms: [propext, Quot.sound]', ' depends on axioms: [propext]'))
                         for l in output.splitlines() if l.strip()), f"axiom check for {n}")
         replay('OAI', set(graph))
         for n in APPLICATIONS:

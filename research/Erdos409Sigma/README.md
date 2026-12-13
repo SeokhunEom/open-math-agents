@@ -2,6 +2,26 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. These files use an external dependency and have a separate local verification path.
 
+## Prime squares of unrestricted size
+
+[**SigmaUltralog.rows_force**](SigmaUltralogAffineAll.lean#L1567) gives a finite list of polynomial constraints for the following part of the odd system. Fix $k>0$. Write $x_i=q_i^2p_i$ for $0\le i\le k+1$ with $p_i\equiv 1\bmod 3$. Through index $k$ the factors $p_i,q_i$ are distinct primes and $x_{i+1}+1=\sigma(x_i)$. Suppose
+
+$$x_i\le q_i^k\qquad(0\le i\le k).$$
+
+Then $p_0$ is a root of a polynomial in $X$ from a **finite family depending only on $k$**, after substituting $q_0,\ldots,q_{k-1}$ into the coefficients. The coefficients are rational polynomials in these $k$ parameters. The [specialized polynomial is nonzero](SigmaUltralogAffineAll.lean#L154). In particular $q_k$ does not appear in the coefficients. The case $k=3$ applies when $p_i\le q_i$ at each of four successive rows and the extra endpoint has the required residue and shape.
+
+More generally, for each $k$ and $t>0$, [rows_bound](SigmaUltralogAffineAll.lean#L1500) gives a finite family depending on $k,t$. Outside its exceptional set the estimate is
+
+$$\left(\prod_{i=0}^k q_i\right)^t\le 6^k x_0^{t+1}.$$
+
+Indeed $q_i^2+q_i+1$ cannot vanish modulo three because of the next row. Primality then gives $q_i=3$ or $q_i\equiv2\bmod3$. Thus the squares in the downstream product are coprime to $p_0$ and all slopes $q_i^2+q_i+1$. The proof includes repeated square roots and permits $q_i=3$.
+
+[**built_affine**](SigmaUltralogAffineAll.lean#L982) is the main input. Take $y=sx+c$ with $s>0$ and $x$ and the entries of a finite tuple $v$ in $[1,M]$. Build $s,c$ from the tuple, zero and one using bounded-depth addition, multiplication, exact nonnegative subtraction and exact division by a positive integer. If $w\mid y$ and $\gcd(w,sx)=1$, then outside a finite family of polynomial conditions on $x$ over $v$ we have
+
+$$w^t\le M\,\operatorname{rad}\left(wx\prod_j v_j\right)^t.$$
+
+The family depends only on tuple length, depth and $t>0$. If no finite family works, a diagonal ultraproduct makes $x$ transcendental over the parameters. All the constructed coefficients lie in the field they generate. Compare two logarithmic differential bases using the relative Jacobian inequality, replacing $x$ by $y$ at primes dividing $w$. This gains $\log w$ and charges each prime in the joint support once. [word_bound](SigmaUltralogAffineAll.lean#L1095) applies this to a whole interval by composing its affine equations. These estimates leave the exceptional algebraic families to analyze and do not cover all cofactor shapes in R2.H2.
+
 ## A uniform finite version
 
 [**SigmaFrequentBase.finite_orbit**](SigmaFrequentBaseWindows.lean#L993) strengthens the long-interval result. For any $B,L$ there is a **single** $K=K(B,L)>0$ that works for every $n>1$ whose trajectory avoids primes. Choose $R,a$ with $a\ge BR$. If each of the $K$ terms in $[a,a+K)$ has a representation $c p^e$ with $1\le c\le B$, $p$ prime, $p\nmid c$, $e\ge1$, then some $L$ consecutive terms of this block have representations $c p$ with $1<c\le B$, $p>R$ prime and $p\nmid c$. There is no condition on factorizations outside this finite interval.
@@ -66,14 +86,14 @@ The estimate does not force the size hypothesis along an arbitrary trajectory.
 Call a tail recurrent when each of its finite prefixes occurs again later. There is no bound on the delay. This includes nonperiodic words.
 
 * If the labels $(c_i,\mathbf{1}_{e_i\ge 2})$ form a recurrent tail, all its exponents are one. For each $i$ on that tail, $p_i$ divides $\sigma(c_j)$ for some $j\ge i$, so the cofactors are unbounded.
-* If just the $c_i$ form a recurrent tail, every finite prefix has arbitrarily late copies with all exponents one. All original cofactors are odd and both $p_i$ and $e_i$ are one modulo twelve. If the cofactors are bounded, exponents at least fourteen occur infinitely often.
+* If just the $c_i$ form a recurrent tail, every finite prefix has arbitrarily late copies with all exponents one. All original cofactors are odd and both $p_i$ and $e_i$ are one modulo twelve. If the cofactors are bounded, exponents at least fifteen occur infinitely often.
 * More precisely, for every $i$ in the second case, some $j,k\ge i$ satisfy $c_j=c_k$ and $x_{j+1}\equiv x_{k+1}\pmod{p_i}$ while $x_j\not\equiv x_k\pmod{p_i}$. If $p_i$ divides no later cofactor sum, this requires an index $h\ge i$ with $p_h\ne p_i$, $e_h\ge13$ and $\sigma(p_h^{e_h})\not\equiv p_h^{e_h}+1\pmod{p_i}$.
 
 [The finite-state argument](SigmaUltralogRecurrence.lean#L68) lifts recurrence through transitions that can be read backwards uniquely. This works even when the next state is not determined by the current state and label. [The bound on powerful visits](SigmaUltralogRecurrence.lean#L350) gives at most two such visits in sufficiently late copies of any fixed block. Applying it to a block containing three disjoint occurrences of a given prefix yields [a copy with all exponents one](SigmaUltralogRecurrence.lean#L371). This proof leaves nonrecurrent words and the indicated recurrent alternatives open.
 
 ## Reproduction
 
-The checker compiles the fourteen files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
+The checker compiles the fifteen files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
 
 Use Lean 4.34.1 at commit **5045d0056413266e57c625dcd7c365b10e377c52**, [Mathlib at d13f23b](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612) with its cache or build products, and the [OpenAI Math checkout at 0a7d702](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean). Pass the directory containing OAI and the actual Lean binary. The checker uses a temporary build directory.
 
@@ -82,4 +102,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the fourteen application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-windows.log) records the complete check. The three older logs cover earlier subsets.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the fifteen application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-affine.log) records the complete check. The four older logs cover earlier subsets.
