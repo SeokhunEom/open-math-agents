@@ -2,6 +2,14 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Separation of the two prime factors within a term
+
+[The new estimate](SigmaCubicsAll.lean#L1696) concerns the two factors **within** each $a_i q_i^2$. Suppose $q_i$ are prime, $q_1,a_1$ are odd, $3\nmid q_1$, and the two row equations hold. If for each $i=0,1,2$ there are integers $v,b$ between $1$ and $B$ such that $|v q_i-b a_i|\le B$, then $q_0\le(32B^2)^C$ for an absolute $C$. The choices of $v,b$ can vary with $i$. The $a_i$ must be positive, and they can be composite.
+
+In the [quintic boxes of R2.H2.R3](https://github.com/lefttosolve2/open-math-agents/pull/265550), [quintic_gap](SigmaCubicsAll.lean#L1765) therefore produces a single term where **all** these small rational multiples are separated. In particular, at least one of the three differences $|q_i-a_i|$ exceeds $B$ whenever $N\ge (32 B^2)^C$ and $B\ge1$.
+
+See the [argument](CUBICS.md) and the [reproduction instructions](#reproduction). This estimate uses the external relative Jacobian theorem. The exponent is existential. The chain problem for unrestricted ratios remains open.
+
 ## Two affine relations between consecutive square bases
 
 [The two-step estimate](ratios/README.md) allows each pair of bases to have its own rational slope and translation, with integer coefficients bounded in absolute value by $B$. Under the middle entry conditions in R2.H2.R3, the first base satisfies $q_0\le 4608B^{11}$ or $q_0^2\le 96B^6(a_0+1)$. See [the bound](ratios/SigmaRatioAll.lean#L554) and the [standalone checker](ratios/check.py).
@@ -129,7 +137,7 @@ Call a tail recurrent when each of its finite prefixes occurs again later. There
 
 ## Reproduction
 
-The checker compiles the sixteen files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
+The checker compiles the eighteen files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
 
 Use Lean 4.34.1 at commit **5045d0056413266e57c625dcd7c365b10e377c52**, [Mathlib at d13f23b](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612) with its cache or build products, and the [OpenAI Math checkout at 0a7d702](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean). Pass the directory containing OAI and the actual Lean binary. The checker uses a temporary build directory.
 
@@ -138,4 +146,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the sixteen application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-catalog.log) records the complete check. The five older logs cover earlier subsets.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the eighteen application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks) and [ratios](ratios/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-cubics.log) records the complete check. The six older logs cover earlier subsets.

@@ -12,7 +12,11 @@ import sys
 import tempfile
 
 BASE = Path(__file__).resolve().parent
-APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll", "SigmaUltralogCatalogAll"]
+APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll", "SigmaUltralogCatalogAll", "SigmaRatioAll", "SigmaCubicsAll"]
+
+
+def application_path(name):
+    return ("ratios/" if name == "SigmaRatioAll" else "") + name + ".lean"
 
 
 def run(cmd, cwd=BASE, env=None):
@@ -55,7 +59,7 @@ def main():
     for f, hashes in meta['modules'].items():
         check(a.oai_root/f, hashes['4.34.1'])
     applications = json.loads((BASE/'applications.json').read_text())
-    require({n+'.lean' for n in APPLICATIONS} == set(applications), 'wrong application list')
+    require({application_path(n) for n in APPLICATIONS} == set(applications), 'wrong application list')
     for f, digest in applications.items():
         check(BASE/f, digest)
     with tempfile.TemporaryDirectory(prefix='sigma-vojta-') as name:
@@ -130,10 +134,11 @@ def main():
 
         for n in APPLICATIONS:
             f = n + '.lean'
-            shutil.copyfile(BASE/f, src/f)
+            shutil.copyfile(BASE/application_path(n), src/f)
             output = run(args + ['-DrelaxedAutoImplicit=false', '-o', obj/(n+'.olean'), f], src, env)
             print(hashlib.sha256((src/f).read_bytes()).hexdigest(), f, output, sep='\n', flush=True)
-            expected = (BASE/'checks'/(n+'.axioms.txt')).read_text()
+            expected = ((BASE/'ratios'/'axioms.txt') if n == 'SigmaRatioAll' else
+                        (BASE/'checks'/(n+'.axioms.txt'))).read_text()
             require('depends on axioms:' in output and output.strip() == expected.strip() and
                     all(l.endswith((' does not depend on any axioms',' depends on axioms: [propext, Classical.choice, Quot.sound]', ' depends on axioms: [propext, Quot.sound]', ' depends on axioms: [propext]'))
                         for l in output.splitlines() if l.strip()), f"axiom check for {n}")
