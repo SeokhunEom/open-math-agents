@@ -2,6 +2,30 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. These files use an external dependency and have a separate local verification path.
 
+## Cubefree intervals for R2.H2
+
+[**SigmaUltralog.algebraic_blocks**](SigmaUltralogCatalogAll.lean#L953) uses the exact unitary-divisor hypothesis of R2.H2. Start at any time $j$ and denote the successive iterates there by $x_0,\ldots,x_k$. Suppose none is a square and no prime cube divides any of them. Up to index $k-1$ assume at most $d+1$ distinct prime factors at each step. Then
+
+$$u_i=x_i/\operatorname{rad}(x_i),\qquad x_i=u_i^2p_i,$$
+
+where $u_i$ is squarefree, $p_i$ is prime and coprime to $u_i$, and $p_i\equiv1\bmod3$. For every positive integer $a$ there is a finite list of polynomials depending only on $k,d,a$. Whenever
+
+$$\left(\prod_{i=0}^{k}u_i\right)^a\ge x_0^{a+1},$$
+
+one of those polynomials specializes to a nonzero polynomial with root $p_0$. The parameters are the primes of $u_i$ in increasing order and their squares for $0\le i< k$, with unused slots filled by ones. This does not require any primality assumptions on the $u_i$. The proof shows that no prime appearing in any $u_i$ divides any of the divisor sums $\sigma(u_j^2)$ on the interval. The theorem leaves both the exceptional families and the existence of such intervals open.
+
+### General cofactors and common divisors
+
+[**catalog_bound**](SigmaUltralogCatalogAll.lean#L503) applies to $x_i=c_i p_i$ through $x_k$, with $x_{i+1}+1=\sigma(x_i)$ for $i<k$. Here $c_i,p_i$ are positive. For $i<k$, $p_i$ must be prime and coprime to $c_i$, which has at most $d$ distinct prime factors with **arbitrary exponents**. Set
+
+$$D=\prod_{i=1}^k c_i,\qquad G=\gcd\left(D,p_0\prod_{i=0}^{k-1}\sigma(c_i)\right).$$
+
+For each positive integer $t$, outside a finite list of polynomial conditions as above,
+
+$$D^t\le x_k G^t \operatorname{rad}\left(p_0\prod_{i=0}^k c_i\right)^t.$$
+
+The parameters now list each distinct prime of $c_i$ with its full prime-power part, for $i<k$. The identity $(r-1)\sigma(r^e)=r\cdot r^e-1$ gives a formula of bounded depth even when $e$ is large. [word_reduced](SigmaUltralogCatalogAll.lean#L373) first cancels the common factors of the rational slope. When $c_i=u_i^2$, [catalog_square](SigmaUltralogCatalogAll.lean#L567) gives $(\prod u_i)^t\le x_k(Gx_0)^t$ outside the same type of exceptional set.
+
 ## Prime squares of unrestricted size
 
 [**SigmaUltralog.rows_force**](SigmaUltralogAffineAll.lean#L1567) gives a finite list of polynomial constraints for the following part of the odd system. Fix $k>0$. Write $x_i=q_i^2p_i$ for $0\le i\le k+1$ with $p_i\equiv 1\bmod 3$. Through index $k$ the factors $p_i,q_i$ are distinct primes and $x_{i+1}+1=\sigma(x_i)$. Suppose
@@ -86,14 +110,14 @@ The estimate does not force the size hypothesis along an arbitrary trajectory.
 Call a tail recurrent when each of its finite prefixes occurs again later. There is no bound on the delay. This includes nonperiodic words.
 
 * If the labels $(c_i,\mathbf{1}_{e_i\ge 2})$ form a recurrent tail, all its exponents are one. For each $i$ on that tail, $p_i$ divides $\sigma(c_j)$ for some $j\ge i$, so the cofactors are unbounded.
-* If just the $c_i$ form a recurrent tail, every finite prefix has arbitrarily late copies with all exponents one. All original cofactors are odd and both $p_i$ and $e_i$ are one modulo twelve. If the cofactors are bounded, exponents at least fifteen occur infinitely often.
+* If just the $c_i$ form a recurrent tail, every finite prefix has arbitrarily late copies with all exponents one. All original cofactors are odd and both $p_i$ and $e_i$ are one modulo twelve. If the cofactors are bounded, exponents at least sixteen occur infinitely often.
 * More precisely, for every $i$ in the second case, some $j,k\ge i$ satisfy $c_j=c_k$ and $x_{j+1}\equiv x_{k+1}\pmod{p_i}$ while $x_j\not\equiv x_k\pmod{p_i}$. If $p_i$ divides no later cofactor sum, this requires an index $h\ge i$ with $p_h\ne p_i$, $e_h\ge13$ and $\sigma(p_h^{e_h})\not\equiv p_h^{e_h}+1\pmod{p_i}$.
 
 [The finite-state argument](SigmaUltralogRecurrence.lean#L68) lifts recurrence through transitions that can be read backwards uniquely. This works even when the next state is not determined by the current state and label. [The bound on powerful visits](SigmaUltralogRecurrence.lean#L350) gives at most two such visits in sufficiently late copies of any fixed block. Applying it to a block containing three disjoint occurrences of a given prefix yields [a copy with all exponents one](SigmaUltralogRecurrence.lean#L371). This proof leaves nonrecurrent words and the indicated recurrent alternatives open.
 
 ## Reproduction
 
-The checker compiles the fifteen files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
+The checker compiles the sixteen files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
 
 Use Lean 4.34.1 at commit **5045d0056413266e57c625dcd7c365b10e377c52**, [Mathlib at d13f23b](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612) with its cache or build products, and the [OpenAI Math checkout at 0a7d702](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean). Pass the directory containing OAI and the actual Lean binary. The checker uses a temporary build directory.
 
@@ -102,4 +126,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the fifteen application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-affine.log) records the complete check. The four older logs cover earlier subsets.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the sixteen application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-catalog.log) records the complete check. The five older logs cover earlier subsets.
