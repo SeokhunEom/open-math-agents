@@ -1,0 +1,6 @@
+SigmaRankOneAll.lean a484b00f2ea120c5bc3d4e4ce5f6178b83542a62f7fcc11783f3ab0981519de1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+163 axiom checks matched
+replaying SigmaRankOneAll
+kernel replay succeeded
