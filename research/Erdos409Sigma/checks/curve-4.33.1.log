@@ -1,0 +1,6 @@
+SigmaCurveAll.lean b84730aa7e8320da85c224045294fe64f2d53611f665745f5b437e48cfee8ac5
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+153 axiom checks matched
+replaying SigmaCurveAll
+kernel replay succeeded
