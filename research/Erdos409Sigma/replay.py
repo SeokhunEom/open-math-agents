@@ -1,0 +1,146 @@
+"""Recheck the Vojta dependency and Erdős 409 application modules from source."""
+import argparse
+import concurrent.futures as cf
+import functools
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess as sp
+import sys
+import tempfile
+
+BASE = Path(__file__).resolve().parent
+APPLICATIONS = ["SigmaVojtaAll","SigmaVojtaContinuation","SigmaVojtaOrbit","SigmaUltralogAll"]
+
+
+def run(cmd, cwd=BASE, env=None):
+    p = sp.run([str(x) for x in cmd], cwd=cwd, env=env,
+               stdout=sp.PIPE, stderr=sp.STDOUT, text=True)
+    if p.returncode:
+        raise RuntimeError(f"{cmd} (exit {p.returncode})\n{p.stdout}")
+    return p.stdout
+
+
+def require(b, message):
+    if not b:
+        raise RuntimeError(message)
+
+
+def check(f, expected):
+    require(hashlib.sha256(f.read_bytes()).hexdigest() == expected,
+            f"hash mismatch for {f}")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--oai-root', type=Path, required=True, help='lean directory in the OpenAI Math checkout, containing OAI/')
+    ap.add_argument('--lean', type=Path, help='Path to an actual Lean binary, not a shim')
+    ap.add_argument('--mathlib', type=Path, help='path to the Mathlib checkout, required for compilation')
+    ap.add_argument('--packages', type=Path,
+                    help='defaults to the directory containing mathlib in the project or the packages directory of a standalone mathlib')
+    ap.add_argument('--jobs', type=int, default=4)
+    ap.add_argument('--sources-only', action='store_true')
+    a = ap.parse_args()
+    require(a.jobs > 0, 'jobs must be positive')
+    v = '4.34.1'
+    meta = json.loads((BASE/'sources.json').read_text())
+    check(BASE/'graph.json', meta['graph'])
+
+    graph = json.loads((BASE/'graph.json').read_text())
+    require(len(graph) == 871, 'incomplete closure')
+    paths = {n: n.replace('.', '/') + '.lean' for n in graph}
+    require(set(paths.values()) == set(meta['modules']), 'wrong file list')
+    for f, hashes in meta['modules'].items():
+        check(a.oai_root/f, hashes['4.34.1'])
+    applications = json.loads((BASE/'applications.json').read_text())
+    require({n+'.lean' for n in APPLICATIONS} == set(applications), 'wrong application list')
+    for f, digest in applications.items():
+        check(BASE/f, digest)
+    with tempfile.TemporaryDirectory(prefix='sigma-vojta-') as name:
+        root = Path(name).resolve()
+        src = root/'src'
+        obj = root/'obj'
+        obj.mkdir()
+        for f, hashes in meta['modules'].items():
+            (src/f).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(a.oai_root/f, src/f)
+            check(src/f, hashes[v])
+        print(f"Source hashes checked for {len(paths)} modules, Lean {v}", flush=True)
+        if a.sources_only:
+            return
+        require(a.lean and a.mathlib, 'specify --lean and --mathlib for compilation')
+        lean = a.lean.resolve()
+        version = run([lean, '--version']).strip()
+        require(meta['lean'][v] in version, f'unexpected toolchain {version}')
+        math = a.mathlib.resolve()
+        require(run(['git', 'rev-parse', 'HEAD'], math).strip() == meta['mathlib'][v],
+                'wrong Mathlib revision')
+        pkg = a.packages or (math.parent if math.parent.name == 'packages' else math/'.lake/packages')
+        mlib = math/'.lake/build/lib/lean'
+        require((mlib/'Mathlib.olean').exists(), 'build Mathlib or get its cache first')
+        libs = [obj, mlib] + [p/'.lake/build/lib/lean' for p in pkg.resolve().iterdir()
+                              if p.is_dir() and p.name != 'mathlib']
+        env = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str, libs)),
+                   LEAN_SYSROOT=str(lean.parent.parent), LEAN_NUM_THREADS="3",
+                   PATH=str(lean.parent) + os.pathsep + os.environ['PATH'])
+        print(version, meta['mathlib'][v], flush=True)
+        args = [lean, '-j2', '-DautoImplicit=false', '-DwarningAsError=true']
+        deps = {n: {d for d in targets if d in graph} for n, targets in graph.items()}
+        users = {n: set() for n in graph}
+        for n, targets in deps.items():
+            for d in targets:
+                users[d].add(n)
+
+        @functools.lru_cache(None)
+        def rank(n):
+            return 1 + max((rank(u) for u in users[n]), default=0)
+
+        def build(n):
+            f = Path(paths[n])
+            out = obj/f.with_suffix('.olean')
+            out.parent.mkdir(parents=True, exist_ok=True)
+            msg = run(args + ['-o', out, f], src, env)
+            if msg.strip():
+                print(n, msg, flush=True)
+
+        pending, done, active = set(graph), set(), {}
+        with cf.ThreadPoolExecutor(max_workers=a.jobs) as pool:
+            while pending or active:
+                for n in sorted((n for n in pending if deps[n] <= done),
+                                key=lambda n: (-rank(n), -len(users[n]), n)):
+                    if len(active) == a.jobs:
+                        break
+                    pending.remove(n)
+                    active[pool.submit(build, n)] = n
+                require(active, 'cyclic dependency')
+                batch, _ = cf.wait(active, return_when=cf.FIRST_COMPLETED)
+                for f in batch:
+                    f.result()
+                    done.add(active.pop(f))
+                    if len(done) % 50 == 0 or len(done) == len(graph):
+                        print(f"Built {len(done)}/{len(graph)}", flush=True)
+
+        def replay(name, expected):
+            lines = run([lean.parent/'leanchecker', '--verbose', name], src, env).splitlines()
+            actual = {l[len('replaying '):] for l in lines if l.startswith('replaying ')}
+            require(actual == expected, f"replay mismatch for {name}: {actual ^ expected}")
+            print(f"Kernel replay OK: {name}, {len(actual)} module(s)", flush=True)
+
+        for n in APPLICATIONS:
+            f = n + '.lean'
+            shutil.copyfile(BASE/f, src/f)
+            output = run(args + ['-DrelaxedAutoImplicit=false', '-o', obj/(n+'.olean'), f], src, env)
+            print(hashlib.sha256((src/f).read_bytes()).hexdigest(), f, output, sep='\n', flush=True)
+            expected = (BASE/'checks'/(n+'.axioms.txt')).read_text()
+            require('depends on axioms:' in output and output.strip() == expected.strip() and
+                    all(l.endswith((' depends on axioms: [propext, Classical.choice, Quot.sound]', ' depends on axioms: [propext, Quot.sound]', ' depends on axioms: [propext]'))
+                        for l in output.splitlines() if l.strip()), f"axiom check for {n}")
+        replay('OAI', set(graph))
+        for n in APPLICATIONS:
+            replay(n, {n})
+
+
+if __name__ == '__main__':
+    main()
