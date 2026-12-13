@@ -12,11 +12,11 @@ import sys
 import tempfile
 
 BASE = Path(__file__).resolve().parent
-APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll", "SigmaUltralogCatalogAll", "SigmaRatioAll", "SigmaCubicsAll", "SigmaRankAll"]
+APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll", "SigmaUltralogCatalogAll", "SigmaRatioAll", "SigmaCubicsAll", "SigmaRankAll", "SigmaExtensionAll", "SigmaPeriodAll"]
 
 
 def application_path(name):
-    return ("ratios/" if name == "SigmaRatioAll" else "") + name + ".lean"
+    return ("ratios/" if name == "SigmaRatioAll" else "words/" if name == "SigmaExtensionAll" else "") + name + ".lean"
 
 
 def run(cmd, cwd=BASE, env=None):
@@ -138,6 +138,7 @@ def main():
             output = run(args + ['-DrelaxedAutoImplicit=false', '-o', obj/(n+'.olean'), f], src, env)
             print(hashlib.sha256((src/f).read_bytes()).hexdigest(), f, output, sep='\n', flush=True)
             expected = ((BASE/'ratios'/'axioms.txt') if n == 'SigmaRatioAll' else
+                        (BASE/'words'/'axioms.txt') if n == 'SigmaExtensionAll' else
                         (BASE/'checks'/(n+'.axioms.txt'))).read_text()
             require('depends on axioms:' in output and output.strip() == expected.strip() and
                     all(l.endswith((' does not depend on any axioms',' depends on axioms: [propext, Classical.choice, Quot.sound]', ' depends on axioms: [propext, Quot.sound]', ' depends on axioms: [propext]'))

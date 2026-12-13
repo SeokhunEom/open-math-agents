@@ -2,6 +2,14 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Counting admissible periodic words
+
+Fix a bound $B$ on the cofactor in the [word problem](words/README.md). Let $P_B(M)$ count admissible infinite words starting at position zero with period at most $M$, letters between $2$ and $B$, and every letter coprime to the divisor sum of every letter. Then for every positive integer $r$,
+
+$$P_B(M)^r\le 2^M\quad\text{for all sufficiently large }M.$$
+
+The [counting theorem](SigmaPeriodAll.lean#L694) follows from [recognition](SigmaPeriodAll.lean#L576) by the set of letters and an arbitrarily small fixed fraction of the period bound. At large minimal periods, even the [different rotations](SigmaPeriodAll.lean#L603) must have distinct such prefixes. The [proof](PERIOD.md) uses classical abc from OpenAI Math. This controls the periodic alternatives in the word problem. It leaves the existence of an infinite orbit avoiding squarefree values open.
+
 ## Six entries or signed differences in a prime chain
 
 Fix $k$ and take $k+1$ transitions in the quintic boxes of [R2.H2.R3](https://github.com/lefttosolve2/open-math-agents/pull/265550) with $N\ge256$. The [polynomial theorem](SigmaRankAll.lean#L1945) gives one nonzero rational polynomial in six variables depending only on $k$. It vanishes on every six differences of elements of
@@ -147,7 +155,7 @@ Call a tail recurrent when each of its finite prefixes occurs again later. There
 
 ## Reproduction
 
-The checker compiles the nineteen files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
+The checker compiles the twenty-one files as separate modules in the order in [applications.json](applications.json). The first three contain the estimates for [three squared prime visits](SigmaVojtaAll.lean#L1136), [two visits of total exponent at least five](SigmaVojtaContinuation.lean#L1135) and [bounds on powerful visits](SigmaVojtaOrbit.lean#L1434). Each later proof imports its prerequisites explicitly. Some files are self-contained versions of the same argument. In particular, SigmaFrequentBasePure can be checked directly with Mathlib and its contents are included in SigmaFrequentBaseAll. Use the provided imports when working with these files separately.
 
 Use Lean 4.34.1 at commit **5045d0056413266e57c625dcd7c365b10e377c52**, [Mathlib at d13f23b](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612) with its cache or build products, and the [OpenAI Math checkout at 0a7d702](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean). Pass the directory containing OAI and the actual Lean binary. The checker uses a temporary build directory.
 
@@ -156,4 +164,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the nineteen application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks) and [ratios](ratios/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-rank.log) records the complete check. The seven older logs cover earlier subsets.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the twenty-one application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt) and [words](words/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-period.log) records the complete check. The eight older logs cover earlier subsets.

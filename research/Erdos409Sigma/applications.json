@@ -17,5 +17,7 @@
  "SigmaUltralogCatalogAll.lean": "7c0502c0cb914ecb58552d0000b5131406970ff551b96f5758309d201d1a1367",
  "ratios/SigmaRatioAll.lean": "85ddf2d0ee2289f0b1e27f81206d3bdaeb96aceee04f17cba39b3922277071d5",
  "SigmaCubicsAll.lean": "cded8d0d518328eb001f04bb2ff86fac9974a76ea3c71740504f0084f9393e18",
- "SigmaRankAll.lean": "1cc66fe5e3ee84a945b9c8b4a00fb0dfd0641b562fe07d62d16766253b016b89"
+ "SigmaRankAll.lean": "1cc66fe5e3ee84a945b9c8b4a00fb0dfd0641b562fe07d62d16766253b016b89",
+ "words/SigmaExtensionAll.lean": "b78068414f896758dc4256241ad6533eff9f4be176ac842cf849512186294596",
+ "SigmaPeriodAll.lean": "0036664b3d40b9affc503826b8130346c48497cff603539980e46262bc67ff7a"
 }
