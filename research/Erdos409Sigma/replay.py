@@ -12,11 +12,11 @@ import sys
 import tempfile
 
 BASE = Path(__file__).resolve().parent
-APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll", "SigmaUltralogCatalogAll", "SigmaRatioAll", "SigmaCubicsAll", "SigmaRankAll", "SigmaExtensionAll", "SigmaPeriodAll", "SigmaSumAll", "SigmaBlocksAll", "SigmaLinearAll", "SigmaShapeAll", "SigmaPencilAll", "SigmaRankOneAll", "SigmaFlatAll", "SigmaGraphAll", "SigmaArcAll", "SigmaCurveAll", "SigmaStretchMinAll", "SigmaMinLinkAll"]
+APPLICATIONS = ["SigmaVojtaAll", "SigmaVojtaContinuation", "SigmaVojtaOrbit", "SigmaUltralogAll", "SigmaUltralogRecurrence", "SigmaFrequentBasePure", "SigmaFrequentBaseAll", "SigmaDominant", "SigmaStretchAll", "SigmaPulseWords", "SigmaSquareOrbit", "SigmaPulseAll", "SigmaProperAll", "SigmaFrequentBaseWindows", "SigmaUltralogAffineAll", "SigmaUltralogCatalogAll", "SigmaRatioAll", "SigmaCubicsAll", "SigmaRankAll", "SigmaExtensionAll", "SigmaPeriodAll", "SigmaSumAll", "SigmaBlocksAll", "SigmaLinearAll", "SigmaShapeAll", "SigmaPencilAll", "SigmaRankOneAll", "SigmaFlatAll", "SigmaGraphAll", "SigmaArcAll", "SigmaCurveAll", "SigmaStretchMinAll", "SigmaMinLinkAll", "SigmaThreeMinAll", "SigmaProgressionAll", "SigmaPairTarget"]
 
 
 def application_path(name):
-    return ("ratios/" if name == "SigmaRatioAll" else "words/" if name == "SigmaExtensionAll" else "") + name + ".lean"
+    return ("three-minima/" if name == "SigmaThreeMinAll" else "ratios/" if name == "SigmaRatioAll" else "words/" if name == "SigmaExtensionAll" else "") + name + ".lean"
 
 
 def run(cmd, cwd=BASE, env=None):
@@ -137,7 +137,8 @@ def main():
             shutil.copyfile(BASE/application_path(n), src/f)
             output = run(args + ['-DrelaxedAutoImplicit=false', '-o', obj/(n+'.olean'), f], src, env)
             print(hashlib.sha256((src/f).read_bytes()).hexdigest(), f, output, sep='\n', flush=True)
-            expected = ((BASE/'ratios'/'axioms.txt') if n == 'SigmaRatioAll' else
+            expected = ((BASE/'three-minima'/'axioms.txt') if n == 'SigmaThreeMinAll' else
+                        (BASE/'ratios'/'axioms.txt') if n == 'SigmaRatioAll' else
                         (BASE/'words'/'axioms.txt') if n == 'SigmaExtensionAll' else
                         (BASE/'checks'/(n+'.axioms.txt'))).read_text()
             require('depends on axioms:' in output and output.strip() == expected.strip() and
