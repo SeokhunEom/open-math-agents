@@ -1,0 +1,8 @@
+'SigmaSharedBound.Frame.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharedBound.Frame.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharedBound.Display.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharedBound.Display.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharedBound.Display.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharedBound.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharedBound.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharedBound.count' depends on axioms: [propext, Classical.choice, Quot.sound]
