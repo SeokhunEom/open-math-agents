@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Plane equations depending on the scale
+
+For every fixed bound on the two degrees, the [moving plane curve theorem](SigmaAtlasAll.lean#L1194) gives a single length and a list of at most $N^{24/25}$ exact prime pairs for each equation at scale $N$. The equation can change with $N$ with no height bound. Every segment of that length on the equation hits the list before its last row. The [joint form](SigmaAtlasAll.lean#L1311) handles up to $N^{1/50}$ equations with one list of at most $N^{49/50}$ signed differences. [Proof and reproduction](ATLAS.md) include a sieve for fixed next prime factors and the [precise remaining concentration hypothesis](SigmaAtlasAll.lean#L1366).
+
 ## Moving quadratic and cubic graphs
 
 Take any fixed number of graphs from the nonlinear cases of [the moving curves result](SLAB.md). The coefficients can change with $N$. A [single list of at most $N^{24/25}$ exact prime pairs](SigmaTurningAll.lean#L1818) meets every sufficiently long segment on these graphs. Its length threshold is uniform in all coefficients. The [proof](TURNING.md) uses a strict increase of vertex values in degree four, a bounded displacement on returns in degree five, and gaps between primes. It needs only Mathlib and the two earlier integral point modules.
@@ -268,4 +272,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the forty-six application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-turning.log) records the complete check. The earlier logs cover smaller sets of applications.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the forty-seven application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-atlas.log) records the complete check. The earlier logs cover smaller sets of applications.
