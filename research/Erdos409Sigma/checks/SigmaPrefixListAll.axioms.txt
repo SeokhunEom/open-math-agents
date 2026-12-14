@@ -1,0 +1,8 @@
+'SigmaPrefixList.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPrefixList.starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPrefixList.relax' depends on axioms: [propext, Quot.sound]
+'SigmaPrefixList.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPrefixList.unite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPrefixList.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPrefixList.slice' depends on axioms: [propext, Quot.sound]
+'SigmaPrefixList.signed' depends on axioms: [propext, Classical.choice, Quot.sound]

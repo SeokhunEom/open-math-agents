@@ -56,5 +56,12 @@
  "SigmaLocalShapeAll.lean": "395f4832ccbdfc4fc90c37e9a94aa96a5c797ed75919bfdd7cfde80f4d9cd220",
  "SigmaSafeSamplesAll.lean": "c293cda09ed4c5c93c1ddf485e4f09200416ce30e77bc7da5ee76fd948a6740b",
  "SigmaTranslatedAll.lean": "f92bbb7002fe45078885fd017e647a377cedb2ae25b70711e305076b7b789d41",
- "SigmaLongPathsAll.lean": "cff30705e55da8b83ad687967fbd0362ce619675027de8e2d96b0084d1dd609b"
+ "SigmaLongPathsAll.lean": "cff30705e55da8b83ad687967fbd0362ce619675027de8e2d96b0084d1dd609b",
+ "SigmaLastRowsAll.lean": "111f02e6a990ccb484e79044d2e99eda1f0ead41d3c3c24912b3c1a4d80f0123",
+ "SigmaShiftsAll.lean": "64d0a34d9a39acb6aa75d0ab1bc1b4f020ec2c0abfd0685650da32a08ec5aa2f",
+ "SigmaLocalLiftAll.lean": "f66025453565bcb21b7af36f91a6011270a47ba7ce3a2648e69d2b5991377ade",
+ "SigmaShortStartAll.lean": "579e9bc647f770451a79d4eb0af7314734a25c5fe9ac8a0993456c1787715318",
+ "SigmaPrefixListAll.lean": "0b99e1e3ddce49b26f4a489dc55a3e3cc6c19d840c1f6eb542710865dedafa84",
+ "SigmaStateLiftAll.lean": "d30b2dc3d5065d60943be206571d9290bf733015b743fa846aa9154a08223b56",
+ "SigmaStateListAll.lean": "0dd1b79e09402f8ab694c9d651ca4faba5aac6f23f2352dfed7eaea4ae348006"
 }
