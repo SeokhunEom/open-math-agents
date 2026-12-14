@@ -43,5 +43,6 @@
  "SigmaForkAll.lean": "4169153a0cba98a45b0a1566223ad1ccbd30c2d697ce32efa4af75585c285635",
  "SigmaNearAll.lean": "85367e8c264146012e6906bbcc317768ef223236fab92365688cd98ece560f07",
  "SigmaMovingAll.lean": "8dd3cc54eacfbc60f1d9e7c53c3b9e0cf54298daf4d16c839689de93afff9767",
- "SigmaSlabAll.lean": "803a299c962b7da7be76619eb24df783de53f82f023f12fe5b1084b7d7ad38ae"
+ "SigmaSlabAll.lean": "803a299c962b7da7be76619eb24df783de53f82f023f12fe5b1084b7d7ad38ae",
+ "SigmaTurningAll.lean": "873769d4d33eb38bc2a7e48f00355f1d18c34ed45f22fb9d07790f1f5cbe9c1d"
 }
