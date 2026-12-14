@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Quadratic slopes and integer samples
+
+In a [degree-four path](RIGIDPATHS.md) with odd bases and cofactors $1\bmod4$, every interior slope is a 2-adic unit and [all interior input bases agree modulo four](SigmaDyadicAll.lean#L494). Independently, a [uniform counting theorem](SigmaLatticeAll.lean#L653) bounds the number of inputs $t\in[0,N^k]\cap\mathbb Z$ where a rational polynomial of degree $d>0$ takes integer values within $H\ge1$ of a prescribed integer. The count is at most $(NH^h)^{1/(dh)}$ for each fixed positive $h$ and all sufficiently large $N$, uniformly in the polynomial, center and radius. See [the two proofs and reproduction instructions](LATTICE.md).
+
 ## Three rows on a moving family of equations
 
 For $K\ge3$ and $h\ge5$ take up to $N^{1/(12h)}$ plane equations of bounded bidegree. The first three rows may select their equations independently and the later rows are unrestricted. If the second and third bases are $2\bmod3$, one of the first three rows lies on a common list of $N^{47/48}$ pairs or starts one of at most $N^{1/(3h)}$ [rigid paths](SigmaRigidPathsAll.lean#L1044). In degree four no normalized quadratic chart recurs. In degree five each adjacent pair includes a cubic cofactor chart. [Proof and single-mark variant](RIGIDPATHS.md). Long paths of these types remain to be analyzed.
@@ -279,4 +283,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the forty-nine application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-rigidpaths.log) records the complete check. The earlier logs cover smaller sets of applications.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the fifty-one application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-lattice.log) records the complete check. The earlier logs cover smaller sets of applications.
