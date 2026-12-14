@@ -1,5 +1,5 @@
 import SigmaSieveAll
-import SigmaFlatAll
+import SigmaArcAll
 import Mathlib
 
 /-! When the discriminant vanishes, the cubic has a rational repeated root. Both the double and triple root formulas use the same linear remainder. -/
