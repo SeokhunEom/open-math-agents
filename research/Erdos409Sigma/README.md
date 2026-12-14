@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Small families of hypersurfaces for all quintic records
+
+Every four-transition record $(X_0,q_0,q_1,q_2,q_3)$ lies on one of [at most $N^{1/h}$ hypersurfaces](SigmaNearAll.lean#L1518) of degree bounded in terms of $h$, for any fixed positive integer $h$ and $N\ge2^h$. The equations can vary with $N$. A single equation works for [all shifts $0\le i\le L$](SigmaNearAll.lean#L1413) of a chain with $L+4$ transitions when $(4L)^2\le N$ and the initial $L$ cofactors are at least $N$. See [the estimate for two nearby records](NEAR.md).
+
 ## Two chains with a common first square base
 
 If the first terms are $a x^2$ and $b x^2$, take two transitions on each arm in the quintic box. Under $(x a b)^2\le N^7$, a [fixed nonzero polynomial](SigmaForkAll.lean#L1083) vanishes on $x,a,y,b,s$, where $y,s$ are the next square bases. For each sufficiently large $x$ and each scale $N$, [one plane curve of bounded degree](SigmaForkAll.lean#L1335) contains all $(a,y)$ with $(xa^2)^2\le N^7$. Its coefficients may depend on $x$ and $N$. See [the joint logarithmic Jacobian bound](FORK.md).
@@ -252,4 +256,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the forty-two application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-fork.log) records the complete check. The earlier logs cover smaller sets of applications.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the forty-three application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-near.log) records the complete check. The earlier logs cover smaller sets of applications.
