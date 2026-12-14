@@ -70,5 +70,13 @@
  "SigmaQuarticStepAll.lean": "2f73763d9ce43e5189fbf8da9f07b1c06d79eca54606d5a8afa9bf8888527c25",
  "SigmaLeadChoicesAll.lean": "bcd288ab93a359dc06509d6452b6a8bbf419f628cdd89049bf1cf74f39aa3549",
  "SigmaQuarticBudgetAll.lean": "ca046a77e60944a320f7a626e79b3397087ed3adfe52a4ec947a2704bf9cb5ae",
- "SigmaQuarticListAll.lean": "41e8fe838bb9097249a6211d6f6c6a5ada2cd595ef4270a051f000f74380f261"
+ "SigmaQuarticListAll.lean": "41e8fe838bb9097249a6211d6f6c6a5ada2cd595ef4270a051f000f74380f261",
+ "SigmaShortProgressionAll.lean": "20fa4e0e70aefbbbb78e1bd58d658d9712c1ef49ccbd663b38100de888363d3f",
+ "SigmaQuinticOffsetsAll.lean": "4cd2357f1f53cfa5a23973eb07b9450a11c2ab7302dafe8f2d4518d03fd54449",
+ "SigmaRationalMeshAll.lean": "d98a0905d6fe11a2aee2874e118d767c4442628f068ad072a4cc7cfaadfa3d8b",
+ "SigmaRationalReturnAll.lean": "cf38c638a80d8b9b3d2ce73c08d010cfae4d78ab67e90bec2156d37ee4748478",
+ "SigmaUniformMarksAll.lean": "8a0c3823af30c60627cdfe4a9827339b2b650192232d6beaa274ea373d5219cd",
+ "SigmaVisitCountsAll.lean": "777f88e7aff04af49760b48f5c263e306211860ce8554e7678aabc2bdbba3cdd",
+ "SigmaPlaneVisitsAll.lean": "8f809e4fb0a6d15b3e2ebc11016fcd4d3da92555636b5c5be6fe27991096b661",
+ "SigmaFibresAll.lean": "5b08d1210d3dcafb8df7644ef535d55c613c944b14f4a4d65a148e31764ea90c"
 }

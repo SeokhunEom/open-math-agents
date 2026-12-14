@@ -1,0 +1,8 @@
+'SigmaPlaneVisits.parameter' depends on axioms: [propext, Quot.sound]
+'SigmaPlaneVisits.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneVisits.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneVisits.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneVisits.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneVisits.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneVisits.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneVisits.visits' depends on axioms: [propext, Classical.choice, Quot.sound]

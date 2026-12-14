@@ -1,0 +1,8 @@
+'SigmaVisitCounts.charge_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVisitCounts.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVisitCounts.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVisitCounts.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVisitCounts.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVisitCounts.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVisitCounts.marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVisitCounts.graphs' depends on axioms: [propext, Classical.choice, Quot.sound]

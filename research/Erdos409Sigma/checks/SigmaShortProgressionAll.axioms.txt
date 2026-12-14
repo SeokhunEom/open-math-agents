@@ -1,0 +1,8 @@
+'SigmaShortProgression.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortProgression.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortProgression.small_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortProgression.divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortProgression.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortProgression.cannot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortProgression.modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortProgression.subpower' depends on axioms: [propext, Classical.choice, Quot.sound]

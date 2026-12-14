@@ -1,0 +1,7 @@
+'SigmaUniformMarks.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUniformMarks.reserve' depends on axioms: [propext, Quot.sound]
+'SigmaUniformMarks.per_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUniformMarks.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUniformMarks.mixed_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUniformMarks.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUniformMarks.graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
