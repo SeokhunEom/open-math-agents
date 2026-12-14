@@ -91,5 +91,8 @@
  "SigmaDebtAll.lean": "af397c852bd47e3be2966323fb640098a332fc9bedcb80ba19dc7a9875e533f3",
  "SigmaCollisionAll.lean": "d546449b4989efb54ce39009ddea251f1d681059ae5cc2f74deec8d79cc3a32a",
  "SigmaSkippingAll.lean": "ae15831f9bc56482270aa26e407a448749f964ecb55187b73fe2863384fa71ee",
- "SigmaRepeatVisitsAll.lean": "946dd717ddb732524138c2e46edc87d3280ff4ab8ac710bb8ef53c3c3f23edb5"
+ "SigmaRepeatVisitsAll.lean": "946dd717ddb732524138c2e46edc87d3280ff4ab8ac710bb8ef53c3c3f23edb5",
+ "SigmaTangentAll.lean": "4d63cfb2ad447ec8ee4676663abc747c9b69fbfe2ae04181b265a2814ccad673",
+ "SigmaWeightAll.lean": "0fbda45b38adcdb5a8be1ea15241b5c0f049491ad187a01a8851fa8182e00df1",
+ "SigmaSpectrumAll.lean": "88e9c1f9a2844967e14413c5906522a1b3f8ab2af3a754f84c3623b76b7ab188"
 }
