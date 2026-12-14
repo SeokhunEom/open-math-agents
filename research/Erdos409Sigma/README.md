@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## From prime pairs to a differential obstruction
+
+For [diffuse samples](BRACKETBOUND.md) of two-step prime chains on a linear scale, the first two coordinates are algebraically independent over the field of negligible height. If the next square prime is algebraic over them, two algebraic functions of controlled height and denominator must violate the corresponding bound for their normalized Jacobian. The proof combines a moving-curve estimate, a subspace cover, and a descent of the spectral obstruction to arbitrary fields of characteristic zero.
+
 ## Differential obstructions for a square transition
 
 [Two algebraic results](SPECTRUM.md) address the transition $br^2+1=(a+1)(q^2+q+1)$. If the four entries belong to a finite-dimensional space closed under a Poisson bracket with $\{q,a\}=r$, the algebra they generate together with that space must contain $1/r$ or $1/b$. The base field is algebraically closed of characteristic zero and both outputs are nonzero. The second result gives a divisibility and a dichotomy for integral tangent vectors to two transitions. [All three modules](check-spectrum.py) use only Mathlib.
@@ -327,4 +331,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 96 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-spectrum.log) records the complete check. The earlier logs cover smaller sets of applications.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 101 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-bracketbound.log) records the complete check. The earlier logs cover smaller sets of applications.
