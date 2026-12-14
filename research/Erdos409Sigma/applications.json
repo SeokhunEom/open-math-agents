@@ -53,5 +53,8 @@
  "SigmaShapeBoundsAll.lean": "beaead4449ec62724ada0e239bff03c35c2aa3e3d90cc2f430c3aa3d7037fd50",
  "SigmaIntegralPathsAll.lean": "f12b6b00b71cddbaf7bb7139ebed8a2abc6059573291b38f0e1412c077e1d00a",
  "SigmaSmallStepsAll.lean": "df02d08b793acd7ab040395b6d27e6b6a44d90614426e0f933ffb672aa61dcf2",
- "SigmaLocalShapeAll.lean": "395f4832ccbdfc4fc90c37e9a94aa96a5c797ed75919bfdd7cfde80f4d9cd220"
+ "SigmaLocalShapeAll.lean": "395f4832ccbdfc4fc90c37e9a94aa96a5c797ed75919bfdd7cfde80f4d9cd220",
+ "SigmaSafeSamplesAll.lean": "c293cda09ed4c5c93c1ddf485e4f09200416ce30e77bc7da5ee76fd948a6740b",
+ "SigmaTranslatedAll.lean": "f92bbb7002fe45078885fd017e647a377cedb2ae25b70711e305076b7b789d41",
+ "SigmaLongPathsAll.lean": "cff30705e55da8b83ad687967fbd0362ce619675027de8e2d96b0084d1dd609b"
 }
