@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## One integral substitution and a translated return
+
+[Integral paths and local recovery](LOCALSHAPE.md) give a uniform bound on the leading coefficient along a polynomial family with many prime samples. In degree five, the resulting small affine relations hold across changes in which factor is linear. If quadratic bases never occur consecutively, a long integral path repeats an entire row up to translation by a bounded integer. The [seven-module replay](check-localshape.py) uses Mathlib on Lean 4.33.1 and 4.34.1.
+
 ## Size and congruence tests after three marked rows
 
 Suppose the first three rows of a prime chain lie on any members of a small family of plane curves. Under the usual residue conditions, the [signed-difference theorem](SigmaShapeBoundsAll.lean#L466) supplies one sublinear list for all such segments. Segments which miss it in the first three steps must satisfy a single set of restrictions throughout a common inner interval. Either every state is nearly fourth-power size or larger and the bases agree modulo four, or every state is nearly fifth-power size and each adjacent pair includes a cofactor of nearly cubic size. The [exact exponents and remaining hypothesis](SHAPEBOUNDS.md) make the test independent of the parametrization.
@@ -287,4 +291,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the fifty-two application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-shapebounds.log) records the complete check. The earlier logs cover smaller sets of applications.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the fifty-five application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-localshape.log) records the complete check. The earlier logs cover smaller sets of applications.
