@@ -1,0 +1,6 @@
+'SigmaTripleDensity.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleDensity.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleDensity.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleDensity.window' depends on axioms: [propext, Quot.sound]
+'SigmaTripleDensity.sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleDensity.count' depends on axioms: [propext, Classical.choice, Quot.sound]

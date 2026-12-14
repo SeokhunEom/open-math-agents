@@ -1,0 +1,8 @@
+'SigmaTwoPartials.unit_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwoPartials.phi_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwoPartials.slope_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwoPartials.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwoPartials.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwoPartials.state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwoPartials.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwoPartials.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
