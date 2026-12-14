@@ -1,0 +1,6 @@
+'SigmaPullback.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPullback.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPullback.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPullback.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPullback.grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPullback.descend' depends on axioms: [propext, Classical.choice, Quot.sound]

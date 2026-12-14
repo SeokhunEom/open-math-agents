@@ -1,0 +1,6 @@
+'SigmaAddCoordinate.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAddCoordinate.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAddCoordinate.stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAddCoordinate.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAddCoordinate.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAddCoordinate.arm' depends on axioms: [propext, Classical.choice, Quot.sound]

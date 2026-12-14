@@ -1,0 +1,7 @@
+'SigmaResidueCount.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueCount.cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueCount.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueCount.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueCount.steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueCount.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueCount.count' depends on axioms: [propext, Classical.choice, Quot.sound]
