@@ -67,5 +67,8 @@
  "SigmaQuarticAll.lean": "ae8b3f5080f3f59d43ad40fe1ce1404aa788946eebc7febd6fcd85f693152b3a",
  "SigmaQuarticLiftAll.lean": "9bd1af635de9c7d2ce1f50e4866f293450ce6d5c8a284790bf97eda82d1130a8",
  "SigmaQuarticWindowsAll.lean": "e95059e68ead6d39035b3733feb90b143db13cabc0489615d89056be96aaa932",
- "SigmaQuarticStepAll.lean": "2f73763d9ce43e5189fbf8da9f07b1c06d79eca54606d5a8afa9bf8888527c25"
+ "SigmaQuarticStepAll.lean": "2f73763d9ce43e5189fbf8da9f07b1c06d79eca54606d5a8afa9bf8888527c25",
+ "SigmaLeadChoicesAll.lean": "bcd288ab93a359dc06509d6452b6a8bbf419f628cdd89049bf1cf74f39aa3549",
+ "SigmaQuarticBudgetAll.lean": "ca046a77e60944a320f7a626e79b3397087ed3adfe52a4ec947a2704bf9cb5ae",
+ "SigmaQuarticListAll.lean": "41e8fe838bb9097249a6211d6f6c6a5ada2cd595ef4270a051f000f74380f261"
 }
