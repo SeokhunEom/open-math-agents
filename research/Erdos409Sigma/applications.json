@@ -78,5 +78,11 @@
  "SigmaUniformMarksAll.lean": "8a0c3823af30c60627cdfe4a9827339b2b650192232d6beaa274ea373d5219cd",
  "SigmaVisitCountsAll.lean": "777f88e7aff04af49760b48f5c263e306211860ce8554e7678aabc2bdbba3cdd",
  "SigmaPlaneVisitsAll.lean": "8f809e4fb0a6d15b3e2ebc11016fcd4d3da92555636b5c5be6fe27991096b661",
- "SigmaFibresAll.lean": "5b08d1210d3dcafb8df7644ef535d55c613c944b14f4a4d65a148e31764ea90c"
+ "SigmaFibresAll.lean": "5b08d1210d3dcafb8df7644ef535d55c613c944b14f4a4d65a148e31764ea90c",
+ "SigmaParallelGapsAll.lean": "45df78360b088d09d34cef5062194b204bad42520e0f56269f7f350e1548fd0e",
+ "SigmaTwoDirectionsAll.lean": "4d0e5bfa7e3127c7bacdd200db00bf191049bc0b4991b305b46a54237553dc46",
+ "SigmaObserverAll.lean": "b6c2c9b01c392258b7e8e3eb22383ae6c67bb62466161dfe0b0dc57cb94b3dea",
+ "SigmaGridCurveAll.lean": "f98256b9227bf92d9d23c26d657593327ce058baf3b42c47a66dd14fbf1eff6d",
+ "SigmaArmsAll.lean": "6560deddbde7ffc77c37028ef120022a72c21ae623419a9bb64d89d4bde51d31",
+ "SigmaReturnsAll.lean": "a8e66382c06907d91d072c0f8b7762079e8cacb7161d0fa0eab686e91322f5f0"
 }

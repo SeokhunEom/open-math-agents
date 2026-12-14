@@ -1,0 +1,4 @@
+'SigmaObserver.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaObserver.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaObserver.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaObserver.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
