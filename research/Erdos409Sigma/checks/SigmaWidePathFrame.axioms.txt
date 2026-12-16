@@ -1,0 +1,4 @@
+'SigmaWidePath.indexed' does not depend on any axioms
+'SigmaWidePath.Track.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.nz' depends on axioms: [propext, Classical.choice, Quot.sound]

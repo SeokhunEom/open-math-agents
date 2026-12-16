@@ -1,0 +1,2 @@
+'SigmaTrack.Series.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

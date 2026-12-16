@@ -1,0 +1,2 @@
+'SigmaWidePath.Track.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.types' depends on axioms: [propext, Classical.choice, Quot.sound]

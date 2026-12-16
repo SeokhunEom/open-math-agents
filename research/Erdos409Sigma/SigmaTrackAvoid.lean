@@ -1,0 +1,63 @@
+import SigmaTrackTrim
+
+/-! Extend avoidance to all positions of chains simultaneously. -/
+
+namespace SigmaTrack
+noncomputable section
+open Filter Finset OAI.NumberTheory.Vojta.Geometry Ultrafield
+open OAI.NumberTheory.Transcendence.Arith OAI.NumberTheory.Transcendence.Fields
+open OAI.NumberTheory.Vojta.Unbounded SigmaUltralog
+open scoped Classical
+open Module KaehlerDifferential SigmaVojta IntermediateField
+open OAI.NumberTheory.Transcendence.Arith.Gauge hiding height
+open Real (log)
+open OAI.NumberTheory.Transcendence.FieldDerivation
+open SigmaVolumeTest SigmaLookup SigmaDenominators
+open SigmaVolumeModel
+open SigmaRelativeBudget
+open SigmaIntersection SigmaTripleCharts SigmaDense
+open SigmaGenericPair (variableAt)
+open SigmaCopies (pull pull_at)
+open SigmaTables (Broad constants plain atIndex)
+open SigmaSharp (Rule Fits Predicts Row matchesRow narrow)
+open SigmaCofactor (start RareList rare_empty)
+open SigmaSieve (Chain)
+variable {u : Ultrafilter ℕ} {N : ℕ → ℕ} {l : Tendsto N u atTop}
+open SigmaWidePath (Track suffix SmallChain)
+open SigmaCorrespondence (Linear Both)
+open SigmaRecurrence (atStep Follows)
+variable {A T : ℕ → ℕ → ℕ} {d e m n j : ℕ} {a q r b z M p k : ℕ → ℕ}
+variable {c : Fin (d+1) → constants l} {v : ℤ}
+variable {s : Series u N}
+
+def avoids (N M : ℕ → ℕ) (A Q : ℕ → ℕ → ℕ) (V : ℕ → Finset ℕ) (i : ℕ) :=
+  ∀ j ≤ 4*M i+4,A i j*Q i j^2 ∉ V (N i)
+
+def ample (N M : ℕ → ℕ) (A Q : ℕ → ℕ → ℕ) (D i : ℕ) :=
+  D ≤ N i ∧ D*size (N i) ≤ M i ∧ Good (N i) (M i) (A i) (Q i)
+
+lemma join {I : Type} {V W : ℕ → Finset I} (a : RareList V) (b : RareList W) :
+    ∃ B : ℕ → Finset I,RareList B ∧ ∀ i,V i ⊆ B i ∧ W i ⊆ B i :=
+  ⟨_,a.union b,fun _ => ⟨subset_union_left,subset_union_right⟩⟩
+
+def avoid (N M : ℕ → ℕ) (A Q : ℕ → ℕ → ℕ) : Filter ℕ where
+  sets := {Y | ∃ (D : ℕ) (V : ℕ → Finset ℕ),RareList V ∧
+    ∀ i,ample N M A Q D i → avoids N M A Q V i → i∈Y}
+  univ_sets := ⟨0,_,rare_empty,fun _ _ _ => Set.mem_univ _⟩
+  sets_of_superset := by
+    rintro Y Z ⟨D,V,h,q⟩ b
+    exact ⟨D,V,h,fun i p k => b (q i p k)⟩
+  inter_sets := by
+    rintro Y Z ⟨D,V,h,q⟩ ⟨E,W,w,t⟩
+    obtain ⟨B,g,f⟩ := join h w
+    refine ⟨max D E,B,g,?_⟩
+    rintro i ⟨m,j,b⟩ k
+    exact ⟨q i ⟨le_of_max_le_left m,(Nat.mul_le_mul_right _ (le_max_left ..)).trans j,b⟩
+      (fun x e a => k x e ((f _).1 a)),
+      t i ⟨le_of_max_le_right m,(Nat.mul_le_mul_right _ (le_max_right ..)).trans j,b⟩
+      (fun x e a => k x e ((f _).2 a))⟩
+
+#print axioms join
+#print axioms avoid
+end
+end SigmaTrack

@@ -1,0 +1,3 @@
+'SigmaWidePath.Track.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

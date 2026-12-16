@@ -1,0 +1,3 @@
+'SigmaWidePath.Track.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.same' depends on axioms: [propext, Classical.choice, Quot.sound]

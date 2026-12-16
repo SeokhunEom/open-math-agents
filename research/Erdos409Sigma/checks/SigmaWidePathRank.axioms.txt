@@ -1,0 +1,3 @@
+'SigmaWidePath.Track.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.Track.structured' depends on axioms: [propext, Classical.choice, Quot.sound]

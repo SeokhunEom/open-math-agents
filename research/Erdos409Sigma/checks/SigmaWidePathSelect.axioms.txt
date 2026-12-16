@@ -1,0 +1,2 @@
+'SigmaWidePath.list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWidePath.select' depends on axioms: [propext, Classical.choice, Quot.sound]
