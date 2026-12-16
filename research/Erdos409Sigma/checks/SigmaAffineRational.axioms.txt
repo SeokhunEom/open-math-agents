@@ -1,0 +1,4 @@
+'SigmaAffineLift.graph_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Model.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Change.Link.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Change.Link.arg' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaOffset.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.obstruct' depends on axioms: [propext, Classical.choice, Quot.sound]

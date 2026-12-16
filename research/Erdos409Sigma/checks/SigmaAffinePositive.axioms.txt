@@ -1,0 +1,2 @@
+'SigmaAffineLift.Model.graph_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Model.positive' depends on axioms: [propext, Classical.choice, Quot.sound]

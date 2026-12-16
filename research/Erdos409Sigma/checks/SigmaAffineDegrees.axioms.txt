@@ -1,0 +1,2 @@
+'SigmaAffineLift.shifted_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Matches.degree' depends on axioms: [propext, Classical.choice, Quot.sound]

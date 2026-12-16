@@ -1,0 +1,2 @@
+'SigmaOffset.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Local.next' depends on axioms: [propext, Classical.choice, Quot.sound]

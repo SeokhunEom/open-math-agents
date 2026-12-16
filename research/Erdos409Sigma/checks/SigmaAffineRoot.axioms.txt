@@ -1,0 +1,3 @@
+'SigmaAffineLift.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.far_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.size_root' depends on axioms: [propext, Classical.choice, Quot.sound]

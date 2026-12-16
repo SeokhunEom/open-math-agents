@@ -1,0 +1,5 @@
+'SigmaAffineLift.Track.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Track.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Track.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Track.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Track.margin' depends on axioms: [propext, Classical.choice, Quot.sound]

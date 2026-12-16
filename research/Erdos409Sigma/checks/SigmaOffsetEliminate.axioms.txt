@@ -1,0 +1,4 @@
+'SigmaOffset.Jump.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Jump.low_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Jump.eliminate_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Jump.low_b' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaAffineLift.Change.degree_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Change.degree_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Change.degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

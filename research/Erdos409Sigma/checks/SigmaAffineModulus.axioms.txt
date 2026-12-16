@@ -1,0 +1,2 @@
+'SigmaAffineLift.left_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.scale' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'SigmaAffineLift.Quintic.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]

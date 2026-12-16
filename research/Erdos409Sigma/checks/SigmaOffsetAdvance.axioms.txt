@@ -1,0 +1,2 @@
+'SigmaOffset.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Local.advance' depends on axioms: [propext, Classical.choice, Quot.sound]

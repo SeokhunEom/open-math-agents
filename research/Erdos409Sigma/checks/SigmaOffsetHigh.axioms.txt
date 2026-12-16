@@ -1,0 +1,4 @@
+'SigmaOffset.Jump.high_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Jump.high_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Jump.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Jump.forward' depends on axioms: [propext, Classical.choice, Quot.sound]

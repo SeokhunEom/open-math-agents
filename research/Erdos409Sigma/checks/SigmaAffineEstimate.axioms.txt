@@ -1,0 +1,4 @@
+'SigmaAffineLift.limb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.low_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.full_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.high' depends on axioms: [propext, Classical.choice, Quot.sound]

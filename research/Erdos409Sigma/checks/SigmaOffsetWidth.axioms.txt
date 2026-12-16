@@ -1,0 +1,3 @@
+'SigmaOffset.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.shift_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.six_steps' depends on axioms: [propext, Classical.choice, Quot.sound]

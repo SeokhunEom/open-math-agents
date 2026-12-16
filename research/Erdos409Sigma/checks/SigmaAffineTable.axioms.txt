@@ -1,0 +1,3 @@
+'SigmaAffineLift.Table.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Table.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Table.collision' depends on axioms: [propext, Classical.choice, Quot.sound]

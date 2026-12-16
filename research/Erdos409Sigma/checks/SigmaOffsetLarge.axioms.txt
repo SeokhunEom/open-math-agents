@@ -1,0 +1,2 @@
+'SigmaOffset.four_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.large' depends on axioms: [propext, Classical.choice, Quot.sound]

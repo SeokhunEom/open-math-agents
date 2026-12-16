@@ -1,0 +1,2 @@
+'SigmaAffineLift.error_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.exact_step' depends on axioms: [propext, Classical.choice, Quot.sound]

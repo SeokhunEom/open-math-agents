@@ -1,0 +1,3 @@
+'SigmaOffset.Data.rem0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Data.rem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Data.coefs' depends on axioms: [propext, Classical.choice, Quot.sound]

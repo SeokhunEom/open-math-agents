@@ -1,0 +1,2 @@
+'SigmaAffineLift.defect_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.defect_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

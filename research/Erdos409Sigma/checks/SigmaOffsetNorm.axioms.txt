@@ -1,0 +1,8 @@
+'SigmaOffset.Box.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Low.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Low.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Box.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Low.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Box.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Box.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.Low.three' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaAffineLift.Sample.base3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Sample.coef3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.prime_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Sample.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]

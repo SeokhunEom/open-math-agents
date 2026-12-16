@@ -1,0 +1,6 @@
+'SigmaAffineLift.Size.raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Size.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Size.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Size.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Size.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Size.eight' depends on axioms: [propext, Quot.sound]

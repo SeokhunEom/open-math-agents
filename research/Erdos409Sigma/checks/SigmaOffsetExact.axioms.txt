@@ -1,0 +1,2 @@
+'SigmaOffset.exact_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOffset.exact_matches' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SigmaAffineLift.size_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.size_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.size_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.size_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.size_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.table' depends on axioms: [propext, Classical.choice, Quot.sound]

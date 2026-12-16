@@ -1,0 +1,2 @@
+'SigmaAffineLift.Quintic.toPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Quintic.length' depends on axioms: [propext, Classical.choice, Quot.sound]

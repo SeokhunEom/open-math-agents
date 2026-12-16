@@ -1,0 +1,3 @@
+'SigmaAffineLift.Track.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Track.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.Track.either' depends on axioms: [propext, Classical.choice, Quot.sound]

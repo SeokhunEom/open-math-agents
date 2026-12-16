@@ -1,0 +1,2 @@
+'SigmaAffineLift.cubic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffineLift.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
