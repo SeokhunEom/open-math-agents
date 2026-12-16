@@ -1,0 +1,2 @@
+'SigmaDouble.Bad.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Bad.gain' depends on axioms: [propext, Classical.choice, Quot.sound]

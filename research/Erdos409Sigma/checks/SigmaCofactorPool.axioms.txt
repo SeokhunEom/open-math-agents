@@ -1,0 +1,2 @@
+'SigmaCofactor.pool_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCofactor.pool_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

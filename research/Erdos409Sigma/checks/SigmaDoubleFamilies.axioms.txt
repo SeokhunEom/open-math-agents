@@ -1,0 +1,2 @@
+'SigmaDouble.liftmenu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.liftdensity' depends on axioms: [propext, Classical.choice, Quot.sound]

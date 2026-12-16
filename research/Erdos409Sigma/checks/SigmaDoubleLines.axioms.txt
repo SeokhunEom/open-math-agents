@@ -1,0 +1,3 @@
+'SigmaDouble.Lines.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Lines.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Lines.after' depends on axioms: [propext, Classical.choice, Quot.sound]

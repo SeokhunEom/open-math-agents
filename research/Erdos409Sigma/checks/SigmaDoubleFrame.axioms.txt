@@ -1,0 +1,2 @@
+'SigmaDouble.Frame.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Frame.formula' depends on axioms: [propext, Classical.choice, Quot.sound]

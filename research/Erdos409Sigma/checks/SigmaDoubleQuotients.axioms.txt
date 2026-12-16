@@ -1,0 +1,3 @@
+'SigmaDouble.Samples.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Accounts.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.source_small' depends on axioms: [propext, Classical.choice, Quot.sound]

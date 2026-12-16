@@ -1,0 +1,2 @@
+'SigmaDouble.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.joint' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaCofactor.RareList.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCofactor.avoidFilter' depends on axioms: [propext, Classical.choice, Quot.sound]

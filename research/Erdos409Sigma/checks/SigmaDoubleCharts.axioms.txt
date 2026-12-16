@@ -1,0 +1,4 @@
+'SigmaDouble.Valid.rne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Valid.fne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Valid.jne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Valid.normal' depends on axioms: [propext, Classical.choice, Quot.sound]

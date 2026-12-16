@@ -1,0 +1,3 @@
+'SigmaDouble.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.nat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

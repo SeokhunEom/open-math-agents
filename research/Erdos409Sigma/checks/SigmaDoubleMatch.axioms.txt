@@ -1,0 +1,3 @@
+'SigmaDouble.Match.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Match.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Match.axes' depends on axioms: [propext, Classical.choice, Quot.sound]

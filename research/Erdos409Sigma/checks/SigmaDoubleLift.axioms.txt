@@ -1,0 +1,5 @@
+'SigmaDouble.liftprod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.liftvol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.liftrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.liftfactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.liftjac' depends on axioms: [propext, Classical.choice, Quot.sound]

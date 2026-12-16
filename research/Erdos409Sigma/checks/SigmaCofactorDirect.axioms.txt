@@ -1,0 +1,2 @@
+'SigmaCofactor.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCofactor.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]

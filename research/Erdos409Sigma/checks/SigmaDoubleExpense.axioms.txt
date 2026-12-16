@@ -1,0 +1,2 @@
+'SigmaDouble.expenses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.too_much' depends on axioms: [propext, Classical.choice, Quot.sound]

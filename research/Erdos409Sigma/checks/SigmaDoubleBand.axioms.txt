@@ -1,0 +1,3 @@
+'SigmaDouble.Band.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Band.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.debit' depends on axioms: [propext, Classical.choice, Quot.sound]

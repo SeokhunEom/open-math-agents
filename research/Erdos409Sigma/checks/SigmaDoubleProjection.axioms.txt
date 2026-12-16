@@ -1,0 +1,4 @@
+'SigmaDouble.Samples.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Samples.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Samples.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Samples.same' depends on axioms: [propext, Classical.choice, Quot.sound]

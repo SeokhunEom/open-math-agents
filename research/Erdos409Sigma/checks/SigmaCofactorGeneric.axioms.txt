@@ -1,0 +1,3 @@
+'SigmaCofactor.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCofactor.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCofactor.generic' depends on axioms: [propext, Classical.choice, Quot.sound]

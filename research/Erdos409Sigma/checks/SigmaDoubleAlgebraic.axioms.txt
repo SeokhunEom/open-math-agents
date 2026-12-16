@@ -1,0 +1,4 @@
+'SigmaDouble.mapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

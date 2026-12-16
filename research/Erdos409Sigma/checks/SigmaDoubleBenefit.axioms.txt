@@ -1,0 +1,3 @@
+'SigmaDouble.benefit_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Valid.infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.Valid.pick' depends on axioms: [propext, Classical.choice, Quot.sound]

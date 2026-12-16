@@ -1,0 +1,3 @@
+'SigmaDouble.zero_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.coords_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

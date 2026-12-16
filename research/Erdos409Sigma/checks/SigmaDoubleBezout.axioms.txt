@@ -1,0 +1,3 @@
+'SigmaDouble.scale_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]

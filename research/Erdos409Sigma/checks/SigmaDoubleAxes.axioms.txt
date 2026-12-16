@@ -1,0 +1,6 @@
+'SigmaDouble.initial_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.initial_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.along_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.along_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDouble.along_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
