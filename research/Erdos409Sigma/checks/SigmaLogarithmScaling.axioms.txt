@@ -1,0 +1,2 @@
+'SigmaLogarithm.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogarithm.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]

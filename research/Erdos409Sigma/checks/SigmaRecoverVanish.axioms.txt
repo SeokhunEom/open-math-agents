@@ -1,0 +1,2 @@
+'SigmaRecover.weight_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecover.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaRecover.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecover.skip_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

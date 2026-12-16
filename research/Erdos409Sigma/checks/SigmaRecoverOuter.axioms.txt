@@ -1,0 +1,3 @@
+'SigmaRecover.district' depends on axioms: [propext, Quot.sound]
+'SigmaRecover.small_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecover.outer' depends on axioms: [propext, Classical.choice, Quot.sound]

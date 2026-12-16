@@ -1,0 +1,2 @@
+'SigmaLogarithm.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogarithm.derive' depends on axioms: [propext, Classical.choice, Quot.sound]

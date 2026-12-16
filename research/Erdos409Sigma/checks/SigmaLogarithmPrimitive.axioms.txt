@@ -1,0 +1,3 @@
+'SigmaLogarithm.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogarithm.overAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogarithm.no_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]

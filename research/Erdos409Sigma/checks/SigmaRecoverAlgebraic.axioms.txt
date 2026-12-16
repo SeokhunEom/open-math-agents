@@ -1,0 +1,2 @@
+'SigmaRecover.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecover.algebraic_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

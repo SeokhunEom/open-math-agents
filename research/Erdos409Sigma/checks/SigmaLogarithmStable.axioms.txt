@@ -1,0 +1,2 @@
+'SigmaLogarithm.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogarithm.stable' depends on axioms: [propext, Classical.choice, Quot.sound]

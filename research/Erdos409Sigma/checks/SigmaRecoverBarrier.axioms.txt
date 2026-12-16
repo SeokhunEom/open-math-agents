@@ -1,0 +1,3 @@
+'SigmaRecover.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecover.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecover.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
