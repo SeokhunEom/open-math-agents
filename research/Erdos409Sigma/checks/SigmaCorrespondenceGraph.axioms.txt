@@ -1,0 +1,5 @@
+'SigmaCorrespondence.Graph.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.Graph.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.Graph.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.Graph.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.Graph.nat' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaCorrespondence.relates.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.relates.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.cross' depends on axioms: [propext, Classical.choice, Quot.sound]

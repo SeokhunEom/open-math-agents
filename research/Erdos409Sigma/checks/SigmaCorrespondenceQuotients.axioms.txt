@@ -1,0 +1,4 @@
+'SigmaCorrespondence.relates.of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.relates.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.relates.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.relates.neg' depends on axioms: [propext, Classical.choice, Quot.sound]

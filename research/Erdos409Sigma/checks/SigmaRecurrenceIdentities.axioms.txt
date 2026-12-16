@@ -1,0 +1,3 @@
+'SigmaRecurrence.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.state_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.output_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

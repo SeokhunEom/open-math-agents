@@ -1,0 +1,2 @@
+'SigmaCorrespondence.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.Separates.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

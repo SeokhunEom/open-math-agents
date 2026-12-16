@@ -1,0 +1,3 @@
+'SigmaRecurrence.read_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.short_or_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.choose_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

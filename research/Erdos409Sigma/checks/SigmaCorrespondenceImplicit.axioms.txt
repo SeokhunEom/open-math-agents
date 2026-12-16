@@ -1,0 +1,2 @@
+'SigmaCorrespondence.implicit_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.axes' depends on axioms: [propext, Classical.choice, Quot.sound]

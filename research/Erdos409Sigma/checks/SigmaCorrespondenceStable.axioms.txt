@@ -1,0 +1,2 @@
+'SigmaCorrespondence.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.Stable.image' depends on axioms: [propext, Classical.choice, Quot.sound]

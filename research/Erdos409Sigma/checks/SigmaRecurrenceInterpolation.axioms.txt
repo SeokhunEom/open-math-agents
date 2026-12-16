@@ -1,0 +1,3 @@
+'SigmaRecurrence.expand_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.expand_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]

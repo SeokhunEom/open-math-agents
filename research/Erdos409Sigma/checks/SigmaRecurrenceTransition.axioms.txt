@@ -1,0 +1,3 @@
+'SigmaRecurrence.Table.state_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.Table.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.Table.rule' depends on axioms: [propext, Classical.choice, Quot.sound]

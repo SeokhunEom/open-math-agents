@@ -1,0 +1,3 @@
+'SigmaCorrespondence.hull_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.hull_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.nested' depends on axioms: [propext, Classical.choice, Quot.sound]

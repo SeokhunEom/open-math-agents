@@ -1,0 +1,2 @@
+'SigmaCorrespondence.Graph.phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.compare_flow' depends on axioms: [propext, Classical.choice, Quot.sound]

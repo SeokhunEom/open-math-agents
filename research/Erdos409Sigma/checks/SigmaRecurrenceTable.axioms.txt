@@ -1,0 +1,2 @@
+'SigmaRecurrence.Follows.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.Table.big' depends on axioms: [propext, Classical.choice, Quot.sound]

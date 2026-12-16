@@ -1,0 +1,2 @@
+'SigmaRecurrence.Short.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRecurrence.low' depends on axioms: [propext, Classical.choice, Quot.sound]

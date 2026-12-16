@@ -1,0 +1,3 @@
+'SigmaCorrespondence.Graph.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.Linear.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCorrespondence.Shift.advance' depends on axioms: [propext, Classical.choice, Quot.sound]

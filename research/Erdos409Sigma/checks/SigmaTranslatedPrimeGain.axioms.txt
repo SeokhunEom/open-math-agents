@@ -1,0 +1,2 @@
+'SigmaTranslatedPrime.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTranslatedPrime.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
