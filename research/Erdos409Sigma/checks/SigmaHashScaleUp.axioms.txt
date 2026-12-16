@@ -1,0 +1,3 @@
+'SigmaSieveHash.base_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.find_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

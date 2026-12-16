@@ -1,0 +1,3 @@
+'SigmaSieveHash.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]

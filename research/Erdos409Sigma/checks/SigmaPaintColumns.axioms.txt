@@ -1,0 +1,2 @@
+'SigmaPaint.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.shear' depends on axioms: [propext, Classical.choice, Quot.sound]

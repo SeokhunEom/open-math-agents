@@ -1,0 +1,3 @@
+'SigmaSieveHash.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.more' depends on axioms: [propext, Classical.choice, Quot.sound]

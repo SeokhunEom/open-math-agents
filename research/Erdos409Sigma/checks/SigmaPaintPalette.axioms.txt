@@ -1,0 +1,3 @@
+'SigmaPaint.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.modRank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.palette' depends on axioms: [propext, Classical.choice, Quot.sound]

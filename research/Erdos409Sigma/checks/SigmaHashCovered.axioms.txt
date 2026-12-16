@@ -1,0 +1,3 @@
+'SigmaSieveHash.marks_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

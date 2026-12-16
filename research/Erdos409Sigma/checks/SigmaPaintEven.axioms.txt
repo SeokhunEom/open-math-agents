@@ -1,0 +1,3 @@
+'SigmaPaint.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.contract' depends on axioms: [propext, Classical.choice, Quot.sound]

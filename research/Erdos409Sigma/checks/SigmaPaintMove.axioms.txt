@@ -1,0 +1,3 @@
+'SigmaPaint.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.price_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.move' depends on axioms: [propext, Classical.choice, Quot.sound]

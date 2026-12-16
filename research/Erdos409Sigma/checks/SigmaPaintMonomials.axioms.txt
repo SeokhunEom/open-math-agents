@@ -1,0 +1,3 @@
+'SigmaPaint.cube_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.on_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaSieveHash.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieveHash.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]

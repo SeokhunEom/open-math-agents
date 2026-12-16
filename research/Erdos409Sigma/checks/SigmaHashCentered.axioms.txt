@@ -1,0 +1,2 @@
+'SigmaHash.corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHash.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

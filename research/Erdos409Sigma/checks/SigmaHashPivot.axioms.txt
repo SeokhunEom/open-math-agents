@@ -1,0 +1,4 @@
+'SigmaHash.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHash.determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHash.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHash.experiment' depends on axioms: [propext, Classical.choice, Quot.sound]

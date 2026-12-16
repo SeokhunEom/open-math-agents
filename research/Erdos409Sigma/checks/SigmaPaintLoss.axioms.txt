@@ -1,0 +1,1 @@
+'SigmaPaint.loss' depends on axioms: [propext, Quot.sound]

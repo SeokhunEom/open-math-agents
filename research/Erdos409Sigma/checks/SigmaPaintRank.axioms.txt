@@ -1,0 +1,2 @@
+'SigmaPaint.sample_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPaint.deficient' depends on axioms: [propext, Classical.choice, Quot.sound]
