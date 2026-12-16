@@ -1,0 +1,5 @@
+'SigmaPowerStarts.back_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerStarts.back_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerStarts.prev_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerStarts.prev_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerStarts.down' depends on axioms: [propext, Classical.choice, Quot.sound]

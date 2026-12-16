@@ -1,0 +1,4 @@
+'SigmaPowerStarts.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerStarts.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerStarts.grow' depends on axioms: [propext, Quot.sound]
+'SigmaPowerStarts.height' depends on axioms: [propext, Quot.sound]

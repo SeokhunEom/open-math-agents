@@ -1,0 +1,3 @@
+'SigmaPowerStarts.mem_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerStarts.shrink' depends on axioms: [propext, Quot.sound]
+'SigmaPowerStarts.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]

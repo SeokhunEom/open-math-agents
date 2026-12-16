@@ -232,5 +232,12 @@
   "SigmaRunColors.lean": "95a35d36c0a458a3077892412f7a924f148eca9a195b7d7c5fef2068843900d5",
   "SigmaRunBases.lean": "c38b1fdbefed9f19f6a75cbd5f4232871654c647283469fb313836566336c744",
   "SigmaRunTemplates.lean": "7d049e81b349549813e8bf372c407af810d3aa381fb1590ed7049e1fdf746f91",
-  "SigmaRunSeeds.lean": "6d0fb014f2170811ae9023bfd03b791b5282d11d0b23ecfd344af7f355bf3c92"
+  "SigmaRunSeeds.lean": "6d0fb014f2170811ae9023bfd03b791b5282d11d0b23ecfd344af7f355bf3c92",
+  "SigmaPowerLower.lean": "6b8e82eb7b0782197d5fdfc32144762bb8f8ef4b925c29c24b6dc2a3f182107a",
+  "SigmaPowerShift.lean": "d74814e23ac69a0627654fe4bf7836b20fa4a4ea4c5dcd28624ddee7d7eeb4bf",
+  "SigmaPowerColumn.lean": "2e16cbf95961aa0becb7994c18e857ba693a9ab5173619fafed7159def771ea7",
+  "SigmaPowerBack.lean": "37dc13aff79b3fa37fc617272c019f641a0aa1ddfb6a3dd88496a4becbaf6871",
+  "SigmaPowerStarts.lean": "0d1e197560986063335546c7a46504283e3f3b0c713ef98962c9458dfa5e887d",
+  "SigmaPowerPacking.lean": "c922ea5dffddb04a56bf28916af0c141c1c79e1fb6ffc29b547b24971d74ed09",
+  "SigmaPowerDifferences.lean": "d71a88d494c7b7db833ecbf1b9b99b32bab9a9a4be965444d04aa133be944184"
 }

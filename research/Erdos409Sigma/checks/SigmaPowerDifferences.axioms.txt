@@ -1,0 +1,2 @@
+'SigmaPowerStarts.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerStarts.differences' depends on axioms: [propext, Classical.choice, Quot.sound]

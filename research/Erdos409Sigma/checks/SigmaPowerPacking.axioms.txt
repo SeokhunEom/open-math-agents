@@ -1,0 +1,2 @@
+'SigmaPowerStarts.growth' depends on axioms: [propext, Quot.sound]
+'SigmaPowerStarts.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
