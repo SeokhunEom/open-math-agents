@@ -1,0 +1,7 @@
+'SigmaResidueRatio.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueRatio.eval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueRatio.no_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueRatio.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueRatio.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueRatio.specialize_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidueRatio.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'SigmaScaling.change_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScaling.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScaling.no_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScaling.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScaling.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScaling.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScaling.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'SigmaNoFrames.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNoFrames.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNoFrames.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNoFrames.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNoFrames.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNoFrames.flat_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNoFrames.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

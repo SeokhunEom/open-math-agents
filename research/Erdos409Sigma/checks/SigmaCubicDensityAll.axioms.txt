@@ -1,0 +1,7 @@
+'SigmaCubicDensity.visit' depends on axioms: [propext, Quot.sound]
+'SigmaCubicDensity.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCubicDensity.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCubicDensity.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCubicDensity.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCubicDensity.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCubicDensity.total' depends on axioms: [propext, Classical.choice, Quot.sound]

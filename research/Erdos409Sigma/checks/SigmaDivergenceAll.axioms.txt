@@ -1,0 +1,8 @@
+'SigmaDivergence.change_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDivergence.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDivergence.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDivergence.stable_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDivergence.enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDivergence.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDivergence.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDivergence.small' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SigmaFrameSample.Row.ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFrameSample.Row.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFrameSample.Row.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFrameSample.Row.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFrameSample.Row.eq_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFrameSample.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

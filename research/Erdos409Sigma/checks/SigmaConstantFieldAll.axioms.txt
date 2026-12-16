@@ -1,0 +1,6 @@
+'SigmaConstantField.Rigid.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaConstantField.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaConstantField.subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaConstantField.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaConstantField.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaConstantField.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
