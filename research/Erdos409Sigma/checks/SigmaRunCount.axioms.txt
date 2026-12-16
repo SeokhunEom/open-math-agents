@@ -1,0 +1,3 @@
+'SigmaLong.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

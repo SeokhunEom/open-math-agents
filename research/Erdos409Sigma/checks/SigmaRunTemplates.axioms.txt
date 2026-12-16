@@ -1,0 +1,2 @@
+'SigmaLong.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.templates' depends on axioms: [propext, Classical.choice, Quot.sound]

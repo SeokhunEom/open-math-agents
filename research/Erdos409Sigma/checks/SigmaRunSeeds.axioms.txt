@@ -1,0 +1,2 @@
+'SigmaLong.seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.diversity' depends on axioms: [propext, Classical.choice, Quot.sound]

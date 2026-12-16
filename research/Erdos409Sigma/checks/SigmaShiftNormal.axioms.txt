@@ -1,0 +1,5 @@
+'SigmaShift.Free.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.Free.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.Free.out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.Free.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]

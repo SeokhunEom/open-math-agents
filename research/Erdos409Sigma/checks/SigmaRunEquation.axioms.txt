@@ -1,0 +1,4 @@
+'SigmaLong.num_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.eqn_bi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.proper' depends on axioms: [propext, Classical.choice, Quot.sound]

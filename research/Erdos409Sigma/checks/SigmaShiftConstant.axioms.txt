@@ -1,0 +1,2 @@
+'SigmaShift.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]

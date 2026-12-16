@@ -1,0 +1,4 @@
+'SigmaLong.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.integer_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.different' depends on axioms: [propext, Classical.choice, Quot.sound]

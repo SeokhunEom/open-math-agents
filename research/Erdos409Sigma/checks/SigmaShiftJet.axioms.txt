@@ -1,0 +1,2 @@
+'SigmaShift.Move.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.compare' depends on axioms: [propext, Classical.choice, Quot.sound]

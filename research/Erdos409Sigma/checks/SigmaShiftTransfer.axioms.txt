@@ -1,0 +1,3 @@
+'SigmaShift.phi_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.spread' depends on axioms: [propext, Classical.choice, Quot.sound]

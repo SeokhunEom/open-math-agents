@@ -1,0 +1,3 @@
+'SigmaLong.free_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.eval' depends on axioms: [propext, Classical.choice, Quot.sound]

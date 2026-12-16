@@ -1,0 +1,8 @@
+'SigmaLong.thin_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.Thin.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.Thin.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.largeFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.thin_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLong.at_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
