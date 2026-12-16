@@ -1,0 +1,2 @@
+'SigmaOrbit.shift_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]

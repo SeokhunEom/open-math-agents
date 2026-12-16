@@ -1,0 +1,2 @@
+'SigmaOrbit.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.box' depends on axioms: [propext, Classical.choice, Quot.sound]

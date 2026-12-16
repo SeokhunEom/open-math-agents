@@ -1,0 +1,8 @@
+'SigmaOrbit.kill_add' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.kill_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.numeral' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.first' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.second' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.simple' depends on axioms: [propext, Classical.choice, Quot.sound]

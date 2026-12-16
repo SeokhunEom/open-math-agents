@@ -1,0 +1,8 @@
+'SigmaOrbit.after' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.cutoff' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.eval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_sub' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaOrbit.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.axis_flow' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.choose_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]

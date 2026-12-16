@@ -1,0 +1,2 @@
+'SigmaOrbit.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]

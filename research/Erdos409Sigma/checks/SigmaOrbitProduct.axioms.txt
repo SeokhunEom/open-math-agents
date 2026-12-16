@@ -1,0 +1,4 @@
+'SigmaOrbit.kill_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.term_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

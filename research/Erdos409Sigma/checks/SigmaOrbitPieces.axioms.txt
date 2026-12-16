@@ -1,0 +1,3 @@
+'SigmaOrbit.boundedHeight_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.finite_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.one_boundedHeight' depends on axioms: [propext, Classical.choice, Quot.sound]

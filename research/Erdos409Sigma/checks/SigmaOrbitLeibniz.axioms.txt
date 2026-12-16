@@ -1,0 +1,4 @@
+'SigmaOrbit.iter_add' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.iter_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.iter_fixed' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]

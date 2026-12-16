@@ -1,0 +1,6 @@
+'SigmaOrbit.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.held_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.held_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.held_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.held' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.find_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaOrbit.Place.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.iterate_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.Place.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.Vanishes.unique' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.Vanishes.mul' depends on axioms: [propext, Classical.choice, Quot.sound]

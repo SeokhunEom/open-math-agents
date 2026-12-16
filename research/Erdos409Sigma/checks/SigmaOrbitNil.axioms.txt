@@ -1,0 +1,4 @@
+'SigmaOrbit.nil_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.nil_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.nil_of_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.second_order' depends on axioms: [propext, Classical.choice, Quot.sound]

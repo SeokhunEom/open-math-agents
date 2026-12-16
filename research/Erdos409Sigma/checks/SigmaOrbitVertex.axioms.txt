@@ -1,0 +1,1 @@
+'SigmaOrbit.at_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]

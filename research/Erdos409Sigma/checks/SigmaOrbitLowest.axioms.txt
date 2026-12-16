@@ -1,0 +1,3 @@
+'SigmaOrbit.under' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.Floor.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

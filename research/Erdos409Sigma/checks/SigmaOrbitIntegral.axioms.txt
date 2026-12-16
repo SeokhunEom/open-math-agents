@@ -1,0 +1,2 @@
+'SigmaOrbit.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.escape' depends on axioms: [propext, Classical.choice, Quot.sound]

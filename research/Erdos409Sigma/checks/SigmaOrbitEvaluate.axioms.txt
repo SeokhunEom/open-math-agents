@@ -1,0 +1,5 @@
+'SigmaOrbit.stop_at' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.take_one' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.eval_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.eval_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaOrbit.mixed' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

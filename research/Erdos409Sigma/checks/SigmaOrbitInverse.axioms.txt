@@ -1,0 +1,2 @@
+'SigmaOrbit.explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]

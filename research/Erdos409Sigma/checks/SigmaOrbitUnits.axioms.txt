@@ -1,0 +1,3 @@
+'SigmaOrbit.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.inv_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]

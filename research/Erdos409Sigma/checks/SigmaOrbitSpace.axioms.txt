@@ -1,0 +1,6 @@
+'SigmaOrbit.include_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.product_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.mem_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.contains' depends on axioms: [propext, Classical.choice, Quot.sound]

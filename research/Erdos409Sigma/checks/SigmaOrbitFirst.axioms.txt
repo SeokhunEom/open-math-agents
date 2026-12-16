@@ -1,0 +1,5 @@
+'SigmaOrbit.eigen_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.Place.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.Place.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.Place.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.Place.first' depends on axioms: [propext, Classical.choice, Quot.sound]

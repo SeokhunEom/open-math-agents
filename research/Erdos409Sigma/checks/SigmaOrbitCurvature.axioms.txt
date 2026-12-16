@@ -1,0 +1,3 @@
+'SigmaOrbit.ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrbit.terminal_order' depends on axioms: [propext, Quot.sound]
+'SigmaOrbit.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
