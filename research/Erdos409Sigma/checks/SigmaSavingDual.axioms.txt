@@ -1,0 +1,3 @@
+'SigmaSaving.root_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.prime_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.front' depends on axioms: [propext, Classical.choice, Quot.sound]

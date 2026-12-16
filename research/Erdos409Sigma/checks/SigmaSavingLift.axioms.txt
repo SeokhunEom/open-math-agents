@@ -1,0 +1,5 @@
+'SigmaSaving.sum_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.lift_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.lift_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.lift_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.shift_back' depends on axioms: [propext, Classical.choice, Quot.sound]

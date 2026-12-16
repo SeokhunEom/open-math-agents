@@ -1,0 +1,4 @@
+'SigmaSaving.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]

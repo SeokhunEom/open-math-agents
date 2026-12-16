@@ -1,0 +1,2 @@
+'SigmaSaving.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.four_transitions' depends on axioms: [propext, Classical.choice, Quot.sound]

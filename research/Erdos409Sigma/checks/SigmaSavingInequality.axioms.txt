@@ -1,0 +1,3 @@
+'SigmaSaving.Boxes.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.Boxes.points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.Boxes.det' depends on axioms: [propext, Classical.choice, Quot.sound]

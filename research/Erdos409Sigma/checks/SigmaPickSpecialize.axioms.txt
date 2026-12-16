@@ -1,0 +1,3 @@
+'SigmaPick.specialize_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPick.specialize_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPick.lift_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaPeel.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeel.step' depends on axioms: [propext, Classical.choice, Quot.sound]

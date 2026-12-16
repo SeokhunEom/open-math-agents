@@ -1,0 +1,2 @@
+'SigmaSaving.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.common_four' depends on axioms: [propext, Classical.choice, Quot.sound]

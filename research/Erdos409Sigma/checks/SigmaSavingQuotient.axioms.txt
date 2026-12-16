@@ -1,0 +1,5 @@
+'SigmaSaving.initial_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.shared_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.shared_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.Quotients.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.Quotients.dual' depends on axioms: [propext, Classical.choice, Quot.sound]

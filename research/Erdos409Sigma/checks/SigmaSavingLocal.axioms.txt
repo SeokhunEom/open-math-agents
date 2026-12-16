@@ -1,0 +1,4 @@
+'SigmaSaving.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.large_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.swap_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.keep_root' depends on axioms: [propext, Classical.choice, Quot.sound]

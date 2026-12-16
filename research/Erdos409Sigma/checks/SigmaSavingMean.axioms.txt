@@ -1,0 +1,2 @@
+'SigmaSaving.fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

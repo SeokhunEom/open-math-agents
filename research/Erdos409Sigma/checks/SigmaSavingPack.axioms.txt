@@ -1,0 +1,4 @@
+'SigmaSaving.Pack.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.Pack.qpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.Pack.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.Pack.gain' depends on axioms: [propext, Classical.choice, Quot.sound]

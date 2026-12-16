@@ -1,0 +1,3 @@
+'SigmaPeel.Covers.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeel.rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeel.cover' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaSaving.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
