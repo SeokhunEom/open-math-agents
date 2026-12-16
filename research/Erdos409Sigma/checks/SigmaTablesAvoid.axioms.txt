@@ -1,0 +1,2 @@
+'SigmaTables.log_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

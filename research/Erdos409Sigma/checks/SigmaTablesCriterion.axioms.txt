@@ -1,0 +1,2 @@
+'SigmaTables.unavailable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

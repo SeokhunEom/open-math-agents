@@ -1,0 +1,3 @@
+'SigmaTables.low_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.step' depends on axioms: [propext]
+'SigmaTables.room' depends on axioms: [propext, Classical.choice, Quot.sound]

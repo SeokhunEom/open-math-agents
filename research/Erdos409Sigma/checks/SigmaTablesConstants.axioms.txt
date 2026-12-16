@@ -1,0 +1,4 @@
+'SigmaTables.mem_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.plain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.initial' depends on axioms: [propext, Classical.choice, Quot.sound]

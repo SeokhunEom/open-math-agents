@@ -1,0 +1,3 @@
+'SigmaTables.tabulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.choose_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

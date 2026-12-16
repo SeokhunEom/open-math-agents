@@ -1,0 +1,2 @@
+'SigmaTables.broad_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.forced' depends on axioms: [propext, Classical.choice, Quot.sound]

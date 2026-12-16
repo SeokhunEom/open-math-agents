@@ -1,0 +1,2 @@
+'SigmaTables.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.finite_span' depends on axioms: [propext, Classical.choice, Quot.sound]

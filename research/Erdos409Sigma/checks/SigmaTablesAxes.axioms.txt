@@ -1,0 +1,3 @@
+'SigmaTables.axes.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.axes_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.original' depends on axioms: [propext, Classical.choice, Quot.sound]

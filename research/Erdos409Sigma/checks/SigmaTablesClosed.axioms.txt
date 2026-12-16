@@ -1,0 +1,2 @@
+'SigmaTables.poly_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.read_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

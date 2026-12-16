@@ -1,0 +1,3 @@
+'SigmaTables.squeeze' depends on axioms: [propext]
+'SigmaTables.broad_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.Broad.map' depends on axioms: [propext, Classical.choice, Quot.sound]

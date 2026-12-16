@@ -1,0 +1,2 @@
+'SigmaTables.insert_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.scale_first' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaTables.support_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

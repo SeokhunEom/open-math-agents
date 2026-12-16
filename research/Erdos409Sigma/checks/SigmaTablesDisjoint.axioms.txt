@@ -1,0 +1,3 @@
+'SigmaTables.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaTables.presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.axes.member' depends on axioms: [propext, Classical.choice, Quot.sound]

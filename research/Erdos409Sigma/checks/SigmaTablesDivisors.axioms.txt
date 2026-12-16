@@ -1,0 +1,3 @@
+'SigmaTables.listed.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.listed.dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.listed.mul' depends on axioms: [propext, Classical.choice, Quot.sound]

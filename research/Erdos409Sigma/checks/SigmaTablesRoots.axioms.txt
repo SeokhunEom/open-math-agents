@@ -1,0 +1,2 @@
+'SigmaTables.polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.roots' depends on axioms: [propext, Classical.choice, Quot.sound]

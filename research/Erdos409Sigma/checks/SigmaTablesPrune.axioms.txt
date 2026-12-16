@@ -1,0 +1,3 @@
+'SigmaTables.points_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.points_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTables.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
