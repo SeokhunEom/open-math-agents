@@ -1,0 +1,3 @@
+'SigmaExtended.Route.scale_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaExtended.Route.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaExtended.safe_of_move' depends on axioms: [propext, Classical.choice, Quot.sound]

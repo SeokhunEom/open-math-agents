@@ -1,0 +1,2 @@
+'SigmaWide.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.common' depends on axioms: [propext, Classical.choice, Quot.sound]

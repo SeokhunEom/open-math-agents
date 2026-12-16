@@ -1,0 +1,4 @@
+'SigmaBand.Segment.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.Segment.factor_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.Segment.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.Segment.represent' depends on axioms: [propext, Classical.choice, Quot.sound]

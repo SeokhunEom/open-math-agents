@@ -1,0 +1,3 @@
+'SigmaBand.quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.curve' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaBand.Segment.no_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.precise' depends on axioms: [propext, Classical.choice, Quot.sound]

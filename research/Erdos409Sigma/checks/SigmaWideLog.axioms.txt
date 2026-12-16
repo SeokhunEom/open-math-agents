@@ -1,0 +1,2 @@
+'SigmaWide.Track.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.margins' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaLocalization.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocalization.inverse_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocalization.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocalization.integral' depends on axioms: [propext, Classical.choice, Quot.sound]

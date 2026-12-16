@@ -1,0 +1,2 @@
+'SigmaBand.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaBand.Segment.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.Segment.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBand.Segment.expression' depends on axioms: [propext, Classical.choice, Quot.sound]

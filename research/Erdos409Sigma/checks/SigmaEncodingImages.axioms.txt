@@ -1,0 +1,2 @@
+'SigmaEncoding.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEncoding.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaWide.Track.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.free' depends on axioms: [propext, Classical.choice, Quot.sound]

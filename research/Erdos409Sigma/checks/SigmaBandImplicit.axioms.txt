@@ -1,0 +1,1 @@
+'SigmaBand.regular_Q' depends on axioms: [propext, Classical.choice, Quot.sound]

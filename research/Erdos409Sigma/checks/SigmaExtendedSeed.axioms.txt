@@ -1,0 +1,2 @@
+'SigmaExtended.Seed.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaExtended.Seed.after' depends on axioms: [propext, Classical.choice, Quot.sound]

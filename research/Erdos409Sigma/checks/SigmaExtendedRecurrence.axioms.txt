@@ -1,0 +1,4 @@
+'SigmaExtended.Shift.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaExtended.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaExtended.Structured.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaExtended.Structured.extend' depends on axioms: [propext, Classical.choice, Quot.sound]

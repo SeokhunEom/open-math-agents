@@ -1,0 +1,2 @@
+'SigmaProductGrowth.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProductGrowth.descend' depends on axioms: [propext, Classical.choice, Quot.sound]

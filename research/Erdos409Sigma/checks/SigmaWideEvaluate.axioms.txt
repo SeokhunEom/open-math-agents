@@ -1,0 +1,1 @@
+'SigmaWide.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
