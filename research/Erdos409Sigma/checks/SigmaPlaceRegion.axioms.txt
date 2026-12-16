@@ -1,0 +1,3 @@
+'SigmaPlace.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.region.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.region.room' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaPlace.fall_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.fall_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.table_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.nat_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.prime_nz' depends on axioms: [propext, Classical.choice, Quot.sound]

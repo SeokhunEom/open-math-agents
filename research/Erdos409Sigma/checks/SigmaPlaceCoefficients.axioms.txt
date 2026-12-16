@@ -1,0 +1,2 @@
+'SigmaPlace.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.poly_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

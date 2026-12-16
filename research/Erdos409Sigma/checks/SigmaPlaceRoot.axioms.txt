@@ -1,0 +1,2 @@
+'SigmaPlace.no_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.extend_axis' depends on axioms: [propext, Classical.choice, Quot.sound]

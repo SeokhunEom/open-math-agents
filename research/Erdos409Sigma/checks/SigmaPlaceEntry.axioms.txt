@@ -1,0 +1,2 @@
+'SigmaPlace.nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.lift_entry' depends on axioms: [propext, Classical.choice, Quot.sound]

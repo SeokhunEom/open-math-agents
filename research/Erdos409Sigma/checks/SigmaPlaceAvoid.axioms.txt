@@ -1,0 +1,3 @@
+'SigmaPlace.Window.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.Window.inverse_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.Window.line' depends on axioms: [propext, Classical.choice, Quot.sound]

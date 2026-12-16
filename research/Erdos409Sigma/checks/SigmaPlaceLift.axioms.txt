@@ -1,0 +1,2 @@
+'SigmaPlace.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

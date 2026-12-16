@@ -1,0 +1,3 @@
+'SigmaPlace.Window.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.Window.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.Window.clear' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaPlace.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.equations' depends on axioms: [propext, Classical.choice, Quot.sound]

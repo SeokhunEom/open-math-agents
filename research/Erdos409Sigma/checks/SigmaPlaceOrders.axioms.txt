@@ -1,0 +1,2 @@
+'SigmaPlace.invertible.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.separate' depends on axioms: [propext, Classical.choice, Quot.sound]

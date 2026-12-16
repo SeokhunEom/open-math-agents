@@ -1,0 +1,2 @@
+'SigmaPlace.mem_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.nat_place' depends on axioms: [propext, Classical.choice, Quot.sound]

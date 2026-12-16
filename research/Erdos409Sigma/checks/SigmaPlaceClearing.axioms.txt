@@ -1,0 +1,3 @@
+'SigmaPlace.clear_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.const_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.Window.tangent_table' depends on axioms: [propext, Classical.choice, Quot.sound]

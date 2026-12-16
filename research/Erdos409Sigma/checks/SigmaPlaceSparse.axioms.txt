@@ -1,0 +1,2 @@
+'SigmaPlace.sparse_of_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]

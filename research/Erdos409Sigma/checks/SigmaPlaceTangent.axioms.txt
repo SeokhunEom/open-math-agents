@@ -1,0 +1,2 @@
+'SigmaPlace.Window.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlace.Window.test' depends on axioms: [propext, Classical.choice, Quot.sound]
