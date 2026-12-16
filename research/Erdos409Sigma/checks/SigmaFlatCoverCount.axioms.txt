@@ -1,0 +1,3 @@
+'SigmaFlatCover.piecewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlatCover.Blocks.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlatCover.Blocks.count' depends on axioms: [propext, Classical.choice, Quot.sound]

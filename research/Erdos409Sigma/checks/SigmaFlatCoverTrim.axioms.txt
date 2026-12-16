@@ -1,0 +1,3 @@
+'SigmaFlatCover.refine_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlatCover.trimmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlatCover.Clean.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

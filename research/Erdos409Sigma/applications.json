@@ -924,5 +924,21 @@
   "SigmaReverseSimultaneous.lean": "be4adcc5b240fe12e6d4fd093b4340b3c1e98eeb7698fc01c344404b23fa4fb1",
   "SigmaReverseCover.lean": "95a23487cb6ebd76d7d66edc1308f1917587a4a65a813cbdd2cb2083861d5c7d",
   "SigmaReverseEquations.lean": "0141bc18994706976b860d48aaa20efaa97249fc3ca5d08e73be94720e90ec45",
-  "SigmaReverseLogarithmic.lean": "cd36c8cf3c7f8940675f558e4d532e7f5c9c1e2e021209a1a9889db007c554a3"
+  "SigmaReverseLogarithmic.lean": "cd36c8cf3c7f8940675f558e4d532e7f5c9c1e2e021209a1a9889db007c554a3",
+  "SigmaFlatCoverKernel.lean": "c1df56a46933cf6d8d37036b7889ab43809f44fac4d84d21765bd14c887753b7",
+  "SigmaFlatCoverTrim.lean": "ed13f24edabef227efe57823b0631069d3b494e6670ca5586d4639c95ed47164",
+  "SigmaFlatCoverWitness.lean": "4d19100f335a48239943c5fb095e9847833fd5608c8a7c72fd5fca09cfe3f779",
+  "SigmaFlatCoverExtend.lean": "0847a90ea81477d8269f39684d6f24252da48f71f5769e7ca318a00c3afbc30c",
+  "SigmaFlatCoverBound.lean": "fcc8a1682f88a6a15014bddd9e4882a199876f52b8050de9fd0edfeddb0e1262",
+  "SigmaFlatCoverCount.lean": "1f6c3607d12d6f53ec23db2086d08e7ac6d8298e4c8b61b3cf03e885b030fc7c",
+  "SigmaFlatCoverMore.lean": "2ce50591619d667ec9d3e8c804f1d06271ffeafd034e4050e50c65252b4b963e",
+  "SigmaFlatCoverCover.lean": "3d3036e1f8f241fb9219d3975bf7b926033c0c790b17c12a9ddd6feb3b21dc0a",
+  "SigmaFlatCoverExponent.lean": "4785ec82cd2f6ece1c0d97477545d6e3c15e9f252518672b39db0d500365d6a5",
+  "SigmaFlatCoverEvaluation.lean": "868480ebbb0eb9fe499cbe2b2034649045285513ac84ef5ba8e927d53e36704b",
+  "SigmaFlatCoverRecords.lean": "b7b32a049a2303f11564a808f4bec158a937caa089416da872e08240aa0e77e6",
+  "SigmaFlatCoverStates.lean": "0a7d41a4822a01574d0d08dd51787394f1fae26c251c00611e18b478f2a51af1",
+  "SigmaFlatCoverRules.lean": "9a46c848f72e773bbf55200868d981341509a362ead24262a3eb3ffaad217144",
+  "SigmaFlatCoverSurfaces.lean": "9fa55d77c49e0ca0beca8c526dbcc911a0f1905ec861dcc35ca900783b7d680c",
+  "SigmaFlatCoverSubspaces.lean": "bc74e407abd38eb98713e21dcd1257903d1e0cc934b1238883f4fc7b01d65338",
+  "SigmaFlatCoverPrograms.lean": "2a15d905430772bf8264bf90932b4ba13df71d3bdcc3634dad834a6d09f9c835"
 }

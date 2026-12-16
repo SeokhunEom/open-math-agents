@@ -1,0 +1,2 @@
+'SigmaFlatCover.empty_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlatCover.cover' depends on axioms: [propext, Classical.choice, Quot.sound]

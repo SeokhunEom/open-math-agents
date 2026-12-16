@@ -1,0 +1,1 @@
+'SigmaFlatCover.Blocks.more' depends on axioms: [propext, Classical.choice, Quot.sound]
