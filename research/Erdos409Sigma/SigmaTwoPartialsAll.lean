@@ -143,35 +143,44 @@ structure Slow (B : ℕ → ℕ) : Prop where
 
 variable {u : Ultrafilter ℕ} {N x B : ℕ → ℕ}
 
-theorem constant {C : ℕ} (p : 0<C) : Slow (fun _ => C) :=
-  ⟨fun _ => p, fun k => (Real.tendsto_log_atTop.comp tendsto_natCast_atTop_atTop).eventually
+structure Cap (B : ℕ → ℕ) : Prop where
+  pos : ∀ n, 0 < B n
+  moderate : ∀ k : ℝ, 0 < k → ∀ᶠ n : ℕ in atTop, k * log (B n) < log n
+
+lemma Slow.cap (p : Slow B) : Cap B := by
+  refine ⟨p.pos,fun k hk => ?_⟩
+  filter_upwards [p.below k] with n h
+  exact lt_of_le_of_lt (mul_le_mul_of_nonneg_left (Real.log_le_self (Nat.cast_nonneg _)) hk.le) h
+
+theorem constant {C : ℕ} (p : 0<C) : Cap (fun _ => C) :=
+  Slow.cap ⟨fun _ => p, fun k => (Real.tendsto_log_atTop.comp tendsto_natCast_atTop_atTop).eventually
     (eventually_gt_atTop (k*(C:ℝ)))⟩
 
-lemma Slow.unit (p : Slow B) (n : ℕ) : 1 ≤ (B n:ℝ) := by exact_mod_cast p.pos n
+lemma Cap.unit (p : Cap B) (n : ℕ) : 1 ≤ (B n:ℝ) := by exact_mod_cast p.pos n
 
-lemma Slow.cheap (p : Slow B) (l : Tendsto N u atTop) :
+lemma Cap.cheap (p : Cap B) (l : Tendsto N u atTop) :
     Tiny u (rate N) (fun i => log (B (N i))) := by
   intro ε he
-  filter_upwards [l.eventually (p.below (1/ε))] with i h
-  have a : (B (N i):ℝ) < ε * log (N i) := by
-    rw [div_mul_eq_mul_div,one_mul] at h
-    exact (div_lt_iff₀' he).mp h
-  exact ((Real.log_le_self (Nat.cast_nonneg _)).trans_lt a).le
+  filter_upwards [l.eventually (p.moderate (1/ε) (by positivity))] with i h
+  rw [div_mul_eq_mul_div,one_mul] at h
+  exact ((div_lt_iff₀' he).mp h).le
 
-lemma Slow.cube (p : Slow B) : ∀ᶠ n : ℕ in atTop, (B n)^3 ≤ n := by
-  filter_upwards [p.below 3,eventually_gt_atTop 0] with n h g
+lemma Cap.cube (p : Cap B) : ∀ᶠ n : ℕ in atTop, (B n)^3 ≤ n := by
+  filter_upwards [p.moderate 3 (by norm_num),eventually_gt_atTop 0] with n h g
   have v : 0 < (B n:ℝ) := by exact_mod_cast p.pos n
   suffices (B n:ℝ)^3 ≤ n by exact_mod_cast this
   rw [←Real.log_le_log_iff (by positivity) (by positivity),Real.log_pow]
-  have := Real.log_le_self v.le
-  push_cast
-  linarith
+  exact_mod_cast h.le
 
-lemma Slow.triple (p : Slow B) : ∀ᶠ n : ℕ in atTop, 3*B n < n := by
-  filter_upwards [p.below 3,eventually_gt_atTop 0] with n h g
-  exact_mod_cast h.trans_le (Real.log_le_self (Nat.cast_nonneg _))
+lemma Cap.triple (p : Cap B) : ∀ᶠ n : ℕ in atTop, 3*B n < n := by
+  filter_upwards [p.cube,eventually_gt_atTop 3] with n h g
+  by_cases w : B n≤1
+  · omega
+  have d : 3 < (B n)^2 := by nlinarith
+  rw [pow_succ] at h
+  exact lt_of_lt_of_le (Nat.mul_lt_mul_of_pos_right d (p.pos n)) h
 
-lemma Slow.light (l : Tendsto N u atTop) (p : Slow B)
+lemma Cap.light (l : Tendsto N u atTop) (p : Cap B)
     (h : ∀ᶠ i in u,N i< x i ∧ x i≤ B (N i)*N i) :
     Light l (variableAt u x) := by
   refine ⟨nat_mem l x,fits_mk.mpr ((p.cheap l).mono ?_)⟩
@@ -181,11 +190,12 @@ lemma Slow.light (l : Tendsto N u atTop) (p : Slow B)
   rw [log_nat (ni.trans hi.1).ne',rate,sub_le_iff_le_add,←Real.log_mul (by positivity) (by positivity)]
   exact Real.log_le_log (by positivity) (by exact_mod_cast hi.2)
 
+#print axioms Slow.cap
 #print axioms constant
-#print axioms Slow.cheap
-#print axioms Slow.cube
-#print axioms Slow.triple
-#print axioms Slow.light
+#print axioms Cap.cheap
+#print axioms Cap.cube
+#print axioms Cap.triple
+#print axioms Cap.light
 end
 end SigmaEnvelope
 
@@ -207,7 +217,7 @@ open Real (log)
 variable {u : Ultrafilter ℕ} {N q a r b : ℕ → ℕ} {l : Tendsto N u atTop} {C : ℕ → ℕ}
 variable {P Q : Partial l} {x y : U u}
 
-theorem normalize (cp : SigmaEnvelope.Slow C) (d : Sample u N q a)
+theorem normalize (cp : SigmaEnvelope.Cap C) (d : Sample u N q a)
     (e : ∀ᶠ i in u, Window (C (N i)) (N i) (q i) (a i) (r i) (b i))
     (h : SigmaBracketBound.axes P Q (pair u q a))
     (m : x∈fieldAt (Set.range (pair u q a))) (f : Light l x) :
@@ -216,8 +226,8 @@ theorem normalize (cp : SigmaEnvelope.Slow C) (d : Sample u N q a)
   have t := state (step g)
   have v := slopes g h
   have n : ∀ m, 1≤ (C m:ℝ) := cp.unit
-  have hq := SigmaEnvelope.Slow.light l cp (x:=q) (e.mono fun _ i => ⟨i.edge.src.lq,i.upper.1⟩)
-  have ha := SigmaEnvelope.Slow.light l cp (x:=a) (e.mono fun _ i => ⟨i.edge.src.la,i.upper.2.1⟩)
+  have hq := SigmaEnvelope.Cap.light l cp (x:=q) (e.mono fun _ i => ⟨i.edge.src.lq,i.upper.1⟩)
+  have ha := SigmaEnvelope.Cap.light l cp (x:=a) (e.mono fun _ i => ⟨i.edge.src.la,i.upper.2.1⟩)
   rw [fieldAt,range] at m
   have p : IsAlgebraic (Plane (variableAt u q) (variableAt u a)) x := mem_acl.mp m
   constructor

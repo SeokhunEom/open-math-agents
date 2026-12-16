@@ -1,0 +1,4 @@
+'SigmaStripCover.power' depends on axioms: [propext]
+'SigmaStripCover.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.Narrow.larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.Narrow.join' depends on axioms: [propext, Classical.choice, Quot.sound]

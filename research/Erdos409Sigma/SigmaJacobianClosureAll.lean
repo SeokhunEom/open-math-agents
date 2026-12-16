@@ -292,7 +292,7 @@ variable {u : Ultrafilter ℕ} {N q a r b : ℕ → ℕ} {l : Tendsto N u atTop}
 variable {P Q : Partial l} {x y : U u}
 variable {w v s t : U u} {z : Bool → U u} {A : Set (U u)}
 
-theorem third (l : Tendsto N u atTop) {B : ℕ → ℕ} (cp : SigmaEnvelope.Slow B)
+theorem third (l : Tendsto N u atTop) {B : ℕ → ℕ} (cp : SigmaEnvelope.Cap B)
     (d : Sample u N q a) (h : ∀ᶠ i in u, Window (B (N i)) (N i) (q i) (a i) (r i) (b i)) :
     AlgebraicIndependent (Base l) (pair u q a) ∧
       Transcendental (Plane (variableAt u q) (variableAt u a)) (variableAt u r) := by
@@ -306,10 +306,10 @@ theorem third (l : Tendsto N u atTop) {B : ℕ → ℕ} (cp : SigmaEnvelope.Slow
   have li := original ai
   refine ⟨li,fun alg => ?_⟩
   obtain ⟨P,Q,j,m⟩ := axes_exist li
-  have xq := SigmaEnvelope.Slow.light l cp (x := q) (h.mono fun i e => ⟨e.edge.src.lq,e.upper.1⟩)
-  have xa := SigmaEnvelope.Slow.light l cp (x := a) (h.mono fun i e => ⟨e.edge.src.la,e.upper.2.1⟩)
-  have xr := SigmaEnvelope.Slow.light l cp (x := r) (h.mono fun i e => ⟨e.edge.dst.lq,e.upper.2.2.1⟩)
-  have xb := SigmaEnvelope.Slow.light l cp (x := b) (h.mono fun i e => ⟨e.edge.dst.la,e.upper.2.2.2⟩)
+  have xq := SigmaEnvelope.Cap.light l cp (x := q) (h.mono fun i e => ⟨e.edge.src.lq,e.upper.1⟩)
+  have xa := SigmaEnvelope.Cap.light l cp (x := a) (h.mono fun i e => ⟨e.edge.src.la,e.upper.2.1⟩)
+  have xr := SigmaEnvelope.Cap.light l cp (x := r) (h.mono fun i e => ⟨e.edge.dst.lq,e.upper.2.2.1⟩)
+  have xb := SigmaEnvelope.Cap.light l cp (x := b) (h.mono fun i e => ⟨e.edge.dst.la,e.upper.2.2.2⟩)
   have rb := large (x := b) l (h.mono fun i e => e.edge.dst.la.le)
   have v := step (h.mono fun i e => e.edge)
   apply impossible ai j m (h.mono fun _ e => e.edge.dst.lq.le)
@@ -344,7 +344,7 @@ variable {w v s t : U u} {z : Bool → U u} {A : Set (U u)}
 abbrev triple {K : Type} (q a r : K) :=
   Sum.elim (fun j : Bool => if j then q else a) (fun _ : Unit => r)
 
-theorem flexible (l : Tendsto N u atTop) {B : ℕ → ℕ} (cp : SigmaEnvelope.Slow B)
+theorem flexible (l : Tendsto N u atTop) {B : ℕ → ℕ} (cp : SigmaEnvelope.Cap B)
     (d : Sample u N q a) (h : ∀ᶠ i in u, Window (B (N i)) (N i) (q i) (a i) (r i) (b i)) :
     AlgebraicIndependent ℚ (triple (variableAt u q) (variableAt u a) (variableAt u r)) := by
   obtain ⟨p,t⟩ := third l cp d h

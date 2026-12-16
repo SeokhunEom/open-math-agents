@@ -1,0 +1,3 @@
+'SigmaStrip.Pick.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Wide.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Wide.project' depends on axioms: [propext, Classical.choice, Quot.sound]

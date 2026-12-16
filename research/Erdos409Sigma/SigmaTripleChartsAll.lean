@@ -453,17 +453,17 @@ lemma linear (l : Tendsto m u atTop) (cp : 0< C) (e : ∀ᶠ i in u,m i< q i ∧
 
 abbrev axes (u : Ultrafilter ℕ) (q a r : ℕ → ℕ) := ![variableAt u q,variableAt u a,variableAt u r]
 
-lemma mobile {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Slow B)
+lemma mobile {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Cap B)
     (e : ∀ᶠ i in u,m i< q i ∧ q i≤ B (m i)*m i) : Grade l (variableAt u q) 1 :=
-  grade_one.mpr (SigmaEnvelope.Slow.light l cp e)
+  grade_one.mpr (SigmaEnvelope.Cap.light l cp e)
 
-lemma fee {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Slow B) :
+lemma fee {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Cap B) :
     Loss u (rate m) (fun i => log ((B (m i):ℝ)^2)) := by
   refine ⟨fun i => Real.log_nonneg (one_le_pow₀ (cp.unit _)),?_⟩
   simp only [Real.log_pow]
   exact Tiny.mul (rate_top l) (cp.cheap l) (Nat.cast_nonneg 2)
 
-theorem cover {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Slow B)
+theorem cover {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Cap B)
     (s : ∀ᶠ i in u,Two (B (m i)) (m i) (q i) (a i) (r i) (b i) (z i) (c i))
     (k : Coordinates (axes u q a r) d) :
     Covered l (axes u q a r) d (variableAt u r^2*variableAt u z) := by

@@ -247,7 +247,7 @@ theorem rigid (h : Covered l x d g)
   have j := no_gain e v hq t.own (mul_ne_zero nq nr) (Loss.zero (rate_top l)) (contains v b) nz pay
   exact large_product l (q:=q) (r:=r) (p.mono fun _ i => ⟨i.low.le,i.high.le⟩) j
 
-theorem propagate {B : ℕ → ℕ} (h : Covered l x d g) (cp : SigmaEnvelope.Slow B)
+theorem propagate {B : ℕ → ℕ} (h : Covered l x d g) (cp : SigmaEnvelope.Cap B)
     (p : ∀ᶠ i in u,Step (m i) (q i) (a i) (r i) (b i) ∧ q i≠a i ∧ q i≤ B (m i)*m i)
     (s : variableAt u a*variableAt u q^2∈Hull x) :
     variableAt u q∈Hull x ∧ variableAt u a∈Hull x := by

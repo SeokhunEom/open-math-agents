@@ -1,0 +1,4 @@
+'SigmaStrip.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Offer.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Priced.ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Priced.nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]

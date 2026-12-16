@@ -92,7 +92,7 @@ lemma sparse (p : Slow B) (k : ℕ) (h : ∀ m, Family (B m) m (T m) (A m) (Q m)
   have g : ∃ᶠ m in atTop,m≤ k*(T m).card := by
     simpa only [Filter.Frequently,not_le] using y
   obtain ⟨u,s,l,d⟩ := SigmaDense.at_positions g
-  exact SigmaFrameSample.impossible l p
+  exact SigmaFrameSample.impossible l p.cap
     (sample d s p h (j:=0) (by decide)) (sample d s p h (j:=1) (by decide))
     (sample d s p h (j:=2) (by decide)) (sample d s p h (j:=3) (by decide))
 

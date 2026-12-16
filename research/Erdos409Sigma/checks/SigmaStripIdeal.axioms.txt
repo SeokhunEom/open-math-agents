@@ -1,0 +1,6 @@
+'SigmaStripCover.Mark.more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.Cheap.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.Cheap.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.Cheap.emptySet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.Cheap.union' depends on axioms: [propext, Classical.choice, Quot.sound]

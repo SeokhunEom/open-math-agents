@@ -1,0 +1,3 @@
+'SigmaStrip.strip_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.strip_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Shift.adjoin' depends on axioms: [propext, Classical.choice, Quot.sound]

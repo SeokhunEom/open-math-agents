@@ -1,0 +1,3 @@
+'SigmaStrip.from_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Avoid.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Avoid.ai' depends on axioms: [propext, Classical.choice, Quot.sound]

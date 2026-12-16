@@ -1,0 +1,3 @@
+'SigmaStrip.Priced.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.quo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.credit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaStripCover.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.Uncovered.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.Uncovered.diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -101,13 +101,13 @@ lemma Run.rowA : ∀ᶠ i in u,SigmaAddCoordinate.Row (C (N i)) (a i) (r i) (b i
   exact ⟨v.e.src.ap.pos,v.e.dst.qp.pos,v.e.dst.ap.pos,Nat.succ_pos _,v.e.unit_b.2.symm,
     v.ha.trans (Nat.mul_le_mul_left _ v.e.dst.lq.le)⟩
 
-lemma Run.rowQ (l : Tendsto N u atTop) (cp : SigmaEnvelope.Slow C) :
+lemma Run.rowQ (l : Tendsto N u atTop) (cp : SigmaEnvelope.Cap C) :
     ∀ᶠ i in u,SigmaAddCoordinate.Row (C (N i)) (q i) (r i) (b i) (slope (q i) (a i)) := by
   filter_upwards [h,l.eventually cp.triple] with i v hi
   exact ⟨v.e.src.qp.pos,v.e.dst.qp.pos,v.e.dst.ap.pos,by unfold SigmaTwoPartials.slope;positivity,
     unit_slope v.e hi v.ha,v.hq.trans (Nat.mul_le_mul_left _ v.e.dst.lq.le)⟩
 
-lemma Run.sat (l : Tendsto N u atTop) (cp : SigmaEnvelope.Slow C) (p : AlgebraicIndependent ℚ (axes u q a r)) :
+lemma Run.sat (l : Tendsto N u atTop) (cp : SigmaEnvelope.Cap C) (p : AlgebraicIndependent ℚ (axes u q a r)) :
     Saturated l (axes u q a r) := by
   obtain ⟨d,k⟩ := coordinates p
   exact ⟨d,_,cover l cp (h.mono fun _ v => v.toTwo) k⟩
@@ -149,7 +149,7 @@ variable {l : Tendsto N u atTop} {f : ℕ → ℕ} {x : Fin 3 → U u}
 variable (h : Run u C N q a r b z c)
 include h
 
-theorem Run.branchA (l : Tendsto N u atTop) (cp : SigmaEnvelope.Slow C)
+theorem Run.branchA (l : Tendsto N u atTop) (cp : SigmaEnvelope.Cap C)
     (p : AlgebraicIndependent ℚ (axes u q a r)) :
     Branch l (variableAt u q) (axes u q a r) (variableAt u a) (variableAt u r) := by
   let y := axes u q a r
@@ -176,7 +176,7 @@ theorem Run.branchA (l : Tendsto N u atTop) (cp : SigmaEnvelope.Slow C)
   · exact n
   exact r'.1
 
-theorem Run.branchQ (l : Tendsto N u atTop) (cp : SigmaEnvelope.Slow C)
+theorem Run.branchQ (l : Tendsto N u atTop) (cp : SigmaEnvelope.Cap C)
     (p : AlgebraicIndependent ℚ (axes u q a r)) :
     Branch l (variableAt u a) (axes u q a r) (variableAt u q) (variableAt u r) := by
   let y := axes u q a r
@@ -242,7 +242,7 @@ lemma axes_ind (p : Tendsto f v u) (i : AlgebraicIndependent ℚ (axes u q a r))
   rw [←axes_pull p]
   exact i.map' (f:=(pull p).toRatAlgHom) (pull p).injective
 
-theorem directions (l : Tendsto N u atTop) (cp : SigmaEnvelope.Slow C)
+theorem directions (l : Tendsto N u atTop) (cp : SigmaEnvelope.Cap C)
     (h : Run u C N q a r b z c) (i : AlgebraicIndependent ℚ (axes u q a r))
     (s : Rich u N q a) (t : Rich u N a q) :
     Direction l (axes u q a r) (variableAt u a) (variableAt u q) (variableAt u r) ∧

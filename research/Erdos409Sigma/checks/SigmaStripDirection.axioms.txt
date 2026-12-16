@@ -1,0 +1,2 @@
+'SigmaStrip.labeled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Wide.direction' depends on axioms: [propext, Classical.choice, Quot.sound]

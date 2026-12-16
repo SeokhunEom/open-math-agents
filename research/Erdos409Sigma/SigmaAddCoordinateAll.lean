@@ -258,7 +258,7 @@ open SigmaTripleCharts
 open SigmaGenericPair (variableAt)
 
 theorem arm {v f C : ℕ → ℕ}
-    (h : Covered l x d g) (p : SigmaEnvelope.Slow C)
+    (h : Covered l x d g) (p : SigmaEnvelope.Cap C)
     (t : ∀ᶠ i in u,Row (C (N i)) (a i) (r i) (b i) (s i))
     (step : ∀ᶠ i in u,SigmaThreeMin.Step (N i) (r i) (b i) (v i) (f i) ∧ r i≠b i ∧ r i≤ C (N i)*N i)
     (ha : Grade l (variableAt u a) 1) (n : variableAt u a∉Hull x)

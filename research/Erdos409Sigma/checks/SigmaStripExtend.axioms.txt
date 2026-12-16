@@ -1,0 +1,3 @@
+'SigmaStrip.singleton_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.begin_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Priced.push' depends on axioms: [propext, Classical.choice, Quot.sound]

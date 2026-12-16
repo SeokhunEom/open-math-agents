@@ -18,7 +18,7 @@ $$br^2+1=(a+1)\Phi(q).$$
 
 By [genericity](BRACKETBOUND.md), $q,a$ are algebraically independent over the field $H$ of sequences of subpower height in the multiplicative convention. Let $P_q,P_a$ be commuting partial derivatives over $H$ dual to these two variables. Let $K$ be the relative algebraic closure of $\mathbb Q(q,a)$ in the ultraproduct. Assume $r\in K$, so $b\in K$ as well. Write $S$ for the light elements of $K$. Their denominators are subpower and their logarithmic heights are at most $\log N+o(\log N)$.
 
-1. Both $D_q=rP_q$ and $D_a=rP_a$ [preserve $S$](SigmaTwoPartialsAll.lean#L210). The slopes for the shared-coordinate theorem are $(a+1)(2q+1)$ and $\Phi(q)$. The latter is a unit modulo $r$ by the displayed transition. For the former, if $r$ divides $2q+1$, the identity $4br^2=(a+1)(2q+1)^2+3a-1$ forces $r^2$ to divide $3a-1$. This fails at large scales.
+1. Both $D_q=rP_q$ and $D_a=rP_a$ [preserve $S$](SigmaTwoPartialsAll.lean#L220). The slopes for the shared-coordinate theorem are $(a+1)(2q+1)$ and $\Phi(q)$. The latter is a unit modulo $r$ by the displayed transition. For the former, if $r$ divides $2q+1$, the identity $4br^2=(a+1)(2q+1)^2+3a-1$ forces $r^2$ to divide $3a-1$. This fails at large scales.
 
 2. Put $J(x,y)=r(P_q x\,P_a y-P_a x\,P_q y)$. For $x,y\in S$ we must remove a factor of $r$ from the determinant of normalized derivatives. Call an element regular if it has subpower denominator. Then $rJ(x,y)$ is regular. Also $J(r,x)=[D_q,D_a]x$ is regular by the first step. The [minor identity](SigmaJacobianClosureAll.lean#L34)
 

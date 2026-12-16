@@ -1,0 +1,4 @@
+'SigmaStrip.Along.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Along.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Wide.list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Wide.trail' depends on axioms: [propext, Classical.choice, Quot.sound]

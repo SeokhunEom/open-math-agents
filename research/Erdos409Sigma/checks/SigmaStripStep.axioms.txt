@@ -1,0 +1,8 @@
+'SigmaStrip.Trail.prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Trail.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Trail.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Trail.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Trail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Trail.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.suffix_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.suffix_at' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -29,7 +29,7 @@ structure Three (C m q a r b z c v f : ℕ) : Prop extends Two C m q a r b z c w
   ne : z≠c
   hz : z≤ C*m
 
-lemma advance {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Slow B)
+lemma advance {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Cap B)
     (p : ∀ᶠ i in u,Three (B (m i)) (m i) (q i) (a i) (r i) (b i) (z i) (c i) (v i) (f i))
     (ai : AlgebraicIndependent ℚ (axes u q a r)) :
     variableAt u z∈Hull (axes u q a r) ∧ variableAt u c∈Hull (axes u q a r) := by

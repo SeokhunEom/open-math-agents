@@ -1,0 +1,6 @@
+'SigmaStripSample.Row.ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripSample.Row.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripSample.Row.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripSample.Row.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripSample.Row.eq_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripSample.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

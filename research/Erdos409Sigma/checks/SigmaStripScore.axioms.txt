@@ -1,0 +1,4 @@
+'SigmaStrip.Score.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Score.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.row' depends on axioms: [propext, Classical.choice, Quot.sound]

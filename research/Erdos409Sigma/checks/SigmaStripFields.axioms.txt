@@ -1,0 +1,8 @@
+'SigmaStrip.Free.ai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Free.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Free.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.meet_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

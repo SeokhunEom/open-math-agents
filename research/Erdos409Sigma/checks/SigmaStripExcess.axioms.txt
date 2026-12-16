@@ -1,0 +1,3 @@
+'SigmaStrip.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Spike.appendix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Spike.pair' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaStripSample.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripSample.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripSample.directions' depends on axioms: [propext, Classical.choice, Quot.sound]

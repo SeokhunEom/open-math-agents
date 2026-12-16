@@ -1,0 +1,3 @@
+'SigmaStripCover.Bound.increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.read' does not depend on any axioms
+'SigmaStripCover.cover' depends on axioms: [propext, Classical.choice, Quot.sound]

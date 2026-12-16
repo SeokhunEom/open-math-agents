@@ -43,11 +43,11 @@ structure Row (u : Ultrafilter ℕ) (C : ℕ → ℕ) (N q a r b z c v f : ℕ �
 variable (e : Row u C N q a r b z c v f)
 include e
 
-lemma Row.ind (l : Tendsto N u atTop) (p : SigmaEnvelope.Slow C) :
+lemma Row.ind (l : Tendsto N u atTop) (p : SigmaEnvelope.Cap C) :
     AlgebraicIndependent ℚ (axes u q a r) :=
   three (SigmaJacobianClosure.flexible l p e.sample (e.visits.mono fun _ g => g.w))
 
-lemma Row.generic (l : Tendsto N u atTop) (p : SigmaEnvelope.Slow C) :
+lemma Row.generic (l : Tendsto N u atTop) (p : SigmaEnvelope.Cap C) :
     Generic l 100 (input (variableAt u q) (variableAt u a)) := by
   change Generic l 100 (pair u q a)
   apply SigmaGenericPair.generic l e.sample.diffuse
@@ -93,7 +93,7 @@ variable {u : Ultrafilter ℕ} {N q a r b z c v f : ℕ → ℕ} {l : Tendsto N 
 variable (e : Row u C N q a r b z c v f)
 include e
 
-lemma Row.space (l : Tendsto N u atTop) (p : SigmaEnvelope.Slow C) :
+lemma Row.space (l : Tendsto N u atTop) (p : SigmaEnvelope.Cap C) :
     Space l (Hull (axes u q a r)) (variableAt u q) (variableAt u a) (variableAt u r)
       (variableAt u b) (variableAt u z) (variableAt u c) := by
   have i := e.ind l p
@@ -158,7 +158,7 @@ variable {u : Ultrafilter ℕ} {N q a r b z c v f : ℕ → ℕ} {l : Tendsto N 
 variable (e : Row u C N q a r b z c v f)
 include e
 
-lemma Row.frame (l : Tendsto N u atTop) (p : SigmaEnvelope.Slow C) :
+lemma Row.frame (l : Tendsto N u atTop) (p : SigmaEnvelope.Cap C) :
     ∃ D E, Frame l (Hull (axes u q a r)) (variableAt u q) (variableAt u a) (variableAt u r) D E := by
   have w : SigmaDirections.Run u C N q a r b z c :=
     e.visits.mono fun _ j => ⟨j.t.toTwo,j.ne⟩
@@ -166,7 +166,7 @@ lemma Row.frame (l : Tendsto N u atTop) (p : SigmaEnvelope.Slow C) :
     e.sample.first e.sample.second
   exact ⟨D,E,s,t,k,j,m,n⟩
 
-lemma Row.eq_next (l : Tendsto N u atTop) (p : SigmaEnvelope.Slow C)
+lemma Row.eq_next (l : Tendsto N u atTop) (p : SigmaEnvelope.Cap C)
     (i : AlgebraicIndependent ℚ (axes u r b z)) : Hull (axes u r b z)=Hull (axes u q a r) := by
   have s := e.space l p
   have h : Hull (axes u r b z)≤ Hull (axes u q a r) := by
@@ -221,7 +221,7 @@ open SigmaNoTranslation (input)
 
 variable {u : Ultrafilter ℕ} {N q a r b z c v f : ℕ → ℕ} {l : Tendsto N u atTop} {C : ℕ → ℕ}
 
-theorem impossible {p o x y i j : ℕ → ℕ} (l : Tendsto N u atTop) (cp : SigmaEnvelope.Slow C)
+theorem impossible {p o x y i j : ℕ → ℕ} (l : Tendsto N u atTop) (cp : SigmaEnvelope.Cap C)
     (e₀ : Row u C N p o q a r b z c) (e₁ : Row u C N q a r b z c v f)
     (e₂ : Row u C N r b z c v f x y) (e₃ : Row u C N z c v f x y i j) : False := by
   have s₀ := e₀.space l cp

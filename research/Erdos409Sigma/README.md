@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Local curve constraints
+
+[The strip theorem](STRIP.md) covers all six-step prime chains with their first six heights at most $N^{3+1/d}$ for an absolute $d>0$. One of the first four positions belongs to a set of at most $N^{0.99}$ exceptions or lies, up to order, in a set covered on each narrow strip by boundedly many curves of bounded degree. Counting the hits on those curves remains open.
+
 ## A cubic times logarithm lower bound
 
 [The stronger estimate](LOGGROWTH.md) gives absolute constants $K,J$ such that every hypothetical counterexample to R2.H2 satisfies $j^3\lfloor\log_2 j\rfloor<Kx_j$ for every $j\ge J$. It follows from a uniform count for families of short prime chains in boxes with a slowly increasing multiplier.

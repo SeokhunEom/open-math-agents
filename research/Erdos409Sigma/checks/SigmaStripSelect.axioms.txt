@@ -1,0 +1,4 @@
+'SigmaStrip.cost_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.pass_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.cheapest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStrip.Wide.pick' depends on axioms: [propext, Classical.choice, Quot.sound]

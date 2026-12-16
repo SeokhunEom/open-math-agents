@@ -1,0 +1,2 @@
+'SigmaStripCover.Uncovered.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.system' depends on axioms: [propext, Classical.choice, Quot.sound]

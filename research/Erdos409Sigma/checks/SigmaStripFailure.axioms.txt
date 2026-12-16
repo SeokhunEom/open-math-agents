@@ -1,0 +1,3 @@
+'SigmaStripCover.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStripCover.confined' depends on axioms: [propext, Classical.choice, Quot.sound]
