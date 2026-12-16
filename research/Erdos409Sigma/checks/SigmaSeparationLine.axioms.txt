@@ -1,0 +1,3 @@
+'SigmaSeparation.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSeparation.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSeparation.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]

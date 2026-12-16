@@ -1,0 +1,3 @@
+'SigmaAffine.rate_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.rate_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.first_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

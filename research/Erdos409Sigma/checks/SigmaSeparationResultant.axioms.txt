@@ -1,0 +1,2 @@
+'SigmaSeparation.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSeparation.specialise' depends on axioms: [propext, Classical.choice, Quot.sound]

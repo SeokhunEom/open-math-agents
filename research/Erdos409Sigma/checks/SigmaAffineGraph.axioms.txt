@@ -1,0 +1,3 @@
+'SigmaAffine.graph_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.linkH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.imageH' depends on axioms: [propext, Classical.choice, Quot.sound]

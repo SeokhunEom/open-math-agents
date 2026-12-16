@@ -1,0 +1,6 @@
+'SigmaAffine.Link.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.pow' depends on axioms: [propext, Classical.choice, Quot.sound]

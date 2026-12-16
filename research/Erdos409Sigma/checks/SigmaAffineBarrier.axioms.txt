@@ -1,0 +1,2 @@
+'SigmaAffine.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

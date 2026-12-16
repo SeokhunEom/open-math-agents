@@ -1,0 +1,3 @@
+'SigmaAffine.same_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.linkQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.not_lone' depends on axioms: [propext, Classical.choice, Quot.sound]

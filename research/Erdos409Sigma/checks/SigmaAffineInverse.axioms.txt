@@ -1,0 +1,4 @@
+'SigmaAffine.Link.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.raise' depends on axioms: [propext, Classical.choice, Quot.sound]

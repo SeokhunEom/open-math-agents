@@ -1,0 +1,2 @@
+'SigmaAffine.commute_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]

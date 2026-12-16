@@ -1,0 +1,2 @@
+'SigmaSeparation.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSeparation.no_poles' depends on axioms: [propext, Classical.choice, Quot.sound]

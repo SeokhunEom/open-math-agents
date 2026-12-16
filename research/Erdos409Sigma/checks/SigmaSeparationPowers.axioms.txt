@@ -1,0 +1,2 @@
+'SigmaSeparation.powers' depends on axioms: [propext, Quot.sound]
+'SigmaSeparation.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

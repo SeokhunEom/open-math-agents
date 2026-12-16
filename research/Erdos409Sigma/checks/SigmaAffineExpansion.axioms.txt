@@ -1,0 +1,2 @@
+'SigmaAffine.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.slope_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

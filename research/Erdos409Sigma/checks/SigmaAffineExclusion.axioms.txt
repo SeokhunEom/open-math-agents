@@ -1,0 +1,2 @@
+'SigmaAffine.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

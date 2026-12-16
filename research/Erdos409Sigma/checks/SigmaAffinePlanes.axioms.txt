@@ -1,0 +1,2 @@
+'SigmaAffine.lift_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.planes' depends on axioms: [propext, Classical.choice, Quot.sound]

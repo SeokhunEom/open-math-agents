@@ -1,0 +1,3 @@
+'SigmaAffine.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.linkR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAffine.Link.phi' depends on axioms: [propext, Classical.choice, Quot.sound]

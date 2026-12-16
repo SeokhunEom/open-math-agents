@@ -1,0 +1,4 @@
+'SigmaSeparation.state_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSeparation.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSeparation.state_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSeparation.state_map' depends on axioms: [propext, Classical.choice, Quot.sound]
