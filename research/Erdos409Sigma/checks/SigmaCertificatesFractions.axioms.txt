@@ -1,0 +1,4 @@
+'SigmaCertificates.Ratio.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.Ratio.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.Ratio.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.projected' depends on axioms: [propext, Classical.choice, Quot.sound]

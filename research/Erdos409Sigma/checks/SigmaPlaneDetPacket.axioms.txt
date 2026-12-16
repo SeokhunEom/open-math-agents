@@ -1,0 +1,2 @@
+'SigmaPlaneDet.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneDet.packet' depends on axioms: [propext, Classical.choice, Quot.sound]

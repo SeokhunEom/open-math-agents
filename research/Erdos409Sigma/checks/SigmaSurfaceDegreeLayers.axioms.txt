@@ -1,0 +1,3 @@
+'SigmaSurfaceDegree.pricing' depends on axioms: [propext, Quot.sound]
+'SigmaSurfaceDegree.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.layers' depends on axioms: [propext, Classical.choice, Quot.sound]

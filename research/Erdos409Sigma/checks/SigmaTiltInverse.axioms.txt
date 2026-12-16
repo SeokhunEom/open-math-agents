@@ -1,0 +1,4 @@
+'SigmaTilt.tilt_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.undo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.tilt_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

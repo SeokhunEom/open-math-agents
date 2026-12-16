@@ -1,0 +1,3 @@
+'SigmaCertificates.Chart.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.field_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.survive' depends on axioms: [propext, Classical.choice, Quot.sound]

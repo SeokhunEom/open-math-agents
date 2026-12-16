@@ -1,0 +1,5 @@
+'SigmaCertificates.integral_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.Entry.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.Entry.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.Entry.add' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaTilt.section_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.grid' depends on axioms: [propext, Classical.choice, Quot.sound]

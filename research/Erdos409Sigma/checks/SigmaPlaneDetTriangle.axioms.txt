@@ -1,0 +1,3 @@
+'SigmaPlaneDet.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneDet.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneDet.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

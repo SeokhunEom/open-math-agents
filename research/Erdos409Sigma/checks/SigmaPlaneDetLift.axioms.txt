@@ -1,0 +1,1 @@
+'SigmaPlaneDet.lift_all' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaSurfaceDegree.shear_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.shear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.levels_value' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaCell.constant_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.straight' depends on axioms: [propext, Classical.choice, Quot.sound]

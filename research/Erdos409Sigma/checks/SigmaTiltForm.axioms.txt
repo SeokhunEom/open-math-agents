@@ -1,0 +1,5 @@
+'SigmaTilt.put_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.put_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.put_C_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.put_C_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

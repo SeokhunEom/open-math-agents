@@ -1,0 +1,4 @@
+'SigmaSurfaceDegree.size_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.comparison' depends on axioms: [propext, Quot.sound]
+'SigmaSurfaceDegree.savings' depends on axioms: [propext, Classical.choice, Quot.sound]

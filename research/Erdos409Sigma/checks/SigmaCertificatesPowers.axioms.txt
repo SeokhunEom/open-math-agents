@@ -1,0 +1,6 @@
+'SigmaCertificates.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.grow_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]

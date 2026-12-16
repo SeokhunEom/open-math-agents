@@ -1,0 +1,5 @@
+'SigmaCertificates.forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.known_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.known_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.Chart.known' depends on axioms: [propext, Classical.choice, Quot.sound]

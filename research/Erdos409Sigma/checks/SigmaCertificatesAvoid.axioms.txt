@@ -1,0 +1,3 @@
+'SigmaCertificates.Constraint.and' depends on axioms: [propext, Quot.sound]
+'SigmaCertificates.Chart.constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCertificates.floor_big' depends on axioms: [propext, Classical.choice, Quot.sound]

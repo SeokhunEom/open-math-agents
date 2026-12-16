@@ -1,0 +1,2 @@
+'SigmaPrimitive.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPrimitive.evaluate_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]

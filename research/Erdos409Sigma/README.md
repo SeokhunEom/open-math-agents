@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## A numerical range for the degree of the surface
+
+For three transitions with both primes at each of the first three positions at most $N^{10/9}$, [DEGREE](DEGREE.md) covers $(a_0,q_0,q_1)$ by $O(\log N)$ rational polynomial equations outside a power-saving set of starting states. Each covered point has a listed equation irreducible over $\mathbb Q$ of total degree at least 4 and at most 17, nonsingular there.
+
 ## Logarithmically many rational rules
 
 For four prime transitions with both primes at each of the first four positions at most $N^{10/9}$, [MENUS](MENUS.md) gives $O(\log N)$ bounded-degree rational rules predicting $q_2$ from $a_0,q_0,q_1$, outside a power-saving set of starting states. On a fixed bounded-degree surface the number of rules is bounded independently of the level and coefficients.
@@ -431,4 +435,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 789 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-menus.log) records the complete check. The earlier logs cover smaller sets of applications.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 861 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-degree.log) records the complete check. The earlier logs cover smaller sets of applications.

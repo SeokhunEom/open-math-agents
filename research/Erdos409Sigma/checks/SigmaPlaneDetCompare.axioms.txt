@@ -1,0 +1,2 @@
+'SigmaPlaneDet.implicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPlaneDet.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

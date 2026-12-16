@@ -1,0 +1,3 @@
+'SigmaTilt.read_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.pack_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.pack_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

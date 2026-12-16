@@ -1,0 +1,2 @@
+'SigmaSurfaceDegree.monomial_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.relations' depends on axioms: [propext, Classical.choice, Quot.sound]

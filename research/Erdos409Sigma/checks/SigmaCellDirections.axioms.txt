@@ -1,0 +1,3 @@
+'SigmaCell.movable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.reversed' depends on axioms: [propext, Classical.choice, Quot.sound]

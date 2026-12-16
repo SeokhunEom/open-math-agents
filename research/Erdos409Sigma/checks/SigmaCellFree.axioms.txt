@@ -1,0 +1,3 @@
+'SigmaCell.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.Rich.swap' depends on axioms: [propext, Classical.choice, Quot.sound]

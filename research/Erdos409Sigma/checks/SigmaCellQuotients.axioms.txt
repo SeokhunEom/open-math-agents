@@ -1,0 +1,2 @@
+'SigmaCell.Rich.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.Framed.deriv' depends on axioms: [propext, Classical.choice, Quot.sound]

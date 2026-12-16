@@ -1,0 +1,2 @@
+'SigmaTilt.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTilt.weights' depends on axioms: [propext, Classical.choice, Quot.sound]

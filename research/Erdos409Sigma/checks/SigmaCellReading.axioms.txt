@@ -1,0 +1,6 @@
+'SigmaCell.read_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.Extra.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.Rich.not_small' depends on axioms: [propext, Classical.choice, Quot.sound]

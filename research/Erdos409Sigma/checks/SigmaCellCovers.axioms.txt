@@ -1,0 +1,2 @@
+'SigmaCell.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCell.covers' depends on axioms: [propext, Classical.choice, Quot.sound]

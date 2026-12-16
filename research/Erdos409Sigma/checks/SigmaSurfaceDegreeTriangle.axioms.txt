@@ -1,0 +1,6 @@
+'SigmaSurfaceDegree.total' depends on axioms: [propext, Quot.sound]
+'SigmaSurfaceDegree.together' depends on axioms: [propext, Quot.sound]
+'SigmaSurfaceDegree.card_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.degree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.tile_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.tile_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

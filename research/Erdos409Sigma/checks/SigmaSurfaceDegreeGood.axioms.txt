@@ -1,0 +1,2 @@
+'SigmaSurfaceDegree.nonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceDegree.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
