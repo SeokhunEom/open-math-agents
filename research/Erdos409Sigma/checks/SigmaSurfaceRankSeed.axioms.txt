@@ -1,0 +1,3 @@
+'SigmaSurfaceRank.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceRank.insert_inj' depends on axioms: [propext]
+'SigmaSurfaceRank.augment' depends on axioms: [propext, Classical.choice, Quot.sound]

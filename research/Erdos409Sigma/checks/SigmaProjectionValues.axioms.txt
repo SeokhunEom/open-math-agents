@@ -1,0 +1,2 @@
+'SigmaProjection.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]

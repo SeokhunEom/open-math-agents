@@ -1,0 +1,2 @@
+'SigmaProjection.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.spread' depends on axioms: [propext, Classical.choice, Quot.sound]

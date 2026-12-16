@@ -1,0 +1,2 @@
+'SigmaProjection.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.own' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaSurfaceRank.embedded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceRank.short' depends on axioms: [propext, Classical.choice, Quot.sound]

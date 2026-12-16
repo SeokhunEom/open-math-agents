@@ -1,0 +1,2 @@
+'SigmaProjection.algebraic_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.row' depends on axioms: [propext, Classical.choice, Quot.sound]

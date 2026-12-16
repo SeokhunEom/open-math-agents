@@ -1,0 +1,3 @@
+'SigmaProjection.mon_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.intercept' depends on axioms: [propext, Classical.choice, Quot.sound]

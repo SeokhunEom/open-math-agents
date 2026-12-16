@@ -1,0 +1,4 @@
+'SigmaProjection.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.Axes.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.Axes.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

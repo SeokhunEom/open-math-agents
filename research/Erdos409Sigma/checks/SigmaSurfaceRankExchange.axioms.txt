@@ -1,0 +1,2 @@
+'SigmaSurfaceRank.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceRank.restrict_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

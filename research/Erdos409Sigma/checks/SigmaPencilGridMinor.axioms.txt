@@ -1,0 +1,2 @@
+'SigmaPencilGrid.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPencilGrid.minor' depends on axioms: [propext, Classical.choice, Quot.sound]

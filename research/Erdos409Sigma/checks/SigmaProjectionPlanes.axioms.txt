@@ -1,0 +1,2 @@
+'SigmaProjection.common_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProjection.natural' depends on axioms: [propext, Classical.choice, Quot.sound]

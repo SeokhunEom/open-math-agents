@@ -1,0 +1,2 @@
+'SigmaSurfaceRank.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSurfaceRank.generate' depends on axioms: [propext, Classical.choice, Quot.sound]
