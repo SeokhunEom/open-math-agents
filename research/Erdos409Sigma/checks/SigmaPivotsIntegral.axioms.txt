@@ -1,0 +1,2 @@
+'SigmaPivots.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.integral' depends on axioms: [propext, Classical.choice, Quot.sound]

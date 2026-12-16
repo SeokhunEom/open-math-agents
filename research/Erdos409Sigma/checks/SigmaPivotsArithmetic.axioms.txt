@@ -1,0 +1,4 @@
+'SigmaPivots.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.high' depends on axioms: [propext]
+'SigmaPivots.side' depends on axioms: [propext]
+'SigmaPivots.step' depends on axioms: [propext]

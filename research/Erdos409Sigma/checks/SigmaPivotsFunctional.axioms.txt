@@ -1,0 +1,4 @@
+'SigmaPivots.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.subfield' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.next_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.next_diff' depends on axioms: [propext, Classical.choice, Quot.sound]

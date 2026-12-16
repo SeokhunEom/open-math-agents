@@ -1,0 +1,2 @@
+'SigmaPivots.Valid.arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.Valid.net' depends on axioms: [propext, Classical.choice, Quot.sound]

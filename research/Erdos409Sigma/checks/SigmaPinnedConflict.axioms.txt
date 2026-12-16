@@ -1,0 +1,3 @@
+'SigmaPinned.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPinned.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPinned.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]

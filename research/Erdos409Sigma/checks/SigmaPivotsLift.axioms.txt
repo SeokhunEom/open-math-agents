@@ -1,0 +1,3 @@
+'SigmaPivots.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.lift_jac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.lift_product' depends on axioms: [propext, Classical.choice, Quot.sound]

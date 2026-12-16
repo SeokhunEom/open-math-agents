@@ -1,0 +1,3 @@
+'SigmaPivots.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.lift_nums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.lift_dens' depends on axioms: [propext, Classical.choice, Quot.sound]

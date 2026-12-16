@@ -1,0 +1,2 @@
+'SigmaPinned.cost' depends on axioms: [propext, Quot.sound]
+'SigmaPinned.bases' depends on axioms: [propext, Classical.choice, Quot.sound]

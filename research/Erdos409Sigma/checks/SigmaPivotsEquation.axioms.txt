@@ -1,0 +1,3 @@
+'SigmaPivots.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.filled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.equation' depends on axioms: [propext, Classical.choice, Quot.sound]

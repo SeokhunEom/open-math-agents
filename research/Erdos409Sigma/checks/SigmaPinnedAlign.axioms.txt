@@ -1,0 +1,3 @@
+'SigmaPinned.graph_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPinned.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPinned.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]

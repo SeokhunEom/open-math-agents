@@ -1,0 +1,3 @@
+'SigmaPinned.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPinned.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPinned.origin' depends on axioms: [propext, Classical.choice, Quot.sound]

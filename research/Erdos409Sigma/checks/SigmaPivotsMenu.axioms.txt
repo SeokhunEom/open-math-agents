@@ -1,0 +1,2 @@
+'SigmaPivots.Valid.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.Valid.jne' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaPivots.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.shared_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPivots.initial_in' depends on axioms: [propext, Classical.choice, Quot.sound]

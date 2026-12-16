@@ -1,0 +1,5 @@
+'SigmaPinned.part_chain' depends on axioms: [propext, Quot.sound]
+'SigmaPinned.run' depends on axioms: [propext]
+'SigmaPinned.odd' depends on axioms: [propext, Quot.sound]
+'SigmaPinned.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPinned.pins' depends on axioms: [propext, Classical.choice, Quot.sound]

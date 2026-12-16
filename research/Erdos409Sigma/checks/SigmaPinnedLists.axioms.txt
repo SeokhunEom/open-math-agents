@@ -1,0 +1,2 @@
+'SigmaPinned.catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPinned.Offsets.part' depends on axioms: [propext, Quot.sound]
