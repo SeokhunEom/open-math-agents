@@ -1,0 +1,4 @@
+'SigmaLabels.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]

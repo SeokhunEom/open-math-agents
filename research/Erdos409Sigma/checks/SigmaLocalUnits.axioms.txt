@@ -1,0 +1,5 @@
+'SigmaLocal.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocal.small_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocal.price_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocal.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocal.parts' depends on axioms: [propext, Classical.choice, Quot.sound]

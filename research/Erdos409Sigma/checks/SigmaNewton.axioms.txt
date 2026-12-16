@@ -1,0 +1,4 @@
+'SigmaNewton.Mesh.tail' does not depend on any axioms
+'SigmaNewton.difference' depends on axioms: [propext, Quot.sound]
+'SigmaNewton.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNewton.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]

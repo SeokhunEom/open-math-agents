@@ -1,0 +1,3 @@
+'SigmaNewton.cast_eq' depends on axioms: [propext]
+'SigmaNewton.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNewton.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

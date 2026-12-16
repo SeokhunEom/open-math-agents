@@ -1,0 +1,2 @@
+'SigmaCross.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Channel.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

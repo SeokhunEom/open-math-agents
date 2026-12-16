@@ -2,9 +2,13 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## A uniform power gain
+
+[The power bound](POWER.md) gives absolute $d>0,J$ such that every hypothetical counterexample to R2.H2 satisfies $x_j^d>j^{3d+1}$ for every $j\ge J$. The key new estimate counts families of six-transition prime chains with both input coordinates at most $N^{1+o(1)}$, using polynomial interpolation along local curves.
+
 ## Local curve constraints
 
-[The strip theorem](STRIP.md) covers all six-step prime chains with their first six heights at most $N^{3+1/d}$ for an absolute $d>0$. One of the first four positions belongs to a set of at most $N^{0.99}$ exceptions or lies, up to order, in a set covered on each narrow strip by boundedly many curves of bounded degree. Counting the hits on those curves remains open.
+[The strip theorem](STRIP.md) covers all six-step prime chains with their first six heights at most $N^{3+1/d}$ for an absolute $d>0$. One of the first four positions belongs to a set of at most $N^{0.99}$ exceptions or lies, up to order, in a set covered on each narrow strip by boundedly many curves of bounded degree. The power bound above controls dense families by adding the next pair to the analysis of the curves.
 
 ## A cubic times logarithm lower bound
 
@@ -359,4 +363,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 146 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-loggrowth.log) records the complete check. The earlier logs cover smaller sets of applications.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 215 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-power.log) records the complete check. The earlier logs cover smaller sets of applications.

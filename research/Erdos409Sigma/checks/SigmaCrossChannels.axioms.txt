@@ -1,0 +1,2 @@
+'SigmaCross.branchA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.branchQ' depends on axioms: [propext, Classical.choice, Quot.sound]

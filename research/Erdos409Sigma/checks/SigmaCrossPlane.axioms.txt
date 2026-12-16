@@ -1,0 +1,4 @@
+'SigmaCross.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]

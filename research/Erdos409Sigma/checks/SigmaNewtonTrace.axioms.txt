@@ -1,0 +1,4 @@
+'SigmaNewton.num_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNewton.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNewton.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNewton.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

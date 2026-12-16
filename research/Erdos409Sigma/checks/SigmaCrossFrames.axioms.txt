@@ -1,0 +1,6 @@
+'SigmaCross.Row.ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Row.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Row.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Row.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Row.eq_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

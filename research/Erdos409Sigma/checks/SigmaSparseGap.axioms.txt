@@ -1,0 +1,2 @@
+'SigmaLabels.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.unpack' depends on axioms: [propext]

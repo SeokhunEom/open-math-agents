@@ -1,0 +1,4 @@
+'SigmaCross.Reach.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Broad.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Free.replace' depends on axioms: [propext, Classical.choice, Quot.sound]

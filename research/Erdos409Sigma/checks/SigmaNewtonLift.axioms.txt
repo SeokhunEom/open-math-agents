@@ -1,0 +1,3 @@
+'SigmaNewton.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNewton.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaNewton.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaLabels.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.pick' depends on axioms: [propext, Classical.choice, Quot.sound]

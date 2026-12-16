@@ -1,0 +1,3 @@
+'SigmaLocal.Line.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocal.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLocal.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

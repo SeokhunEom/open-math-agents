@@ -1,0 +1,5 @@
+'SigmaPowerFamily.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerFamily.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerFamily.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerFamily.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowerFamily.segment' depends on axioms: [propext, Classical.choice, Quot.sound]

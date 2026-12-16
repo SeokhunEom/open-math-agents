@@ -1,0 +1,3 @@
+'SigmaLabels.residues_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.residue_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.Few.add_root' depends on axioms: [propext, Classical.choice, Quot.sound]

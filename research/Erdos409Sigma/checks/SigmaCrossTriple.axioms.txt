@@ -1,0 +1,4 @@
+'SigmaCross.plane_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.partials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaLabels.Few.of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.Few.refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.Few.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.Few.rich' depends on axioms: [propext, Classical.choice, Quot.sound]

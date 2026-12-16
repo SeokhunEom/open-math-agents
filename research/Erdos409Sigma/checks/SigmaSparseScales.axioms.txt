@@ -1,0 +1,4 @@
+'SigmaLabels.rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
