@@ -1,0 +1,3 @@
+'SigmaReverse.mon_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReverse.Rich.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReverse.Rich.double' depends on axioms: [propext, Classical.choice, Quot.sound]

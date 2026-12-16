@@ -1,0 +1,1 @@
+'SigmaBothPlaces.no_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

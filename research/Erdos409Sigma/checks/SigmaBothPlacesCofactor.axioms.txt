@@ -1,0 +1,3 @@
+'SigmaBothPlaces.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.test' depends on axioms: [propext, Classical.choice, Quot.sound]

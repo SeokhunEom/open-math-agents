@@ -1,0 +1,2 @@
+'SigmaBothPlaces.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.stable' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -17,9 +17,9 @@ lemma proper (p q : K[X]) (hp : p≠0) (hq : q≠0)
   apply lt_of_le_of_lt (degree_sub_le _ _)
   simp only [degree_mul]
   apply max_lt
-  · exact 
+  · exact
       (WithBot.add_lt_add_right (degree_ne_bot.mpr hq) (degree_derivative_lt hp))
-  exact 
+  exact
     (WithBot.add_lt_add_left (degree_ne_bot.mpr hp) (degree_derivative_lt hq))
 
 lemma no_poles {f g p q : K[X]} (hf : Irreducible f)

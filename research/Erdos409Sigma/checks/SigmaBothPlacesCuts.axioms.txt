@@ -1,0 +1,3 @@
+'SigmaBothPlaces.lift_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.avoid_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]

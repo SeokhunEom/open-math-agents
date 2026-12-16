@@ -4,7 +4,7 @@ import SigmaSurfaceDegreeTriangle
 
 namespace SigmaSurfaceDegree
 noncomputable section
-open Filter Finset 
+open Filter Finset
 open scoped Classical
 open SigmaLinear (Param)
 variable {ι : Type} [Fintype ι] [DecidableEq ι] {m n k p t d : ℕ}

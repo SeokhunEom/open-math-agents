@@ -1,0 +1,3 @@
+'SigmaBothPlaces.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.constant_inv' depends on axioms: [propext, Classical.choice, Quot.sound]

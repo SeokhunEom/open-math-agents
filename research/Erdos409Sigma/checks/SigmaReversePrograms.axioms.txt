@@ -1,0 +1,3 @@
+'SigmaReverse.fits_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReverse.atStep_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReverse.works_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

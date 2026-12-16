@@ -1,0 +1,5 @@
+'SigmaReverse.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReverse.shift_index' does not depend on any axioms
+'SigmaReverse.shift_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReverse.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReverse.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]

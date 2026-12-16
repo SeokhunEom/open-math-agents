@@ -1,0 +1,3 @@
+'SigmaBothPlaces.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBothPlaces.stripped' depends on axioms: [propext, Classical.choice, Quot.sound]
