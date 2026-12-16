@@ -1,0 +1,2 @@
+'SigmaSharp.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

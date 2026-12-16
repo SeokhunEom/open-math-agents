@@ -1,0 +1,2 @@
+'SigmaSharp.Patch.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Patch.den_small' depends on axioms: [propext, Classical.choice, Quot.sound]

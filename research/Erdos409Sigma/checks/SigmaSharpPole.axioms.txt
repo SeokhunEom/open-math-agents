@@ -1,0 +1,3 @@
+'SigmaSharp.source_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.out_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.pole_size' depends on axioms: [propext, Classical.choice, Quot.sound]

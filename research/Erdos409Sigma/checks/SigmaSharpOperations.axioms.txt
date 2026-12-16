@@ -1,0 +1,5 @@
+'SigmaSharp.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Available.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Available.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Available.inv' depends on axioms: [propext, Classical.choice, Quot.sound]

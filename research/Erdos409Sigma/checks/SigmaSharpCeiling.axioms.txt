@@ -1,0 +1,2 @@
+'SigmaSharp.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.log_power' depends on axioms: [propext, Classical.choice, Quot.sound]

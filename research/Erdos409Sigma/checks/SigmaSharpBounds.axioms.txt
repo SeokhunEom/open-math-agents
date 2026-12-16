@@ -1,0 +1,3 @@
+'SigmaSharp.near.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.near.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.near.product' depends on axioms: [propext, Quot.sound]

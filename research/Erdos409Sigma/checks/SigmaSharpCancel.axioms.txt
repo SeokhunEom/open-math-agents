@@ -1,0 +1,2 @@
+'SigmaSharp.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.divide_num' depends on axioms: [propext, Classical.choice, Quot.sound]

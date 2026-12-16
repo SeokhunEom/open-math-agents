@@ -1,0 +1,2 @@
+'SigmaSharp.Walk.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Walk.expression' depends on axioms: [propext, Classical.choice, Quot.sound]

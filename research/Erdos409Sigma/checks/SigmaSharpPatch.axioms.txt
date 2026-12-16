@@ -1,0 +1,2 @@
+'SigmaSharp.coord_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.affordable' depends on axioms: [propext, Classical.choice, Quot.sound]

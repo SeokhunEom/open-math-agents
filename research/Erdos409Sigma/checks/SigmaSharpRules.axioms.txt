@@ -1,0 +1,5 @@
+'SigmaSharp.Fits.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Fits.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Gives.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Gives.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Gives.swap' depends on axioms: [propext, Classical.choice, Quot.sound]

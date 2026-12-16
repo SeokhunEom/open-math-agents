@@ -1,0 +1,2 @@
+'SigmaSharp.zero_partials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Patch.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaSharp.readable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.predict' depends on axioms: [propext, Classical.choice, Quot.sound]

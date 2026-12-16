@@ -1,0 +1,3 @@
+'SigmaSharp.little_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.Little.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSharp.little_list' depends on axioms: [propext, Classical.choice, Quot.sound]
