@@ -1,0 +1,3 @@
+'SigmaOrdered.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.reading' depends on axioms: [propext, Classical.choice, Quot.sound]

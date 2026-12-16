@@ -1,0 +1,2 @@
+'SigmaOrdered.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.compare' depends on axioms: [propext, Classical.choice, Quot.sound]

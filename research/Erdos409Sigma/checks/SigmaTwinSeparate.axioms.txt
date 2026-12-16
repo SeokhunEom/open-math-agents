@@ -1,0 +1,4 @@
+'SigmaTwin.Bounded.diff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.Bounded.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.Bounded.minor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.Bounded.two' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaOrdered.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.result' depends on axioms: [propext, Classical.choice, Quot.sound]

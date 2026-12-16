@@ -1,0 +1,4 @@
+'SigmaOrdered.tag_mem' depends on axioms: [Quot.sound]
+'SigmaOrdered.tag_injective' depends on axioms: [propext, Quot.sound]
+'SigmaOrdered.tag_all' depends on axioms: [Quot.sound]
+'SigmaOrdered.read_tag' depends on axioms: [Quot.sound]

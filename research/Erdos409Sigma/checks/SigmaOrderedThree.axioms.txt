@@ -1,0 +1,2 @@
+'SigmaOrdered.large_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.three' depends on axioms: [propext, Classical.choice, Quot.sound]

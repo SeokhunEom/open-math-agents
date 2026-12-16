@@ -1,0 +1,2 @@
+'SigmaSaving.Box.bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSaving.Box.local_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]

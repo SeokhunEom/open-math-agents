@@ -1,0 +1,2 @@
+'SigmaOrdered.raised' depends on axioms: [propext]
+'SigmaOrdered.raise_low' depends on axioms: [propext, Quot.sound]

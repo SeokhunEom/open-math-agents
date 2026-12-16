@@ -1,0 +1,2 @@
+'SigmaOrdered.annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]

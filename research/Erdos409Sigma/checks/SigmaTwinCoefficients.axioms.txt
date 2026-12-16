@@ -1,0 +1,2 @@
+'SigmaTwin.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.match_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]

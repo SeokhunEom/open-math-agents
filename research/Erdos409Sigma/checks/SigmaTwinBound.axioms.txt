@@ -1,0 +1,5 @@
+'SigmaTwin.good_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.Small.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.UnitAt.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaOrdered.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.precedes' depends on axioms: [propext, Classical.choice, Quot.sound]

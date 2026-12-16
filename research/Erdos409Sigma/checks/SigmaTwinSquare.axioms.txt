@@ -1,0 +1,5 @@
+'SigmaTwin.square_D' depends on axioms: [propext]
+'SigmaTwin.zero_D' depends on axioms: [propext]
+'SigmaTwin.lead_zero' depends on axioms: [propext]
+'SigmaTwin.step_left' depends on axioms: [propext]
+'SigmaTwin.square_step' depends on axioms: [propext, Quot.sound]

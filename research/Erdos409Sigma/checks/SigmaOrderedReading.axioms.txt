@@ -1,0 +1,1 @@
+'SigmaOrdered.as_window' depends on axioms: [propext, Quot.sound]

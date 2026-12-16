@@ -1,0 +1,1 @@
+'SigmaProduct.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]

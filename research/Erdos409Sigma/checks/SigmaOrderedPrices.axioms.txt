@@ -1,0 +1,3 @@
+'SigmaOrdered.earnings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.diameters' depends on axioms: [propext, Classical.choice, Quot.sound]

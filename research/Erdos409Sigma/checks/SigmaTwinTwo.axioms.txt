@@ -1,0 +1,2 @@
+'SigmaTwin.Rows.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.Rows.two' depends on axioms: [propext, Classical.choice, Quot.sound]

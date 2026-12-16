@@ -1,0 +1,3 @@
+'SigmaTwin.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.single' depends on axioms: [propext, Classical.choice, Quot.sound]

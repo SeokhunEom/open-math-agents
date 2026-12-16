@@ -1,0 +1,3 @@
+'SigmaTwin.red_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.Spanned.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTwin.Spanned.lift' depends on axioms: [propext, Classical.choice, Quot.sound]

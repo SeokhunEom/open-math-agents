@@ -2,6 +2,14 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Two consecutive slopes and a bound on quartic trajectories
+
+[Two prescribed slopes](TWIN.md) allow at most two distinct initial quadratic graphs for a path of three affine changes with 2-adic unit slopes. In a quartic trajectory with the given odd samples, the length is at most $2s^2+4$ if at most $s$ slopes occur. All sixteen new modules in this argument use Mathlib.
+
+## Equations in arbitrary observations
+
+[The ordered basis argument](ORDERED.md) gives a single equation in $D+1$ arbitrary observations on short intervals at scale $q_0N^{D-1/h}$, and a list of at most $N^{1/h}$ equations in five arbitrary observations for all runs. It gives a fixed equation in three observations when all square primes exceed $N^{5/3}$ by a fixed power.
+
 ## A logarithmic list at quintic height
 
 [The uniform cover](SAVING.md) gives one list of $O(\log N)$ nonzero bounded-degree equations for the four-transition records $(X_0,q_0,q_1,q_2,q_3)$ of all prime chains at level $N$, allowing fewer than $N^{1-\delta}$ exceptional starting states for an absolute $\delta>0$. A version for other lengths uses a strict power margin. The argument combines the affine selection theorem with the relative Jacobian bound.
@@ -379,4 +387,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 331 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-saving.log) records the complete check. The earlier logs cover smaller sets of applications.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 379 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The latest [replay log](checks/replay-twin.log) records the complete check. The earlier logs cover smaller sets of applications.

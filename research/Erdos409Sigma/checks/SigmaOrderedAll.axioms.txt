@@ -1,0 +1,2 @@
+'SigmaOrdered.plane_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaOrdered.all_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
