@@ -1,0 +1,2 @@
+'SigmaBranch.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.detect' depends on axioms: [propext, Classical.choice, Quot.sound]

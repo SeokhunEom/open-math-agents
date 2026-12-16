@@ -1,0 +1,4 @@
+'SigmaBranch.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]

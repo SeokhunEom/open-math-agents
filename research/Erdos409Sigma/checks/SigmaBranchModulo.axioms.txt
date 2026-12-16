@@ -1,0 +1,2 @@
+'SigmaBranch.forced_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]

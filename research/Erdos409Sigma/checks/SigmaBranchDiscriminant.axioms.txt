@@ -1,0 +1,2 @@
+'SigmaBranch.disc_zero' depends on axioms: [propext, Quot.sound]
+'SigmaBranch.forced' depends on axioms: [propext, Quot.sound]

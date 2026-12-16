@@ -1,0 +1,3 @@
+'SigmaBranch.linear_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.at_root' depends on axioms: [propext, Quot.sound]
+'SigmaBranch.not_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

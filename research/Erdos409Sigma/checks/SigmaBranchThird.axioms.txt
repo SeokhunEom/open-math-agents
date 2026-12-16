@@ -1,0 +1,3 @@
+'SigmaBranch.clear_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.change' depends on axioms: [propext, Classical.choice, Quot.sound]

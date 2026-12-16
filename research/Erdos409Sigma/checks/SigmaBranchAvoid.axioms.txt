@@ -1,0 +1,3 @@
+'SigmaBranch.first' depends on axioms: [propext, Quot.sound]
+'SigmaBranch.second' depends on axioms: [propext, Quot.sound]
+'SigmaBranch.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaBranch.eval_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.eval_vector' depends on axioms: [propext, Classical.choice, Quot.sound]

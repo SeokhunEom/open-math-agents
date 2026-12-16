@@ -1,0 +1,2 @@
+'SigmaBranch.flow_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

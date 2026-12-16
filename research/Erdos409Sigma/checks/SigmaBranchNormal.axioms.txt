@@ -1,0 +1,3 @@
+'SigmaBranch.distinct_degrees' depends on axioms: [propext, Quot.sound]
+'SigmaBranch.degree_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.basis_nz' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaBranch.zeroAt.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBranch.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
