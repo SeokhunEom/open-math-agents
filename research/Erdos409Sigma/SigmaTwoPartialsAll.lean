@@ -126,6 +126,69 @@ lemma slopes {P Q : Partial l}
 end
 end SigmaTwoPartials
 
+/-! Bounds on the coordinates may grow with the level, more slowly than its logarithm. -/
+
+namespace SigmaEnvelope
+noncomputable section
+open Filter Finset OAI.NumberTheory.Vojta.Geometry Ultrafield
+open OAI.NumberTheory.Transcendence.Arith OAI.NumberTheory.Transcendence.Fields
+open OAI.NumberTheory.Vojta.Unbounded SigmaUltralog
+open scoped Classical
+open SigmaVojta SigmaLookup SigmaGenericPair SigmaDenominators SigmaBracketBound
+open Real (log)
+
+structure Slow (B : ℕ → ℕ) : Prop where
+  pos : ∀ n, 0 < B n
+  below : ∀ k : ℝ, ∀ᶠ n : ℕ in atTop, k * B n < log n
+
+variable {u : Ultrafilter ℕ} {N x B : ℕ → ℕ}
+
+theorem constant {C : ℕ} (p : 0<C) : Slow (fun _ => C) :=
+  ⟨fun _ => p, fun k => (Real.tendsto_log_atTop.comp tendsto_natCast_atTop_atTop).eventually
+    (eventually_gt_atTop (k*(C:ℝ)))⟩
+
+lemma Slow.unit (p : Slow B) (n : ℕ) : 1 ≤ (B n:ℝ) := by exact_mod_cast p.pos n
+
+lemma Slow.cheap (p : Slow B) (l : Tendsto N u atTop) :
+    Tiny u (rate N) (fun i => log (B (N i))) := by
+  intro ε he
+  filter_upwards [l.eventually (p.below (1/ε))] with i h
+  have a : (B (N i):ℝ) < ε * log (N i) := by
+    rw [div_mul_eq_mul_div,one_mul] at h
+    exact (div_lt_iff₀' he).mp h
+  exact ((Real.log_le_self (Nat.cast_nonneg _)).trans_lt a).le
+
+lemma Slow.cube (p : Slow B) : ∀ᶠ n : ℕ in atTop, (B n)^3 ≤ n := by
+  filter_upwards [p.below 3,eventually_gt_atTop 0] with n h g
+  have v : 0 < (B n:ℝ) := by exact_mod_cast p.pos n
+  suffices (B n:ℝ)^3 ≤ n by exact_mod_cast this
+  rw [←Real.log_le_log_iff (by positivity) (by positivity),Real.log_pow]
+  have := Real.log_le_self v.le
+  push_cast
+  linarith
+
+lemma Slow.triple (p : Slow B) : ∀ᶠ n : ℕ in atTop, 3*B n < n := by
+  filter_upwards [p.below 3,eventually_gt_atTop 0] with n h g
+  exact_mod_cast h.trans_le (Real.log_le_self (Nat.cast_nonneg _))
+
+lemma Slow.light (l : Tendsto N u atTop) (p : Slow B)
+    (h : ∀ᶠ i in u,N i< x i ∧ x i≤ B (N i)*N i) :
+    Light l (variableAt u x) := by
+  refine ⟨nat_mem l x,fits_mk.mpr ((p.cheap l).mono ?_)⟩
+  filter_upwards [h,l.eventually (eventually_gt_atTop 0)] with i hi ni
+  have pp := p.pos (N i)
+  have xi := ni.trans hi.1
+  rw [log_nat (ni.trans hi.1).ne',rate,sub_le_iff_le_add,←Real.log_mul (by positivity) (by positivity)]
+  exact Real.log_le_log (by positivity) (by exact_mod_cast hi.2)
+
+#print axioms constant
+#print axioms Slow.cheap
+#print axioms Slow.cube
+#print axioms Slow.triple
+#print axioms Slow.light
+end
+end SigmaEnvelope
+
 /-! Saturation applies to the first transition of a rich two-step window, in both directions. -/
 
 namespace SigmaTwoPartials
@@ -141,32 +204,32 @@ open SigmaSharedFrame SigmaLookup SigmaGenericPair SigmaDenominators SigmaBracke
 open SigmaThreeMin (Step phi disc)
 open Real (log)
 
-variable {u : Ultrafilter ℕ} {N q a r b : ℕ → ℕ} {l : Tendsto N u atTop} {C : ℕ}
+variable {u : Ultrafilter ℕ} {N q a r b : ℕ → ℕ} {l : Tendsto N u atTop} {C : ℕ → ℕ}
 variable {P Q : Partial l} {x y : U u}
 
-theorem normalize (cp : 0< C) (d : Sample u N q a)
-    (e : ∀ᶠ i in u, Window C (N i) (q i) (a i) (r i) (b i))
+theorem normalize (cp : SigmaEnvelope.Slow C) (d : Sample u N q a)
+    (e : ∀ᶠ i in u, Window (C (N i)) (N i) (q i) (a i) (r i) (b i))
     (h : SigmaBracketBound.axes P Q (pair u q a))
     (m : x∈fieldAt (Set.range (pair u q a))) (f : Light l x) :
     Light l (variableAt u r*P x) ∧ Light l (variableAt u r*Q x) := by
   have g := e.mono fun _ i => i.edge
   have t := state (step g)
   have v := slopes g h
-  have n : 1≤ (C:ℝ) := by exact_mod_cast cp
-  have hq := light_bound l cp (q:=q) (e.mono fun _ i => ⟨i.edge.src.lq,i.upper.1⟩)
-  have ha := light_bound l cp (q:=a) (e.mono fun _ i => ⟨i.edge.src.la,i.upper.2.1⟩)
+  have n : ∀ m, 1≤ (C m:ℝ) := cp.unit
+  have hq := SigmaEnvelope.Slow.light l cp (x:=q) (e.mono fun _ i => ⟨i.edge.src.lq,i.upper.1⟩)
+  have ha := SigmaEnvelope.Slow.light l cp (x:=a) (e.mono fun _ i => ⟨i.edge.src.la,i.upper.2.1⟩)
   rw [fieldAt,range] at m
   have p : IsAlgebraic (Plane (variableAt u q) (variableAt u a)) x := mem_acl.mp m
   constructor
   · rw [swap] at p t
     refine SigmaSaturation.derivative l d.second (g.mono fun _ i => ⟨i.src.la.le,i.src.lq.le⟩)
-      ha.2 hq.2 (D₀:=dv P) h.2.1 h.1 t v.1 n ?_ p f
-    filter_upwards [e,l.eventually (eventually_gt_atTop (3*C))] with i w j
+      ha.2 hq.2 (D₀:=dv P) h.2.1 h.1 t v.1 n (cp.cheap l) ?_ p f
+    filter_upwards [e,l.eventually cp.triple] with i w j
     refine ⟨w.edge.dst.ap.pos,w.edge.dst.qp.pos,by unfold slope;positivity,
       unit_slope w.edge j w.upper.2.1,?_⟩
     exact_mod_cast w.upper.1.trans (Nat.mul_le_mul_left _ w.edge.dst.lq.le)
   refine SigmaSaturation.derivative l d.first (g.mono fun _ i => ⟨i.src.lq.le,i.src.la.le⟩)
-    hq.2 ha.2 (D₀:=dv Q) h.2.2.1 h.2.2.2 t v.2 n ?_ p f
+    hq.2 ha.2 (D₀:=dv Q) h.2.2.1 h.2.2.2 t v.2 n (cp.cheap l) ?_ p f
   filter_upwards [e] with i w
   refine ⟨w.edge.dst.ap.pos,w.edge.dst.qp.pos,Nat.succ_pos _,w.edge.unit_b.2.symm,?_⟩
   exact_mod_cast w.upper.2.1.trans (Nat.mul_le_mul_left _ w.edge.dst.lq.le)

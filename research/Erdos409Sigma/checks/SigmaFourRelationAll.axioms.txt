@@ -1,3 +1,4 @@
+'SigmaFourRelation.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaFourRelation.next' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaFourRelation.dependent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaFourRelation.limit' depends on axioms: [propext, Classical.choice, Quot.sound]

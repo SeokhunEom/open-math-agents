@@ -1,0 +1,4 @@
+'SigmaLogGrowth.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogGrowth.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogGrowth.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogGrowth.subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]

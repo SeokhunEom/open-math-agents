@@ -1,0 +1,4 @@
+'SigmaLogGrowth.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogGrowth.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogGrowth.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogGrowth.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]

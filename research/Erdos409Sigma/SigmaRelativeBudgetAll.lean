@@ -215,7 +215,7 @@ open ArithmeticJacobian hiding logdet
 
 variable {I J : Type} [Fintype I] {u : Ultrafilter ℕ} {N : ℕ → ℕ} {l : Tendsto N u atTop}
 variable {x : I → U u} {d : I → Derivation ℚ (U u) (U u)} {F : J → I → U u}
-variable {g : U u} {C : ℝ} {f : I → U u}
+variable {g : U u} {C : ℕ → ℝ} {f : I → U u}
 variable {T : Type} [Finite T] {z s : T → U u} {D : J → U u}
 variable {y : U u} {δ : Derivation ℚ (U u) (U u)}
 
@@ -227,7 +227,7 @@ lemma rep_mul (y z : U u) : ∀ᶠ i in u,(y*z).rep i=y.rep i*z.rep i := by
   filter_upwards [mk_eq_iff.mp h.symm] with i hi
   exact hi.symm
 
-lemma transfer [Finite J] (l : Tendsto N u atTop) (p : Paid C g F D) (ng : g≠0)
+lemma transfer [Finite J] (p : Paid C g F D) (err : Loss u (rate N) C) (ng : g≠0)
     (na : ∀ j i,F j i≠0) (nr : ∀ j,D j≠0) (nz : ∀ t,z t≠0) (ns : ∀ t,s t≠0)
     (b : Budget u (rate N) (fun j : J × T => extend (F j.1) (z j.2))
       (fun j => D j.1*s j.2)) :
@@ -238,7 +238,7 @@ lemma transfer [Finite J] (l : Tendsto N u atTop) (p : Paid C g F D) (ng : g≠0
   have t : 0<ε/2 := by positivity
   filter_upwards [p,away ng,m,e,eventually_all.mpr (fun j => away (nr j)),
     eventually_all.mpr (fun j => away (nz j)),eventually_all.mpr (fun j => away (ns j)),
-    b _ t,Tiny.const (rate_top l) C _ t] with i hi ni a k r hz hs w h
+    b _ t,err.2 _ t] with i hi ni a k r hz hs w h
   intro sel
   have u (j : J × T) :
       (fun v => (extend (F j.1) (z j.2) v).rep i)=
@@ -273,7 +273,7 @@ open ArithmeticJacobian hiding logdet
 
 variable {I J : Type} [Fintype I] {u : Ultrafilter ℕ} {N : ℕ → ℕ} {l : Tendsto N u atTop}
 variable {x : I → U u} {d : I → Derivation ℚ (U u) (U u)} {F : J → I → U u}
-variable {g : U u} {C : ℝ} {f : I → U u}
+variable {g : U u} {C : ℕ → ℝ} {f : I → U u}
 variable {T : Type} [Finite T] {z s : T → U u} {D : J → U u}
 variable {y : U u} {δ : Derivation ℚ (U u) (U u)}
 
@@ -289,7 +289,7 @@ lemma inhabited {I J : Type} {F : J → I → U u} {D : J → U u} (h : Paid C g
 
 theorem relative (h : Covered l x d g) (p : y∈small (rate_top l)) (n : y∉Hull x)
     (a : Fiber x y δ) : Relative l (Hull (extend x y)) δ := by
-  obtain ⟨c,b,ng,J,t,F,C,_,q,r,e⟩ := h
+  obtain ⟨c,b,ng,J,t,F,C,err,q,r,e⟩ := h
   have ne := inhabited e
   obtain ⟨w,k⟩ := coordinates (grows c.ai n)
   have m : ∀ i,extend x y i∈small (rate_top l) := by
@@ -310,7 +310,7 @@ theorem relative (h : Covered l x d g) (p : y∈small (rate_top l)) (n : y∉Hul
   have v' (j) : logdet w (f j)=logdet d (F j.1)*(δ (z j.2)/z j.2) :=
     factor c k a (q _) (hz _)
   simp only [v'] at v
-  exact transfer l e ng (fun j => nonzero (r j)) (fun j => logged.mpr (r j))
+  exact transfer e err ng (fun j => nonzero (r j)) (fun j => logged.mpr (r j))
     u (fun i => div_ne_zero (nz i) (u i)) v
 
 #print axioms inhabited
@@ -336,7 +336,7 @@ open ArithmeticJacobian hiding logdet
 
 variable {I J : Type} [Fintype I] {u : Ultrafilter ℕ} {N : ℕ → ℕ} {l : Tendsto N u atTop}
 variable {x : I → U u} {d : I → Derivation ℚ (U u) (U u)} {F : J → I → U u}
-variable {g : U u} {C : ℝ} {f : I → U u}
+variable {g : U u} {C : ℕ → ℝ} {f : I → U u}
 variable {T : Type} [Finite T] {z s : T → U u} {D : J → U u}
 variable {y : U u} {δ : Derivation ℚ (U u) (U u)}
 
@@ -346,7 +346,7 @@ def Control (l : Tendsto N u atTop) (A : IntermediateField ℚ (U u))
     (δ : Derivation ℚ (U u) (U u)) (g : U u) :=
   ∀ y∈A,∀ m,Grade l y m → Grade l (g*δ y) m
 
-theorem Relative.control (h : Relative l A δ) (ng : g≠0) (cp : 0≤ C)
+theorem Relative.control (h : Relative l A δ) (ng : g≠0) (cp : Loss u (rate N) C)
     (e : ∀ t,z t∈A) (r : ∀ t,δ (z t)≠0)
     (p : Paid C g (fun t (_ : Unit) => z t) (fun t => δ (z t)/z t)) :
     Control l A δ g := by
@@ -378,7 +378,7 @@ theorem Relative.control (h : Relative l A δ) (ng : g≠0) (cp : 0≤ C)
   simpa only [Fintype.sum_unique] using j.grade (w:=fun _ => m) (fun _ => b)
 
 theorem no_gain (h : Relative l A δ) (a : y∈A) (b : Grade l y 1) (k : δ y=1)
-    (ng : g≠0) (cp : 0≤ C) (e : ∀ t,z t∈A) (r : ∀ t,δ (z t)≠0)
+    (ng : g≠0) (cp : Loss u (rate N) C) (e : ∀ t,z t∈A) (r : ∀ t,δ (z t)≠0)
     (p : Paid C g (fun t (_ : Unit) => z t) (fun t => δ (z t)/z t)) : Grade l g 1 := by
   simpa only [k,mul_one] using h.control ng cp e r p y a 1 b
 

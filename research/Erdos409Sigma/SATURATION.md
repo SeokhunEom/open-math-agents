@@ -10,7 +10,7 @@ Assume this condition, $N\le q,a$ and $q,a$ light. Let $D$ be a derivation of $U
 
 $$P=br^2,\qquad DP=s,\qquad \gcd(r,s)=1,\qquad a\le Cr$$
 
-for positive integer sequences $b,r,s$, fixed $C\ge1$, with $P$ algebraic over $\mathbb Q(q,a)$. Then the [normalized derivative theorem](SigmaSaturationAll.lean#L251) says
+for positive integer sequences $b,r,s$, fixed $C\ge1$, with $P$ algebraic over $\mathbb Q(q,a)$. Then the [normalized derivative theorem](SigmaSaturationAll.lean#L257) says
 
 $$x\text{ light and algebraic over }\mathbb Q(q,a)\quad\Longrightarrow\quad rDx\text{ light}.$$
 
@@ -36,7 +36,7 @@ $$E(x,y)=d(y)-2d(x)+\max(0,u(y)-u(x)).$$
 
 The [third choice](SigmaExcessAll.lean#L242) detects any positive local contribution to this expression. [Summing](SigmaExcessAll.lean#L357) charges the support of $q$ only once. The [relative Jacobian bound](SigmaSharedBoundAll.lean#L154) now shows that if each copy has $E\ge\delta\log N$ then [$k\delta\le6$](SigmaSharedBoundAll.lean#L209). This uses the previously verified OAI Vojta modules.
 
-5. [Arbitrary $k$](SigmaSaturationAll.lean#L203) excludes every fixed positive $\delta$. The [two height inequalities](SigmaExcessAll.lean#L88) give the conclusion. Zero derivatives are handled directly.
+5. [Arbitrary $k$](SigmaSaturationAll.lean#L208) excludes every fixed positive $\delta$. The [two height inequalities](SigmaExcessAll.lean#L88) give the conclusion. Zero derivatives are handled directly.
 
 These single-derivative bounds leave a factor $1/r$ in the determinant of the two normalized derivatives. Controlling it and handling a possible third independent coordinate are separate issues.
 

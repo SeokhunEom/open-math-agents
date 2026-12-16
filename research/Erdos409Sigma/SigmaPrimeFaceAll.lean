@@ -231,7 +231,7 @@ theorem window (l : Tendsto N u atTop) (cp : 0< M)
     (f : Reduction l (variableAt u Z) F) :
     AlgebraicIndependent ℚ (f.red ∘ ![variableAt u Q,variableAt u R]) := by
   obtain ⟨d,h⟩ := coordinates ai
-  have s := cover l cp (p.mono fun _ t => t.toTwo) h
+  have s := cover l (SigmaEnvelope.constant cp) (p.mono fun _ t => t.toTwo) h
   obtain ⟨k,m⟩ := SigmaFourRelation.next l cp p ai
   have e := SigmaBracketBound.step (p.mono fun _ t => t.e)
   have t := SigmaBracketBound.step (p.mono fun _ t => t.s)

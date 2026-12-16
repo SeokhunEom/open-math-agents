@@ -19,4 +19,6 @@
 'SigmaTripleCharts.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaTripleCharts.grade_small' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaTripleCharts.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleCharts.mobile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleCharts.fee' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaTripleCharts.cover' depends on axioms: [propext, Classical.choice, Quot.sound]

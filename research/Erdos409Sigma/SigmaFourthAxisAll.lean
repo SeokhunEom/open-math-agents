@@ -244,14 +244,14 @@ theorem rigid (h : Covered l x d g)
   have v : variableAt u q∈Hull (extend x (variableAt u q)) := axis (extend x (variableAt u q)) (.inr ())
   have b := recover v (inc s)
   obtain ⟨nz,pay⟩ := charts p t.own (t.zero s)
-  have j := no_gain e v hq t.own (mul_ne_zero nq nr) le_rfl (contains v b) nz pay
+  have j := no_gain e v hq t.own (mul_ne_zero nq nr) (Loss.zero (rate_top l)) (contains v b) nz pay
   exact large_product l (q:=q) (r:=r) (p.mono fun _ i => ⟨i.low.le,i.high.le⟩) j
 
-theorem propagate (h : Covered l x d g) (cp : 0< C)
-    (p : ∀ᶠ i in u,Step (m i) (q i) (a i) (r i) (b i) ∧ q i≠a i ∧ q i≤ C*m i)
+theorem propagate {B : ℕ → ℕ} (h : Covered l x d g) (cp : SigmaEnvelope.Slow B)
+    (p : ∀ᶠ i in u,Step (m i) (q i) (a i) (r i) (b i) ∧ q i≠a i ∧ q i≤ B (m i)*m i)
     (s : variableAt u a*variableAt u q^2∈Hull x) :
     variableAt u q∈Hull x ∧ variableAt u a∈Hull x := by
-  apply rigid h (m:=m) (r:=r) (b:=b) _ (linear l cp (p.mono fun _ v => ⟨v.1.src.lq,v.2.2⟩)) s
+  apply rigid h (m:=m) (r:=r) (b:=b) _ (mobile l cp (p.mono fun _ v => ⟨v.1.src.lq,v.2.2⟩)) s
   filter_upwards [p,l.eventually (eventually_ge_atTop 256)] with i hi n
   exact of_step n hi.1 hi.2.1
 

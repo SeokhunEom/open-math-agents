@@ -241,7 +241,7 @@ theorem Coordinates.budget [Finite J] [Nonempty J] {H : ℕ → ℝ}
 def Covered (l : Tendsto N u atTop) (x : I → U u) (d : I → Derivation ℚ (U u) (U u))
     (g : U u) :=
   Coordinates x d ∧ (∀ i,x i∈small (rate_top l)) ∧ g≠0 ∧
-    ∃ (J : Type) (_ : Finite J) (F : J → I → U u) (C : ℝ),0≤ C ∧
+    ∃ (J : Type) (_ : Finite J) (F : J → I → U u) (C : ℕ → ℝ),Loss u (rate N) C ∧
       (∀ j i,F j i∈Hull x) ∧ (∀ j,ordinary d (F j)≠0) ∧ Paid C g F (fun j => logdet d (F j))
 
 #print axioms Coordinates.budget

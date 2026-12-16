@@ -10,4 +10,5 @@
 'SigmaJacobianClosure.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaJacobianClosure.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaJacobianClosure.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJacobianClosure.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SigmaJacobianClosure.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

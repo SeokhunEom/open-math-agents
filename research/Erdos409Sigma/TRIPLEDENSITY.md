@@ -18,7 +18,7 @@ $$br^2+1=(a+1)\Phi(q).$$
 
 By [genericity](BRACKETBOUND.md), $q,a$ are algebraically independent over the field $H$ of sequences of subpower height in the multiplicative convention. Let $P_q,P_a$ be commuting partial derivatives over $H$ dual to these two variables. Let $K$ be the relative algebraic closure of $\mathbb Q(q,a)$ in the ultraproduct. Assume $r\in K$, so $b\in K$ as well. Write $S$ for the light elements of $K$. Their denominators are subpower and their logarithmic heights are at most $\log N+o(\log N)$.
 
-1. Both $D_q=rP_q$ and $D_a=rP_a$ [preserve $S$](SigmaTwoPartialsAll.lean#L147). The slopes for the shared-coordinate theorem are $(a+1)(2q+1)$ and $\Phi(q)$. The latter is a unit modulo $r$ by the displayed transition. For the former, if $r$ divides $2q+1$, the identity $4br^2=(a+1)(2q+1)^2+3a-1$ forces $r^2$ to divide $3a-1$. This fails at large scales.
+1. Both $D_q=rP_q$ and $D_a=rP_a$ [preserve $S$](SigmaTwoPartialsAll.lean#L210). The slopes for the shared-coordinate theorem are $(a+1)(2q+1)$ and $\Phi(q)$. The latter is a unit modulo $r$ by the displayed transition. For the former, if $r$ divides $2q+1$, the identity $4br^2=(a+1)(2q+1)^2+3a-1$ forces $r^2$ to divide $3a-1$. This fails at large scales.
 
 2. Put $J(x,y)=r(P_q x\,P_a y-P_a x\,P_q y)$. For $x,y\in S$ we must remove a factor of $r$ from the determinant of normalized derivatives. Call an element regular if it has subpower denominator. Then $rJ(x,y)$ is regular. Also $J(r,x)=[D_q,D_a]x$ is regular by the first step. The [minor identity](SigmaJacobianClosureAll.lean#L34)
 
@@ -32,6 +32,6 @@ The coefficients are regular. This [cancels the remaining factor](SigmaJacobianC
 
 3. At the real place the two products in $rJ$ are at most $N^{2+o(1)}$ in absolute value. Since $r>N$ and $J$ is regular, [the height bound](SigmaJacobianClosureAll.lean#L145) makes $J(x,y)$ light. It also belongs to $K$.
 
-4. The $H$-linear span of $S$ has finite dimension by the [denominator theorem](SigmaDenominatorsAll.lean#L263). Closure of $S$ under $J$ now contradicts the earlier spectral obstruction. Thus $r$ is transcendental over $\mathbb Q(q,a)$ and [the triple is algebraically independent over the rationals](SigmaJacobianClosureAll.lean#L347). [Polynomial evaluation](SigmaTripleDensityAll.lean#L28) contradicts the sampled relation, and [uniform selection](SigmaTripleDensityAll.lean#L88) proves the counting theorem.
+4. The $H$-linear span of $S$ has finite dimension by the [denominator theorem](SigmaDenominatorsAll.lean#L263). Closure of $S$ under $J$ now contradicts the earlier spectral obstruction. Thus $r$ is transcendental over $\mathbb Q(q,a)$ and [the triple is algebraically independent over the rationals](SigmaJacobianClosureAll.lean#L356). [Polynomial evaluation](SigmaTripleDensityAll.lean#L28) contradicts the sampled relation, and [uniform selection](SigmaTripleDensityAll.lean#L88) proves the counting theorem.
 
 The proof leaves the case of three independent coordinates open. It uses the OAI relative Jacobian theorem through the shared-coordinate bound. [Full kernel replay](checks/replay-tripledensity.log) covers 916 OAI modules and 110 applications on Lean 4.34.1. See the [reproduction instructions](README.md).

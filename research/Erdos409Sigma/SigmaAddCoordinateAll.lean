@@ -45,7 +45,7 @@ lemma combine {a : J → I → ℚ} {b : J → ℚ} {f h : T → ℚ} {g r : ℚ
   linarith only [k,w,SigmaRelativeBudget.split (a j) (f t) v]
 
 omit [Fintype I] in
-theorem product (p : Paid C g F D) (q : Paid L r (fun t (_ : Unit) => z t) s)
+theorem product {C L : ℕ → ℝ} (p : Paid C g F D) (q : Paid L r (fun t (_ : Unit) => z t) s)
     (ng : g≠0) (nr : r≠0) (nb : ∀ j,D j≠0) (nh : ∀ t,s t≠0) :
     Paid (C+L) (g*r) (fun j : J × T => extend (F j.1) (z j.2))
       (fun j => D j.1*s j.2) := by
@@ -90,7 +90,7 @@ variable {w : I ⊕ Unit → Derivation ℚ (U u) (U u)}
 variable {F : J → I → U u} {D : J → U u} {z s : T → U u} {g r y : U u}
 variable {δ : Derivation ℚ (U u) (U u)}
 
-theorem stack (h : Covered l x d g) (cp : 0≤ L) (p : y∈small (rate_top l))
+theorem stack {L : ℕ → ℝ} (h : Covered l x d g) (cp : Loss u (rate N) L) (p : y∈small (rate_top l))
     (k : Coordinates (extend x y) w) (a : Fiber x y δ) (nr : r≠0)
     (hz : ∀ t,z t∈Hull (extend x y)) (nz : ∀ t,δ (z t)≠0)
     (m : Paid L r (fun t (_ : Unit) => z t) (fun t => δ (z t)/z t)) :
@@ -109,7 +109,7 @@ theorem stack (h : Covered l x d g) (cp : 0≤ L) (p : y∈small (rate_top l))
   have nf (j) : ordinary w (f j)≠0 := by
     rw [show f j=extend (F j.1) (z j.2) by rfl,block c k a (q _) (hz _)]
     exact mul_ne_zero (v _) (nz _)
-  refine ⟨k,sm,mul_ne_zero ng nr,J × T,inferInstance,f,C+L,add_nonneg qc cp,hf,nf,?_⟩
+  refine ⟨k,sm,mul_ne_zero ng nr,J × T,inferInstance,f,C+L,qc.add cp,hf,nf,?_⟩
   have r' (j) : logdet w (f j)=logdet d (F j.1)*(δ (z j.2)/z j.2) :=
     factor c k a (q _) (hz _)
   have pv := product (F:=F) (D:=fun j => logdet d (F j)) (z:=z) (s:=fun t => δ (z t)/z t)
@@ -201,9 +201,9 @@ open SigmaGenericPair (variableAt)
 abbrev terms (u : Ultrafilter ℕ) (a r b : ℕ → ℕ) :=
   choices (variableAt u a) (variableAt u b*variableAt u r^2)
 
-theorem chart (p : 0< C) (h : ∀ᶠ i in u,Row C (a i) (r i) (b i) (s i))
+theorem chart {C : ℕ → ℕ} (p : ∀ i, 0< C i) (h : ∀ᶠ i in u,Row (C i) (a i) (r i) (b i) (s i))
     (ea : δ (variableAt u a)=1) (ep : δ (variableAt u b*variableAt u r^2)=variableAt u s) :
-    (∀ j,δ (terms u a r b j)≠0) ∧ Paid (log C) (variableAt u r)
+    (∀ j,δ (terms u a r b j)≠0) ∧ Paid (fun i => log (C i)) (variableAt u r)
       (fun j (_ : Unit) => terms u a r b j) (fun j => δ (terms u a r b j)/terms u a r b j) := by
   have nz : variableAt u s≠0 := by
     apply mk_ne_zero.mpr
@@ -214,7 +214,7 @@ theorem chart (p : 0< C) (h : ∀ᶠ i in u,Row C (a i) (r i) (b i) (s i))
     · exact ne_of_eq_of_ne ea one_ne_zero
     exact ne_of_eq_of_ne ep nz
   apply paid (f:=fun i j (_ : Unit) => choices (a i:ℚ) ((b i:ℚ)*(r i:ℚ)^2) j)
-    (y:=fun i => multiplier (a i) (r i) (b i) (s i)) _ _ (h.mono fun _ v => price p v)
+    (y:=fun i => multiplier (a i) (r i) (b i) (s i)) _ _ (h.mono fun i v => price (p i) v)
   · rintro (_|_) _
     · rfl
     change liftQ u (castSeq b*castSeq r^2)=variableAt u b*variableAt u r^2
@@ -257,10 +257,10 @@ variable {δ : Derivation ℚ (U u) (U u)} {g : U u}
 open SigmaTripleCharts
 open SigmaGenericPair (variableAt)
 
-theorem arm {v f : ℕ → ℕ}
-    (h : Covered l x d g) (p : 0< C)
-    (t : ∀ᶠ i in u,Row C (a i) (r i) (b i) (s i))
-    (step : ∀ᶠ i in u,SigmaThreeMin.Step (N i) (r i) (b i) (v i) (f i) ∧ r i≠b i ∧ r i≤ C*N i)
+theorem arm {v f C : ℕ → ℕ}
+    (h : Covered l x d g) (p : SigmaEnvelope.Slow C)
+    (t : ∀ᶠ i in u,Row (C (N i)) (a i) (r i) (b i) (s i))
+    (step : ∀ᶠ i in u,SigmaThreeMin.Step (N i) (r i) (b i) (v i) (f i) ∧ r i≠b i ∧ r i≤ C (N i)*N i)
     (ha : Grade l (variableAt u a) 1) (n : variableAt u a∉Hull x)
     (bse : variableAt u b*variableAt u r^2∈Hull (extend x (variableAt u a)))
     (k : Fiber x (variableAt u a) δ)
@@ -271,12 +271,13 @@ theorem arm {v f : ℕ → ℕ}
   obtain ⟨w,hw⟩ := coordinates (grows h.1.ai n)
   have m := grade_small ha
   have nr : variableAt u r≠0 := (large (x:=r) l (step.mono fun _ i => i.1.src.lq.le)).1
-  have q : 0≤ log C := Real.log_nonneg (by exact_mod_cast p)
+  have q : Loss u (rate N) (fun i => log (C (N i))) :=
+    ⟨fun i => Real.log_nonneg (p.unit _),p.cheap l⟩
   have a' : ∀ j,terms u a r b j∈Hull (extend x (variableAt u a)) := by
     rintro (_|_)
     · exact axis (extend x (variableAt u a)) (.inr ())
     exact bse
-  obtain ⟨nz,pay⟩ := chart p t k.own ep
+  obtain ⟨nz,pay⟩ := chart (C:=C ∘ N) (fun _ => p.pos _) t k.own ep
   have e := stack h q m hw k nr a' nz pay
   exact ⟨SigmaFourthAxis.propagate e p step bse,
     Relative.control (relative h m n k) nr q a' nz pay⟩

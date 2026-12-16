@@ -25,10 +25,10 @@ variable {F : J → I → U u} {D : J → U u} {n d e : ℕ} {P : FinPlace ℚ}
 def Pays (C : ℝ) (f : J → I → ℚ) (y : J → ℚ) :=
   ∀ v : Place ℚ,∃ j,-arch v C≤ log (v.abv (y j))-penalty v (f j)
 
-lemma paid [Finite J] [Finite I] {f : ℕ → J → I → ℚ} {y : ℕ → J → ℚ}
+lemma paid {C : ℕ → ℝ} [Finite J] [Finite I] {f : ℕ → J → I → ℚ} {y : ℕ → J → ℚ}
     (a : ∀ j i,liftQ u (fun n => f n j i)=F j i)
     (b : ∀ j,liftQ u (fun n => y n j)=g*D j)
-    (p : ∀ᶠ n in u,Pays C (f n) (y n)) : Paid C g F D := by
+    (p : ∀ᶠ n in u,Pays (C n) (f n) (y n)) : Paid C g F D := by
   have x := eventually_all.mpr fun j => eventually_all.mpr fun i => mk_eq_iff.mp (a j i)
   have z := eventually_all.mpr fun j => mk_eq_iff.mp (b j)
   have w := eventually_all.mpr fun j => SigmaRelativeBudget.rep_mul g (D j)
@@ -453,16 +453,26 @@ lemma linear (l : Tendsto m u atTop) (cp : 0< C) (e : ∀ᶠ i in u,m i< q i ∧
 
 abbrev axes (u : Ultrafilter ℕ) (q a r : ℕ → ℕ) := ![variableAt u q,variableAt u a,variableAt u r]
 
-theorem cover (l : Tendsto m u atTop) (cp : 0< C)
-    (s : ∀ᶠ i in u,Two C (m i) (q i) (a i) (r i) (b i) (z i) (c i))
+lemma mobile {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Slow B)
+    (e : ∀ᶠ i in u,m i< q i ∧ q i≤ B (m i)*m i) : Grade l (variableAt u q) 1 :=
+  grade_one.mpr (SigmaEnvelope.Slow.light l cp e)
+
+lemma fee {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Slow B) :
+    Loss u (rate m) (fun i => log ((B (m i):ℝ)^2)) := by
+  refine ⟨fun i => Real.log_nonneg (one_le_pow₀ (cp.unit _)),?_⟩
+  simp only [Real.log_pow]
+  exact Tiny.mul (rate_top l) (cp.cheap l) (Nat.cast_nonneg 2)
+
+theorem cover {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Slow B)
+    (s : ∀ᶠ i in u,Two (B (m i)) (m i) (q i) (a i) (r i) (b i) (z i) (c i))
     (k : Coordinates (axes u q a r) d) :
     Covered l (axes u q a r) d (variableAt u r^2*variableAt u z) := by
   have v : ∀ i,axes u q a r i∈small (rate_top l) := by
     intro i
     fin_cases i
-    · exact grade_small (linear l cp (q:=q) (s.mono fun _ h => ⟨h.e.src.lq,h.hq⟩))
-    · exact grade_small (linear l cp (q:=a) (s.mono fun _ h => ⟨h.e.src.la,h.ha⟩))
-    exact grade_small (linear l cp (q:=r) (s.mono fun _ h => ⟨h.e.dst.lq,h.hr⟩))
+    · exact grade_small (mobile l cp (q:=q) (s.mono fun _ h => ⟨h.e.src.lq,h.hq⟩))
+    · exact grade_small (mobile l cp (q:=a) (s.mono fun _ h => ⟨h.e.src.la,h.ha⟩))
+    exact grade_small (mobile l cp (q:=r) (s.mono fun _ h => ⟨h.e.dst.lq,h.hr⟩))
   have E := SigmaBracketBound.step (s.mono fun _ h => h.e)
   have S := SigmaBracketBound.step (s.mono fun _ h => h.s)
   have nb : variableAt u b≠0 := (large (x:=b) l (s.mono fun _ h => h.e.dst.la.le)).1
@@ -474,18 +484,19 @@ theorem cover (l : Tendsto m u atTop) (cp : 0< C)
   let y := fun i => scale (q i) (a i) (r i) (b i) (z i) (c i)
   have h (j) : liftQ u (fun i => y i j)=variableAt u r^2*variableAt u z*logdet d (f j) :=
     (normalize_lift u q a r b z c j).trans (compute k E S nb nc nz j).symm
-  refine ⟨k,v,mul_ne_zero (pow_ne_zero _ nr) nz,Fin 3,inferInstance,f,log (C^2:ℝ),
-    Real.log_nonneg (one_le_pow₀ (by exact_mod_cast cp : 1≤(C:ℝ))),domain E S nr,?_,?_⟩
+  refine ⟨k,v,mul_ne_zero (pow_ne_zero _ nr) nz,Fin 3,inferInstance,f,_,fee l cp,domain E S nr,?_,?_⟩
   · intro j
     have n : liftQ u (fun i => y i j)≠0 :=
       mk_ne_zero.mpr (s.mono fun _ e => positive e.e e.s j)
     rw [h] at n
     exact logged.mp (right_ne_zero_of_mul n)
   apply paid (chart_lift u q a r b z c) h
-  exact s.mono fun _ e => price e.e e.s e.w cp e.hq e.ha
+  exact s.mono fun i e => price e.e e.s e.w (cp.pos (m i)) e.hq e.ha
 
 #print axioms grade_small
 #print axioms linear
+#print axioms mobile
+#print axioms fee
 #print axioms cover
 end
 end SigmaTripleCharts

@@ -1,0 +1,5 @@
+'SigmaLogFamily.prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogFamily.rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogFamily.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogFamily.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLogFamily.count' depends on axioms: [propext, Classical.choice, Quot.sound]

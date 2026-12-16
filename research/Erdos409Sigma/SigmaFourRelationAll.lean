@@ -29,8 +29,8 @@ structure Three (C m q a r b z c v f : ℕ) : Prop extends Two C m q a r b z c w
   ne : z≠c
   hz : z≤ C*m
 
-lemma next (l : Tendsto m u atTop) (cp : 0< C)
-    (p : ∀ᶠ i in u,Three C (m i) (q i) (a i) (r i) (b i) (z i) (c i) (v i) (f i))
+lemma advance {B : ℕ → ℕ} (l : Tendsto m u atTop) (cp : SigmaEnvelope.Slow B)
+    (p : ∀ᶠ i in u,Three (B (m i)) (m i) (q i) (a i) (r i) (b i) (z i) (c i) (v i) (f i))
     (ai : AlgebraicIndependent ℚ (axes u q a r)) :
     variableAt u z∈Hull (axes u q a r) ∧ variableAt u c∈Hull (axes u q a r) := by
   obtain ⟨d,k⟩ := coordinates ai
@@ -42,6 +42,14 @@ lemma next (l : Tendsto m u atTop) (cp : 0< C)
   have nb := cofactor nq na nr (show variableAt u r≠0 from ai.ne_zero 2) E
   exact propagate (cover l cp (p.mono fun _ h => h.toTwo) k) cp (r:=v) (b:=f)
     (p.mono fun _ h => ⟨h.t,h.ne,h.hz⟩) (state nr nb S)
+
+lemma next (l : Tendsto m u atTop) (cp : 0< C)
+    (p : ∀ᶠ i in u,Three C (m i) (q i) (a i) (r i) (b i) (z i) (c i) (v i) (f i))
+    (ai : AlgebraicIndependent ℚ (axes u q a r)) :
+    variableAt u z∈Hull (axes u q a r) ∧ variableAt u c∈Hull (axes u q a r) := by
+  exact advance l (SigmaEnvelope.constant cp) p ai
+
+#print axioms advance
 
 theorem dependent (l : Tendsto m u atTop) (cp : 0< C)
     (p : ∀ᶠ i in u,Three C (m i) (q i) (a i) (r i) (b i) (z i) (c i) (v i) (f i)) :

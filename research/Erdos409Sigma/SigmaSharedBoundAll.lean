@@ -15,7 +15,7 @@ open SigmaExcess
 
 variable {I K : Type} [Field K] [CharZero K] [Fintype I]
 variable {q : K} {a p s x y : I → K} {b : Basis (Unit ⊕ I) K Ω[K⁄ℚ]}
-variable {u : Ultrafilter ℕ} {H : ℕ → ℝ} {φ : K →+* U u} {C : ℝ}
+variable {u : Ultrafilter ℕ} {H : ℕ → ℝ} {φ : K →+* U u} {C : ℕ → ℝ}
 
 structure Frame (q : K) (a p s x y : I → K) (b : Basis (Unit ⊕ I) K Ω[K⁄ℚ]) : Prop where
   shared : ∀ i,b (.inl i)=dlog ℚ q
@@ -72,7 +72,7 @@ open SigmaExcess
 
 variable {I K : Type} [Field K] [CharZero K] [Fintype I]
 variable {q : K} {a p s x y : I → K} {b : Basis (Unit ⊕ I) K Ω[K⁄ℚ]}
-variable {u : Ultrafilter ℕ} {H : ℕ → ℝ} {φ : K →+* U u} {C : ℝ}
+variable {u : Ultrafilter ℕ} {H : ℕ → ℝ} {φ : K →+* U u} {C : ℕ → ℝ}
 variable {Q : ℕ → ℚ} {A P S X Y R : ℕ → I → ℚ}
 
 structure Display (φ : K →+* U u) (q : K) (a p s x y : I → K)
@@ -144,7 +144,7 @@ open SigmaExcess
 
 variable {I K : Type} [Field K] [CharZero K] [Fintype I]
 variable {q : K} {a p s x y : I → K} {b : Basis (Unit ⊕ I) K Ω[K⁄ℚ]}
-variable {u : Ultrafilter ℕ} {H : ℕ → ℝ} {φ : K →+* U u} {C : ℝ}
+variable {u : Ultrafilter ℕ} {H : ℕ → ℝ} {φ : K →+* U u} {C : ℕ → ℝ}
 variable {Q : ℕ → ℚ} {A P S X Y R : ℕ → I → ℚ}
 
 omit [CharZero K] in
@@ -153,10 +153,10 @@ lemma nonzero {w : K} {z : ℕ → ℚ} (e : φ w=liftQ u z) (p : ∀ᶠ n in u,
 
 theorem compare [DecidableEq I] [Algebra.EssFiniteType ℚ K]
     (m : Model H φ) (z : Display φ q a p s x y Q A P S X Y)
-    (r : Frame q a p s x y b) (cp : 1≤ C)
-    (g : ∀ᶠ i in u,Q i≠0 ∧ ∀ j, Row C (A i j) (P i j) (S i j) (X i j) (Y i j) (R i j))
+    (r : Frame q a p s x y b) (cp : ∀ i, 1≤ C i)
+    (g : ∀ᶠ i in u,Q i≠0 ∧ ∀ j, Row (C i) (A i j) (P i j) (S i j) (X i j) (Y i j) (R i j))
     {ε : ℝ} (he : 0< ε) :
-    ∀ᶠ i in u,(∑ j,(excess (X i j) (R i j*Y i j)-log C))-SigmaUltralog.cost (Q i) ≤
+    ∀ᶠ i in u,(∑ j,(excess (X i j) (R i j*Y i j)-log (C i)))-SigmaUltralog.cost (Q i) ≤
       charge ℚ ℚ + ε*H i := by
   let f := coords q a p x
   let J := volume a p s x y
@@ -179,7 +179,7 @@ theorem compare [DecidableEq I] [Algebra.EssFiniteType ℚ K]
   have ef : ∀ᶠ i in u,∀ c j,coords (Q i) (A i) (P i) (X i) c j=(φ (f c j)).rep i :=
     eventually_all.mpr fun c => eventually_all.mpr fun j => mk_eq_iff.mp (z.eval c j).symm
   filter_upwards [ev,ef,h,g] with i aj ax bound l
-  apply accumulate cp l.1 l.2
+  apply accumulate (cp i) l.1 l.2
   intro sel
   simpa only [←aj,←ax] using bound sel
 
@@ -203,21 +203,26 @@ open SigmaExcess
 
 variable {I K : Type} [Field K] [CharZero K] [Fintype I]
 variable {q : K} {a p s x y : I → K} {b : Basis (Unit ⊕ I) K Ω[K⁄ℚ]}
-variable {u : Ultrafilter ℕ} {H : ℕ → ℝ} {φ : K →+* U u} {C : ℝ}
+variable {u : Ultrafilter ℕ} {H : ℕ → ℝ} {φ : K →+* U u} {C : ℕ → ℝ}
 variable {Q : ℕ → ℚ} {A P S X Y R : ℕ → I → ℚ}
 
 theorem count [DecidableEq I] [Algebra.EssFiniteType ℚ K]
     (m : Model H φ) (z : Display φ q a p s x y Q A P S X Y)
-    (r : Frame q a p s x y b) (cp : 1≤ C)
-    (g : ∀ᶠ i in u,Q i≠0 ∧ ∀ j, Row C (A i j) (P i j) (S i j) (X i j) (Y i j) (R i j))
+    (r : Frame q a p s x y b) (cp : ∀ i, 1≤ C i)
+    (g : ∀ᶠ i in u,Q i≠0 ∧ ∀ j, Row (C i) (A i j) (P i j) (S i j) (X i j) (Y i j) (R i j))
+    (fee : Tiny u H (fun i => log (C i)))
     (sm : ∀ᶠ i in u,height (Q i)≤2*H i)
     {δ : ℝ} (bad : ∀ᶠ i in u,∀ j,δ*H i≤ excess (X i j) (R i j*Y i j)) :
     Fintype.card I*δ≤ (6:ℝ) := by
   have t := compare m z r cp g (by norm_num : (0:ℝ)<1)
-  have l := m.lim.eventually (eventually_gt_atTop (charge ℚ ℚ+Fintype.card I*log C))
+  have l : ∀ᶠ i in u,charge ℚ ℚ+Fintype.card I*log (C i) < H i := by
+    have w := (Tiny.const m.lim (charge ℚ ℚ)).add
+      (Tiny.mul m.lim fee (Nat.cast_nonneg (Fintype.card I)))
+    filter_upwards [w (1/2) (by norm_num),m.lim.eventually (eventually_gt_atTop 0)] with i h p
+    linarith only [h,p]
   obtain ⟨i,hi,hn,hq,he,hl,hp⟩ :=
     (t.and (g.and (sm.and (bad.and (l.and (m.lim.eventually (eventually_gt_atTop 0))))))).exists
-  have s := Finset.sum_le_sum (s:=Finset.univ) fun j _ => sub_le_sub (he j) (le_refl (log C))
+  have s := Finset.sum_le_sum (s:=Finset.univ) fun j _ => sub_le_sub (he j) (le_refl (log (C i)))
   rw [Finset.sum_const,Finset.card_univ,nsmul_eq_mul] at s
   have qf := cost_pow hn.1 1
   rw [pow_one] at qf

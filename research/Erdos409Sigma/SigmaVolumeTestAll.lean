@@ -194,8 +194,18 @@ def Budget (u : Ultrafilter ℕ) (H : ℕ → ℝ) (F : J → I → U u) (D : J 
     (log (v.abv ((D (sel v)).rep n)) - penalty v (fun i => (F (sel v) i).rep n))
       ≤ charge ℚ ℚ + ε*H n
 
-def Paid (C : ℝ) (g : U u) (F : J → I → U u) (D : J → U u) :=
-  ∀ᶠ n in u,Covers C (g.rep n) (fun j i => (F j i).rep n) (fun j => (D j).rep n)
+/-- An archimedean loss of negligible size on the logarithmic scale. -/
+def Loss (u : Ultrafilter ℕ) (H C : ℕ → ℝ) :=
+  (∀ i,0 ≤ C i) ∧ Tiny u H C
+
+lemma Loss.zero (l : Tendsto H u atTop) : Loss u H 0 :=
+  ⟨fun _ => le_rfl,Tiny.const l 0⟩
+
+lemma Loss.add {C B : ℕ → ℝ} (h : Loss u H C) (g : Loss u H B) : Loss u H (C+B) :=
+  ⟨fun i => add_nonneg (h.1 i) (g.1 i),h.2.add g.2⟩
+
+def Paid (C : ℕ → ℝ) (g : U u) (F : J → I → U u) (D : J → U u) :=
+  ∀ᶠ n in u,Covers (C n) (g.rep n) (fun j i => (F j i).rep n) (fun j => (D j).rep n)
 
 variable {K : Type} [Field K] [CharZero K] [Algebra.EssFiniteType ℚ K]
 variable {φ : K →+* U u}
@@ -252,22 +262,24 @@ lemma represent {w : U u} (e : y=g*w*∏ i,a i) :
 def Fine (u : Ultrafilter ℕ) (H : ℕ → ℝ) (a : I → U u) (y : U u) :=
   Tiny u H (fun n => gain (fun i => (a i).rep n) (y.rep n))
 
-theorem Budget.fine [Finite J] (l : Tendsto H u atTop) (b : Budget u H F D)
-    (c : Paid C g F D) (cp : 0≤ C) (ng : g≠0)
+theorem Budget.fine {C : ℕ → ℝ} [Finite J] (l : Tendsto H u atTop) (b : Budget u H F D)
+    (c : Paid C g F D) (cp : Loss u H C) (ng : g≠0)
     (nf : ∀ j i,F j i≠0) (nd : ∀ j,D j≠0) (t : J)
     (e : y=g*D t*∏ i,F t i) : Fine u H (F t) y := by
   have h := eventually_all.mpr fun j => eventually_all.mpr fun i => away (nf j i)
   have w := eventually_all.mpr fun j => away (nd j)
   intro ε ep
   have q : 0< ε/2 := by positivity
-  filter_upwards [c,h,w,away ng,represent e,b _ q,Tiny.const l (C+charge ℚ ℚ) _ q]
+  filter_upwards [c,h,w,away ng,represent e,b _ q,cp.2.add (Tiny.const l (charge ℚ ℚ)) _ q]
     with i hi m n p z r d
-  have v := Covers.bound hi cp p m n t r
+  have v := Covers.bound hi (cp.1 i) p m n t r
   rw [z] at v
   linarith only [v,d]
 
 #print axioms away
 #print axioms represent
+#print axioms Loss.zero
+#print axioms Loss.add
 #print axioms Budget.fine
 end
 end SigmaVolumeTest

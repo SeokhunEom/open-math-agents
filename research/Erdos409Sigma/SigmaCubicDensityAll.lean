@@ -53,7 +53,7 @@ variable {L : ℕ → ℕ} {Q A : ℕ → ℕ → ℕ} {T : ℕ → Finset ℕ}
 lemma sample (d : SigmaDense.Full u level) (s : support T∈u) (p : 0< C)
     (h : ∀ m, (T m).Nonempty → Chain m (L m) (A m) (Q m))
     (b : ∀ m,∀ i∈T m, mark C m (L m) (A m) (Q m) i) (z : j≤3) :
-    Row u C level (coord Q j) (coord A j) (coord Q (j+1)) (coord A (j+1))
+    Row u (fun _ => C) level (coord Q j) (coord A j) (coord Q (j+1)) (coord A (j+1))
       (coord Q (j+2)) (coord A (j+2)) (coord Q (j+3)) (coord A (j+3)) := by
   have f : ∀ᶠ i in u,i∈support T := s
   have e := (unique_chain h j (fun m i hi => by have := (b m i hi).1;omega)).at s
@@ -76,7 +76,7 @@ lemma sparse (p : 0< C) (k : ℕ) : ∀ᶠ m in atTop,Limit (mark C) k m := by
   have g : ∃ᶠ m in atTop,m≤ k*(T m).card := by
     simpa only [Filter.Frequently,not_le] using y
   obtain ⟨u,s,l,d⟩ := SigmaDense.at_positions g
-  exact SigmaFrameSample.impossible l p
+  exact SigmaFrameSample.impossible l (SigmaEnvelope.constant p)
     (sample d s p h z (j:=0) (by decide)) (sample d s p h z (j:=1) (by decide))
     (sample d s p h z (j:=2) (by decide)) (sample d s p h z (j:=3) (by decide))
 
