@@ -1,0 +1,2 @@
+'SigmaLabels.of_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.le_tables' depends on axioms: [propext, Classical.choice, Quot.sound]

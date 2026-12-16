@@ -1,0 +1,3 @@
+'SigmaStateRules.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStateRules.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStateRules.add_errors' depends on axioms: [propext, Classical.choice, Quot.sound]

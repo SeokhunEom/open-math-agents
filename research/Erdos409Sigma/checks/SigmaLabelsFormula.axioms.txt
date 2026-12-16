@@ -1,0 +1,5 @@
+'SigmaLabels.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.Formula.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.Formula.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.Formula.inv' depends on axioms: [propext, Classical.choice, Quot.sound]

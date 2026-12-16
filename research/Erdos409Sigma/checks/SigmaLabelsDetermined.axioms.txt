@@ -1,0 +1,6 @@
+'SigmaLabels.label' depends on axioms: [propext, Quot.sound]
+'SigmaLabels.Known.congr' depends on axioms: [propext, Quot.sound]
+'SigmaLabels.Known.map' depends on axioms: [propext, Quot.sound]
+'SigmaLabels.Known.pair' depends on axioms: [propext, Quot.sound]
+'SigmaLabels.tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLabels.small_label' depends on axioms: [propext, Classical.choice, Quot.sound]

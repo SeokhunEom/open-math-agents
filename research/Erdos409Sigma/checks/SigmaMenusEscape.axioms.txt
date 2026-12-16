@@ -1,0 +1,3 @@
+'SigmaMenus.empty' depends on axioms: [propext, Quot.sound]
+'SigmaMenus.Bounded.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaMenus.escape_neBot' depends on axioms: [propext, Classical.choice, Quot.sound]

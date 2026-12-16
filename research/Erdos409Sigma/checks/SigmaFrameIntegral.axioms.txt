@@ -1,0 +1,2 @@
+'SigmaFrame.poly_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFrame.poly_close' depends on axioms: [propext, Classical.choice, Quot.sound]

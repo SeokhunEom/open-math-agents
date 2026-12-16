@@ -1,0 +1,2 @@
+'SigmaFrame.three_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFrame.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

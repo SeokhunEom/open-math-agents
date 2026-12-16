@@ -1,0 +1,2 @@
+'SigmaLabels.tabulate' depends on axioms: [propext, Quot.sound]
+'SigmaLabels.choose_entry' depends on axioms: [propext, Classical.choice, Quot.sound]

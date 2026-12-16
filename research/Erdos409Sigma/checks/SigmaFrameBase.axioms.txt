@@ -1,0 +1,2 @@
+'SigmaFrame.lower_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFrame.over_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
