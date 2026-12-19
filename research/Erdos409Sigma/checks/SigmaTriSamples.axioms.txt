@@ -1,0 +1,4 @@
+'SigmaTri.Samples.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTri.Samples.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTri.Samples.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTri.Samples.same' depends on axioms: [propext, Classical.choice, Quot.sound]

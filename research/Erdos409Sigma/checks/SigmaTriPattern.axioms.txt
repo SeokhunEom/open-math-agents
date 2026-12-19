@@ -1,0 +1,3 @@
+'SigmaTri.rootBound' depends on axioms: [propext]
+'SigmaTri.Pattern.bound' depends on axioms: [propext, Quot.sound]
+'SigmaTri.Pattern.strict' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaTri.Series.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTri.Series.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTri.Series.both' depends on axioms: [propext, Classical.choice, Quot.sound]

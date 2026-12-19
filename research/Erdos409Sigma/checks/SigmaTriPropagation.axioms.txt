@@ -1,0 +1,2 @@
+'SigmaTri.Series.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTri.Series.closed' depends on axioms: [propext, Classical.choice, Quot.sound]

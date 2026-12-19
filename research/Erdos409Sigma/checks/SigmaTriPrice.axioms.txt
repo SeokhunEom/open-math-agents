@@ -1,0 +1,2 @@
+'SigmaTri.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTri.shop' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaTri.contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTri.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
