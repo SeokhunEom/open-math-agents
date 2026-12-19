@@ -1,0 +1,2 @@
+'SigmaTall.expense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.overflow' depends on axioms: [propext, Classical.choice, Quot.sound]

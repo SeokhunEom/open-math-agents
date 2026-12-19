@@ -1154,5 +1154,22 @@
   "SigmaTriNoSix.lean": "a16da47b2db1ea2f8750659831d1c196bfe35d179d2a74b3086a699b7b7e4360",
   "SigmaTriSelected.lean": "0e272b040c89ad8fe53f4e802f7db761bb2a62cff4203b8681332d747873e81f",
   "SigmaTriSaturation.lean": "21889da29f1745ffd49e9ba6a35683320866daf7f27282b3f2324eff29d7a81e",
-  "SigmaTriPropagation.lean": "2e6abf1d31ac1607939449456b8b7257909dd7221c43c7b0e374a8d70806c6b5"
+  "SigmaTriPropagation.lean": "2e6abf1d31ac1607939449456b8b7257909dd7221c43c7b0e374a8d70806c6b5",
+  "SigmaTallOrders.lean": "16759ef02f73822c410338710256619923496ed639491ab1d2794938f828f6a9",
+  "SigmaTallPrice.lean": "2ebe838c30982b32d726d4df7bde580f0cc0f97e24049fdf5f570e7e97dae345",
+  "SigmaTallVolume.lean": "570f66bfe91c2c086ce691a03cce5e4fed25e7f0655ec65b7d8c3dd094ce7ef9",
+  "SigmaTallSelect.lean": "12b4767677674fd42a36b447a669c0328f012256e1a8e859da94f89870d63e9e",
+  "SigmaTallDeterminant.lean": "ebf5736f4c11c6e1fc63aa67008737c9161a33e2021ef521e140d5e060384a63",
+  "SigmaTallBalance.lean": "9f3b1f32a28799144767d328676e2c11d8b5b0c76a107f0748e24bedda797d80",
+  "SigmaTallTransfer.lean": "628935050fda912284489d5dc624e1fcac467c0a213cb5bb2f473e10899e8485",
+  "SigmaTallBudget.lean": "b5e6e0d63aaf18a0fa3eb24e9dc1574a267ddb4c4fd14d0ed92b1cdcfadbe7a8",
+  "SigmaTallLayout.lean": "55431a30239f8842c451c9246aa21a0334e8bf9535e603ecb6c0afd65277047d",
+  "SigmaTallPattern.lean": "e74766998dbeae885d4ee7399a2cfbc7a6a782a089cfd39b1d07ef1a0ef7dd0f",
+  "SigmaTallSamples.lean": "aa53cee4ddb9196b2771a3b78ede3ebedaf873864ae8d7e477fc7e44156d7fb0",
+  "SigmaTallGreedy.lean": "d52239ec97bd40f523c0b65b9d59367e0f731e7690efa3ed33eb766f34a20034",
+  "SigmaTallPackets.lean": "b7b858c6c17eb20a47ae83eb37f0780d8d1a3ab3423b602af1a10d22519fe5ab",
+  "SigmaTallAccounts.lean": "b9ed372aa6d7d57c4ffae179b6e151c7abfbc82f3a8cef5433fd2eee45c95230",
+  "SigmaTallIndependent.lean": "f4517cba6d2ad1f0311cac6382242e57c39921173b0d4f073efae456edff2b2d",
+  "SigmaTallIndependence.lean": "a3901f4a60a1944fea68bb55aee5efb3ad8ce42c35a09ae2740af8c80f6392af",
+  "SigmaTallPropagation.lean": "0162b497753a4d292e7a6418a959c6df6242e037cae3acc7e2e391d7d40ee712"
 }

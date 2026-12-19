@@ -1,0 +1,2 @@
+'SigmaTall.shop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

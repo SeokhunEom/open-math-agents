@@ -1,0 +1,3 @@
+'SigmaTall.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

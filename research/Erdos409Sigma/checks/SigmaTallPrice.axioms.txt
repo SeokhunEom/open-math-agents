@@ -1,0 +1,3 @@
+'SigmaTall.Cell.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Cell.point_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Cell.factor_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

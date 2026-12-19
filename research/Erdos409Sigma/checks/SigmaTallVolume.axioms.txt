@@ -1,0 +1,3 @@
+'SigmaTall.diff_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.transport_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.transport_volume' depends on axioms: [propext, Classical.choice, Quot.sound]

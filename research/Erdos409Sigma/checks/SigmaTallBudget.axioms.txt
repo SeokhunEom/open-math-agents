@@ -1,0 +1,2 @@
+'SigmaTall.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]

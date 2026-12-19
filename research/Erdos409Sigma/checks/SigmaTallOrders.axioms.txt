@@ -1,0 +1,3 @@
+'SigmaTall.Cell.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Cell.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Cell.invariant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

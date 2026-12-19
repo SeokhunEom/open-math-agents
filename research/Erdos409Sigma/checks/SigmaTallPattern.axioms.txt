@@ -1,0 +1,3 @@
+'SigmaTall.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Pattern.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Pattern.prohibit' depends on axioms: [propext, Classical.choice, Quot.sound]

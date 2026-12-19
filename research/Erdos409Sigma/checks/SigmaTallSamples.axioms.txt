@@ -1,0 +1,3 @@
+'SigmaTall.selectRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Samples.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Samples.same' depends on axioms: [propext, Classical.choice, Quot.sound]

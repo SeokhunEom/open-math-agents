@@ -1,0 +1,2 @@
+'SigmaTall.finite_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.packets' depends on axioms: [propext, Classical.choice, Quot.sound]

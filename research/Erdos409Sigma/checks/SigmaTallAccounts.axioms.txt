@@ -1,0 +1,2 @@
+'SigmaTall.Samples.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Accounts.many' depends on axioms: [propext, Classical.choice, Quot.sound]

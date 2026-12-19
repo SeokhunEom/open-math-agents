@@ -1,0 +1,3 @@
+'SigmaTall.Series.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Series.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Series.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
