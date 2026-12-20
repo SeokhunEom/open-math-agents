@@ -1,0 +1,2 @@
+'SigmaFoam.Match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]

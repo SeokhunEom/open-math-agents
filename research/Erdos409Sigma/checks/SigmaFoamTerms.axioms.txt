@@ -1,0 +1,3 @@
+'SigmaFoam.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.recover_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.prior' depends on axioms: [propext, Classical.choice, Quot.sound]

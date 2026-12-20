@@ -1,0 +1,5 @@
+'SigmaFoam.nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.nodes_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.gap' does not depend on any axioms
+'SigmaFoam.closest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.node_small' depends on axioms: [propext, Classical.choice, Quot.sound]

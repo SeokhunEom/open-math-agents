@@ -1,0 +1,4 @@
+'SigmaFoam.margin' does not depend on any axioms
+'SigmaFoam.margin_short' depends on axioms: [propext, Quot.sound]
+'SigmaFoam.margin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.center' depends on axioms: [propext, Classical.choice, Quot.sound]

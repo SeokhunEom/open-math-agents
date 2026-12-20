@@ -1,0 +1,7 @@
+'SigmaTide.geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.unit_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.geom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.part_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

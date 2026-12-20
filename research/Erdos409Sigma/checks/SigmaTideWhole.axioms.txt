@@ -1,0 +1,3 @@
+'SigmaTide.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.whole_of_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.whole' depends on axioms: [propext, Classical.choice, Quot.sound]

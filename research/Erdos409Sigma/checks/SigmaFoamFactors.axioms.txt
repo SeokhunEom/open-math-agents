@@ -1,0 +1,2 @@
+'SigmaFoam.rough_part' depends on axioms: [propext]
+'SigmaFoam.factors' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaFoam.Link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Link.ne' depends on axioms: [propext, Classical.choice, Quot.sound]

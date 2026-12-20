@@ -1,0 +1,2 @@
+'SigmaFoam.Segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.window' depends on axioms: [propext, Classical.choice, Quot.sound]

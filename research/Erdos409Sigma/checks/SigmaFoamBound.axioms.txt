@@ -1,0 +1,2 @@
+'SigmaFoam.den_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Represents.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

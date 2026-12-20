@@ -1,0 +1,3 @@
+'SigmaFoam.dash_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.dash_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.clear_integer' depends on axioms: [propext, Classical.choice, Quot.sound]

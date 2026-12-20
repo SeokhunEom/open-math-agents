@@ -1,0 +1,5 @@
+'SigmaFoam.Ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Link.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.path_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.path_succ' depends on axioms: [propext, Classical.choice, Quot.sound]

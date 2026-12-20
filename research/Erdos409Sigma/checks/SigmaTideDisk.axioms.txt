@@ -1,0 +1,4 @@
+'SigmaTide.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

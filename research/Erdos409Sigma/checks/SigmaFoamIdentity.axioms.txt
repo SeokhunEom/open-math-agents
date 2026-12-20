@@ -1,0 +1,2 @@
+'SigmaFoam.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.identity' depends on axioms: [propext, Classical.choice, Quot.sound]

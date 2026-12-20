@@ -1,0 +1,3 @@
+'SigmaFoam.Represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Represents.small' depends on axioms: [propext, Classical.choice, Quot.sound]

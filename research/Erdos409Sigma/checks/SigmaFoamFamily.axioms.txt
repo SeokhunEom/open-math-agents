@@ -1,0 +1,5 @@
+'SigmaFoam.Family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Family.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Family.agree' depends on axioms: [propext, Classical.choice, Quot.sound]

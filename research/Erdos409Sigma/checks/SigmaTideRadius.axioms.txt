@@ -1,0 +1,3 @@
+'SigmaTide.Safe.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.value_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.size' depends on axioms: [propext, Classical.choice, Quot.sound]

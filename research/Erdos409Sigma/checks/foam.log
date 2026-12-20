@@ -1,0 +1,269 @@
+Lean 4.34.1. Individual builds and kernel checks of the next 48 application modules.
+Axiom lists come from Lean, with the kernel replay status recorded per module.
+
+25e3940c165603e470f117ce87ad96e807e4bba6e20c4facf2d674d5aad47fdf  SigmaTideDisk.lean
+'SigmaTide.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideDisk, 1 module(s)
+
+ae2f42cdd658df295cfef7beaeee0f9ab62bf5fe986618f429bfb6bf0cc38d02  SigmaTideRadius.lean
+'SigmaTide.Safe.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.value_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideRadius, 1 module(s)
+
+b932d185b221d60cd5e83c3fb95524568be129879223004167cd9cd3a500b27d  SigmaTideSum.lean
+'SigmaTide.geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.unit_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.geom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.part_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideSum, 1 module(s)
+
+993940f458f65a6a698ec77fc64d571252cbafe8747aa7f4d99576b42e507d67  SigmaTideMotion.lean
+'SigmaTide.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideMotion, 1 module(s)
+
+12f2b59431a4f84f0779463330cc55af125c9d50e44aa47066db9daaab0896ed  SigmaTidePrime.lean
+'SigmaTide.Safe.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTidePrime, 1 module(s)
+
+b952588b45ad1fc7661a11b07cfa258b2438d56a6c2ba7672bf1b5e0c74ddc25  SigmaTideSign.lean
+'SigmaTide.realPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.real_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.real_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideSign, 1 module(s)
+
+2179306839265c9f95f0cf90c59302495537f3117c858d8b82b23b99262841cf  SigmaTideOrientation.lean
+'SigmaTide.Oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Oriented.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Oriented.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Oriented.nodiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Oriented.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideOrientation, 1 module(s)
+
+db619f4ac612e767609e31ae7e0c3b05b8cfc63da50fc9871ad8f258f6ad28ee  SigmaTideUnique.lean
+'SigmaTide.Plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Plan.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Plan.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideUnique, 1 module(s)
+
+5e80b48bce21f63f45b77886cad482bd5abc61f8e8a4f692a883276ecfb060d3  SigmaTideSwap.lean
+'SigmaTide.Plan.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Plan.deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideSwap, 1 module(s)
+
+cfb5052d06872cf6151b9bd57614d93a36fe239e386d5ba1de698ad75a60e86d  SigmaTideMachine.lean
+'SigmaTide.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Plan.step_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideMachine, 1 module(s)
+
+edd7a80ecde3af59a8674bf923b00ea9f973ecac5e8c4fc1641e742b5f21e5d8  SigmaTideRead.lean
+'SigmaTide.Actual.plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Actual.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideRead, 1 module(s)
+
+8c78fb7c3593b41557e35eeab1d91984b7f74e3ae29c055878f6aa96dc5e7dce  SigmaTideContent.lean
+'SigmaTide.product_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.clear_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideContent, 1 module(s)
+
+79c4b94cfcda2e47a802c9ce39081f16ff0da7135645cb8d650ea2eb07b97a76  SigmaTideWhole.lean
+'SigmaTide.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.whole_of_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideWhole, 1 module(s)
+
+5d7195c009f7451b6df0c25904993deb74b9437544dbab0a35f2e3ee03c31642  SigmaFoamTerms.lean
+'SigmaFoam.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.recover_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamTerms, 1 module(s)
+
+b94700f3f076832b8b159c0217ae679dd7fdf1226f9baa8749c094240f5217da  SigmaFoamRegular.lean
+'SigmaFoam.regular_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamRegular, 1 module(s)
+
+13243ea556e7e52706940dca5334e8d35937e4267b7576613d460f7396f5fbf3  SigmaFoamRealize.lean
+'SigmaFoam.Represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Represents.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamRealize, 1 module(s)
+
+acf7c8acac4c7b51a12298f835c5892d329e6a45e651457c71445478d8b5c3e8  SigmaFoamEvaluate.lean
+'SigmaFoam.lifting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Represents.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamEvaluate, 1 module(s)
+
+5e4739e3dddbdcd3f8e06a9cbbe80936cd757b1ec18ff5b30da42caeb6bfc01d  SigmaFoamBound.lean
+'SigmaFoam.den_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Represents.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamBound, 1 module(s)
+
+2b9d8cee90c56e81b1ad1d3afaa9140c707c945c37d4efd5a6760f6cd57a3442  SigmaFoamListed.lean
+'SigmaFoam.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamListed, 1 module(s)
+
+6c244ef49efd6da7518ddad25416856fead010d555bebaa36c4209f8a3485948  SigmaFoamIdentity.lean
+'SigmaFoam.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamIdentity, 1 module(s)
+
+15ba3e7772f423f8a33eedc41faf93f87ce70a081aa9c55a080a81bcc46b303e  SigmaFoamFamily.lean
+'SigmaFoam.Family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Family.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Family.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamFamily, 1 module(s)
+
+9b2f5eb575e9626d248df68d9b0d7138a7cb1acd1b490fff7ed1fe7c4243bce3  SigmaFoamFactors.lean
+'SigmaFoam.rough_part' depends on axioms: [propext]
+'SigmaFoam.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamFactors, 1 module(s)
+
+b71f9f34020646943c8bea30b8e0086d846e07fb874795f6c265b0b64ea8e84b  SigmaFoamInteger.lean
+'SigmaFoam.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.up_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.up_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Family.iff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Family.iff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamInteger, 1 module(s)
+
+3025fa11e8d58a538599c8f877e7cf9bd72078c397d449e7a981539f387337f8  SigmaFoamSpecialize.lean
+'SigmaFoam.Match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamSpecialize, 1 module(s)
+
+bde7a3e04293ab2273adc630069684e59b6aea8ca0c86186e31db269a23d04e0  SigmaFoamActive.lean
+'SigmaFoam.prime_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Match.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamActive, 1 module(s)
+
+968fdfd9270dc9c66da5c18d789dd0f6fafb09b2b1f8011e73c1f57130c4ecf0  SigmaFoamOutput.lean
+'SigmaFoam.Match.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamOutput, 1 module(s)
+
+e76376a356aea686c99082a6c75a238b564e5aa24d4e0700a84115f63e3fb00c  SigmaTideDegree.lean
+'SigmaTide.geom_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.part_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTideDegree, 1 module(s)
+
+219a2436019819e6391b50eee39268dd4d8c5e91b3f86974cde04238362e8038  SigmaFoamSplit.lean
+'SigmaFoam.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamSplit, 1 module(s)
+
+4f5348815b1f2b7c0b60f13ba00e26dbd26feb5c1a3a5db808fdd86bc0ebc7d6  SigmaFoamLink.lean
+'SigmaFoam.Link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Link.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamLink, 1 module(s)
+
+10e0768540df27bdc2a42123020fe57a0bb281d01d42cff87b8d0e7ef187135c  SigmaFoamState.lean
+'SigmaFoam.Ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Link.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.path_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.path_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamState, 1 module(s)
+
+71b71049b7ba3cf884f2f07cce541cfa8a6c23dc8c32c28967c3a846efa795c6  SigmaFoamHorizon.lean
+'SigmaFoam.horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamHorizon, 1 module(s)
+
+89ee5b7fc77f1d0300a8a6e913ecaf6e97341201603b9f49d3d08f794e37a5ec  SigmaFoamFollow.lean
+'SigmaFoam.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamFollow, 1 module(s)
+
+5d751a27cc200c8596e44983809861f5d72ae9fc3b69275aaefbbe4a74338d21  SigmaFoamBounded.lean
+'SigmaFoam.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.family_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.path_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamBounded, 1 module(s)
+
+adc3c8b3f5955e404ed9f7d284af24cedd518f6788fce2db11c849fa3e79017d  SigmaFoamWindow.lean
+'SigmaFoam.Segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamWindow, 1 module(s)
+
+90c024053f00288ab33c797b61f82f4f6780570dc05479ed4e94c34651caf70c  SigmaFoamNodes.lean
+'SigmaFoam.nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.nodes_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.gap' does not depend on any axioms
+'SigmaFoam.closest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.node_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamNodes, 1 module(s)
+
+988a435dde33e484737cfa0ae39e406fa7b20db70d6b926fad22744749b1267f  SigmaFoamFar.lean
+'SigmaFoam.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamFar, 1 module(s)
+
+77735914dfa18f02558b02d78d47d8b9ebbac2ff6b06c6047fe9f8f2cdd1e990  SigmaFoamGuard.lean
+'SigmaFoam.gap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamGuard, 1 module(s)
+
+de76340439ce112ccc71ea40739272206c7ebd1a751dbeaeb1ab65fd7aa9c270  SigmaFoamCenter.lean
+'SigmaFoam.margin' does not depend on any axioms
+'SigmaFoam.margin_short' depends on axioms: [propext, Quot.sound]
+'SigmaFoam.margin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamCenter, 1 module(s)
+
+783bf9a76c18c9f08b18255c0f0f16431ad2691c48a6d7d95ea5cbd8f0530ddc  SigmaFoamTrace.lean
+'SigmaFoam.Trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamTrace, 1 module(s)
+
+c1d8a31667c530659684e3a9b71db6e256d11ea3ab952eb73b91e8b2805d2cc3  SigmaFoamProject.lean
+'SigmaFoam.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamProject, 1 module(s)
+
+4167a32d7ce305f98cf653852678e784e8a69f39912d408d500285b40fc033f8  SigmaFoamScale.lean
+'SigmaFoam.dash_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.dash_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.clear_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamScale, 1 module(s)
+
+d5c6745e7db7a2dd344681af133664b69307a85ad6089264743a7e690054e605  SigmaFoamProgression.lean
+'SigmaFoam.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamProgression, 1 module(s)
+
+446c70dfa5ada9d8ff8708ba5d336cd67ff9e5ea08acf549a6ae3b16faa66d16  SigmaFoamClear.lean
+'SigmaFoam.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamClear, 1 module(s)
+
+86b656c99c8a617f7fc0a44228ed43a68ab6a82f367a191b977c4dbb8c196722  SigmaFoamQuotient.lean
+'SigmaFoam.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamQuotient, 1 module(s)
+
+efcf52544892890dfca7033b3be798b5b06eb7e51f94667f0de8d60413c9c7a1  SigmaFoamTruncate.lean
+'SigmaFoam.Represents.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamTruncate, 1 module(s)
+
+aa1d3bc5a2df151a837adffc3b3fb71058b9671aca6614d2443cdc779d3478a6  SigmaFoamNormalize.lean
+'SigmaFoam.Start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamNormalize, 1 module(s)
+
+acbf4d401262718a5efe423646fd0a0bf28b3950974044229234bf7a312ea634  SigmaFoamProgram.lean
+'SigmaFoam.Moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.program' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamProgram, 1 module(s)
+
+6433c8674e742e79fa8e3673ff7f216c2ebb87bf14e283738ce2bc5627b1d45a  SigmaFoamRecover.lean
+'SigmaFoam.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFoamRecover, 1 module(s)

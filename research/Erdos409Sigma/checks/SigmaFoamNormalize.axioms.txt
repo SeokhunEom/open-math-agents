@@ -1,0 +1,2 @@
+'SigmaFoam.Start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]

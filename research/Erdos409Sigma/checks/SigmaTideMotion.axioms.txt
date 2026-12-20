@@ -1,0 +1,5 @@
+'SigmaTide.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.motion' depends on axioms: [propext, Classical.choice, Quot.sound]

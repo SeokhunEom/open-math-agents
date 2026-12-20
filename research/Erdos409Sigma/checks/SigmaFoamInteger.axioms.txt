@@ -1,0 +1,5 @@
+'SigmaFoam.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.up_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.up_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Family.iff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFoam.Family.iff_one' depends on axioms: [propext, Classical.choice, Quot.sound]

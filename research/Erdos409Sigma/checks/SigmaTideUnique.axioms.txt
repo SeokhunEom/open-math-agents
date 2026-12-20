@@ -1,0 +1,3 @@
+'SigmaTide.Plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Plan.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Plan.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

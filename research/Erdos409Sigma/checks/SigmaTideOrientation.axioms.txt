@@ -1,0 +1,5 @@
+'SigmaTide.Oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Oriented.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Oriented.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Oriented.nodiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Oriented.pos' depends on axioms: [propext, Classical.choice, Quot.sound]

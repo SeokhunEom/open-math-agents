@@ -1,0 +1,4 @@
+'SigmaTide.realPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.real_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.real_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTide.Safe.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
