@@ -1,0 +1,4 @@
+'SigmaCapacity.Window.tangent_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.Window.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.Window.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.Window.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

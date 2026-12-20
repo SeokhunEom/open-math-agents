@@ -1,0 +1,1 @@
+'SigmaCombine.recover' depends on axioms: [propext, Classical.choice, Quot.sound]

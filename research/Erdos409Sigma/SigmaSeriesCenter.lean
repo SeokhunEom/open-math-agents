@@ -36,7 +36,7 @@ def Good (α β : ℕ) (N M : ℕ) (a q : ℕ → ℕ) :=
   Chain N (4*M+4) a q ∧ ∀ j ≤ 4*M+4,scope α β N (a j) (q j)
 
 structure Series (α β : ℕ) (u : Ultrafilter ℕ) (N : ℕ → ℕ) where
-  width : 4*α < β
+  width : 2*α < β
   M : ℕ → ℕ
   A : ℕ → ℕ → ℕ
   Q : ℕ → ℕ → ℕ

@@ -15,6 +15,10 @@ open SigmaCorrespondence (Axes phi flow compare_flow Separates Step generated Co
 open OAI.NumberTheory.Transcendence.FieldDerivation
 variable {s s' : L}
 
+def Alternative (F : Subfield L) (A Q : ℤ → L) (T : Subring L) :=
+  ∃ (i : ℤ) (x y t : L), x∈T ∧ y∈T ∧ y∉F ∧ t∈F ∧ t≠0 ∧ t≠1 ∧
+    Step (A i/t^2) (t*Q i) x y
+
 structure Route (F : Subfield L) where
   A : ℤ → L
   Q : ℤ → L
@@ -31,8 +35,8 @@ structure Route (F : Subfield L) where
   rigid : ∀ i x y,x∈T → y∈T → y∉F → x*y^2=A i*Q i^2 → ∃ t∈F,t≠0 ∧ y=t*Q i
   regular : ∀ i,T ≤ R i
   separate : ∀ i,Separates F (R i) (Q i) (Q (i+1))
-  curve : ∀ i j,S i∉F → IsAlgebraic (adjoin F {S i}) (S j)
-  unit : ∀ i j x,S i∉F → IsAlgebraic (adjoin F {S i}) x → x∈R j
+  curve : Alternative F A Q T → ∀ i j,S i∉F → IsAlgebraic (adjoin F {S i}) (S j)
+  unit : Alternative F A Q T → ∀ i j x,S i∉F → IsAlgebraic (adjoin F {S i}) x → x∈R j
 
 variable {P : Route F} {u v p h : ℤ} {W : Submodule F L}
 

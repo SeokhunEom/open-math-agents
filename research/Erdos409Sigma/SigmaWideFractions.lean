@@ -1,6 +1,6 @@
 import SigmaWideSegment
 
-/-! All scales are fractions in every chart and are algebraic over any one nonconstant scale. -/
+/-! All scales are fractions in every chart of the common surface. -/
 
 namespace SigmaWide
 noncomputable section
@@ -61,14 +61,8 @@ lemma Track.member (l : Tendsto N u atTop) (w : ℤ) :
   rw [←t.equal v l w]
   exact (t.charts w l).factor_mem
 
-lemma Track.curve (l : Tendsto N u atTop) (w : ℤ) (h : t.factor v l∉constants l) :
-    IsAlgebraic (adjoin (constants l) {t.factor v l}) (t.factor w l) :=
-  SigmaBand.curve (t.charts v l).toWindow (t.member v l v) (t.member v l w) h
-    (room t.width).2.1 (t.short v l) (t.short w l)
-
 #print axioms Track.prime_fraction
 #print axioms Track.fraction
 #print axioms Track.member
-#print axioms Track.curve
 end
 end SigmaWide

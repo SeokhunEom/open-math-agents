@@ -1,0 +1,2 @@
+'SigmaPackBox.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPackBox.collision' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -27,15 +27,25 @@ lemma Match.extend [CharZero L] (f : G.Fixes F) (a : Match G P u v)
   rw [←h u] at g₁ g₂
   obtain ⟨t,ht,nt,g⟩ := b.identify f g₁ g₂ c₁ c₂
   rw [h,h] at g
-  have d := (P.motion u).compare f (P.motion v) a.1 a.2 (t:=1) (by simpa using b.2)
-    F.one_mem one_ne_zero (P.nz _) (P.nz _) g (P.nz _) (P.nz _) nt
-  obtain ⟨j,c⟩ := k.advance f m d ht nt
-  obtain ⟨⟨_,e,gy⟩,⟨_,_,gw⟩⟩ := b₃
-  obtain ⟨w,hw,gw⟩ := image_ratio f b g gw ht nt c
   have l₃ := P.step (u+1)
   have l₄ := P.step (v+1)
   simp only [h] at l₃ l₄
   have n := l₃.next l₄ b.1 b.2 g (P.nz _) (P.nz _)
+  obtain ⟨⟨_,e,gy⟩,⟨_,e₁,gw⟩⟩ := b₃
+  by_cases a₀ : Alternative F P.A P.Q P.T
+  case neg =>
+    have z : t=1 := by
+      by_contra j₀
+      have v₀ := outside f gw (P.nonconstant _)
+      rw [show u+3=u+2+1 by omega] at gy gw
+      exact a₀ ⟨v+2,_,_,t,e,e₁,v₀,ht,nt,j₀,(P.step (u+2)).transfer n g gw gy⟩
+    subst t
+    refine ⟨?_,Or.inl fun r => (a₀ r).elim⟩
+    simpa only [one_pow,div_one,one_mul,Match] using And.intro n g
+  have d := (P.motion u).compare f (P.motion v) a.1 a.2 (t:=1) (by simpa using b.2)
+    F.one_mem one_ne_zero (P.nz _) (P.nz _) g (P.nz _) (P.nz _) nt
+  obtain ⟨j,c⟩ := k.advance f a₀ m d ht nt
+  obtain ⟨w,hw,gw⟩ := image_ratio f a₀ b g gw ht nt c
   rw [show u+3=u+2+1 by omega] at gy gw
   rw [show v+3=v+2+1 by omega] at gw
   have r := (P.step (u+2)).transfer n g gw gy

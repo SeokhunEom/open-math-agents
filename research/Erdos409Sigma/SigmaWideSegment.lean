@@ -65,9 +65,9 @@ lemma Track.nonzero (l : Tendsto N u atTop) : t.factor v l≠0 :=
 
 lemma Track.short (l : Tendsto N u atTop) :
     SigmaBand.narrowAt u N (SigmaWide.width d e) (t.factor v l) := by
-  have b := (t.margins (v+1) l).1
+  have b := t.margins (v+1) l
   rw [show v+1+1=v+2 by omega] at b
-  exact (t.charts v l).height_bound (room t.width).1 (t.margins v l).1 b (t.nonzero v l)
+  exact (t.charts v l).height_bound (room t.width).1 (t.margins v l) b (t.nonzero v l)
 
 #print axioms Track.segment
 #print axioms Track.charts

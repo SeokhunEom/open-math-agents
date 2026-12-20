@@ -1,0 +1,2 @@
+'SigmaFractional.price_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFractional.price_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

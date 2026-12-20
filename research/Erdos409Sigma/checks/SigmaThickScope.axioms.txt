@@ -1,0 +1,2 @@
+'SigmaThick.scope.primes' depends on axioms: [propext, Quot.sound]
+'SigmaThick.SmallChain.region' depends on axioms: [propext, Quot.sound]

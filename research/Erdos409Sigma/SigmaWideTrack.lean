@@ -39,7 +39,7 @@ open SigmaTables (Partial bounded)
 variable {P Q : Partial l} {v w : ℤ}
 
 structure Track (d e : ℕ) (u : Ultrafilter ℕ) (N : ℕ → ℕ) where
-  width : 4*d<e
+  width : 2*d<e
   A : ℤ → ℕ → ℕ
   Q : ℤ → ℕ → ℕ
   broad : ∀ j,Broad u N (fun i => A j i*Q j i^2)

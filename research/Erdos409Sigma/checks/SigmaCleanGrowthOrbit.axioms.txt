@@ -1,0 +1,2 @@
+'SigmaCleanGrowth.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCleanGrowth.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]

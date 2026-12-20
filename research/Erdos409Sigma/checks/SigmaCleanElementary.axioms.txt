@@ -1,0 +1,6 @@
+'SigmaClean.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaClean.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaClean.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaClean.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaClean.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaClean.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

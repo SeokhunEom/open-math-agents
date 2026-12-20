@@ -1,0 +1,3 @@
+'SigmaControlled.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.Good.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.Faults.up' depends on axioms: [propext, Classical.choice, Quot.sound]

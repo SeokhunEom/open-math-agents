@@ -1,0 +1,6 @@
+'SigmaCapacity.Window.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.Window.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.Window.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.Window.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.Window.ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.Window.tangent_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

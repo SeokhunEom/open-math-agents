@@ -1,0 +1,3 @@
+'SigmaWide.Track.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.split' depends on axioms: [propext, Classical.choice, Quot.sound]

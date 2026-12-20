@@ -1,0 +1,1 @@
+'SigmaControlled.Stable.endomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]

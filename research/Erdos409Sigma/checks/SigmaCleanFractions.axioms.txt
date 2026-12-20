@@ -1,0 +1,3 @@
+'SigmaClean.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaClean.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaClean.integral' depends on axioms: [propext, Classical.choice, Quot.sound]

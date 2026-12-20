@@ -1,0 +1,2 @@
+'SigmaThick.Track.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

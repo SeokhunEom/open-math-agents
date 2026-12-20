@@ -1,0 +1,3 @@
+'SigmaWide.Track.algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWide.Track.curve' depends on axioms: [propext, Classical.choice, Quot.sound]

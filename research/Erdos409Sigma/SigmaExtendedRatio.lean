@@ -15,13 +15,13 @@ open OAI.NumberTheory.Transcendence.FieldDerivation
 variable {s s' : L}
 variable {P : Route F} {u v p h : ℤ} {W : Submodule F L}
 
-lemma regular_ratio (P : Route F) {i j : ℤ}
+lemma regular_ratio (P : Route F) (b : Alternative F P.A P.Q P.T) {i j : ℤ}
     (g : (x⁻¹*P.S i)⁻¹∈P.R j) : x∈P.R j := by
   rw [mul_inv,inv_inv] at g
-  simpa only [mul_assoc,inv_mul_cancel₀ (P.scale i),mul_one] using mul_mem g (P.scale_mem i j)
+  simpa only [mul_assoc,inv_mul_cancel₀ (P.scale i),mul_one] using mul_mem g (P.scale_mem b i j)
 
 lemma image_ratio [CharZero L] (f : G.Fixes F)
-    (b : Match G P (u+1) (v+1)) (g : G (P.Q (u+2)) (t*P.Q (v+2)))
+    (c₀ : Alternative F P.A P.Q P.T) (b : Match G P (u+1) (v+1)) (g : G (P.Q (u+2)) (t*P.Q (v+2)))
     (e : G (P.Q (u+3)) y) (h : t∈F) (n : t≠0)
     (k : ∀ j w,G (P.S (u+1)) w → w⁻¹∈P.R j) :
     ∃ w∈P.R (v+2),G (P.Q (u+3)) (w*P.Q (v+3)) := by
@@ -35,7 +35,7 @@ lemma image_ratio [CharZero L] (f : G.Fixes F)
   simp only [show u+1+1=u+2 by omega,show v+1+1=v+2 by omega,
     show u+1+2=u+3 by omega,show v+1+2=v+3 by omega] at m l
   have c := m.compare f l b.1 b.2 g h n (P.nz _) (P.nz _) a (P.nz _) (P.nz _) p
-  exact ⟨z,regular_ratio P (k _ _ c),a⟩
+  exact ⟨z,regular_ratio P c₀ (k _ _ c),a⟩
 
 #print axioms regular_ratio
 #print axioms image_ratio

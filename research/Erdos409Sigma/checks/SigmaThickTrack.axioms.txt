@@ -1,0 +1,4 @@
+'SigmaThick.Track.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.window' depends on axioms: [propext, Classical.choice, Quot.sound]

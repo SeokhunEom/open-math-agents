@@ -1,0 +1,1 @@
+'SigmaRelativeArea.Other.divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaControlled.Limited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.Route.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.Match' depends on axioms: [propext, Classical.choice, Quot.sound]

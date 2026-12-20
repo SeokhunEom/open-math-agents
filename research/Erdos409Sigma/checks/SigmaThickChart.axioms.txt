@@ -1,0 +1,4 @@
+'SigmaThick.Track.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.place' depends on axioms: [propext, Classical.choice, Quot.sound]

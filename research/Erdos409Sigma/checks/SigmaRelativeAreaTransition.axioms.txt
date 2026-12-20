@@ -1,0 +1,5 @@
+'SigmaRelativeArea.Patch.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRelativeArea.Patch.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRelativeArea.Patch.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRelativeArea.Patch.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRelativeArea.Patch.member' depends on axioms: [propext, Classical.choice, Quot.sound]

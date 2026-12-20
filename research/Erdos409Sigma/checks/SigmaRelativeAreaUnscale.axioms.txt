@@ -1,0 +1,2 @@
+'SigmaRelativeArea.Patch.unscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRelativeArea.Patch.rel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

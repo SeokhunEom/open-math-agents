@@ -1,0 +1,4 @@
+'SigmaTall.high_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.limit_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.high_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.fit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaControlled.Known.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.Known.after' depends on axioms: [propext, Classical.choice, Quot.sound]

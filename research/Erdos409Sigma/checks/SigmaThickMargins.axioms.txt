@@ -1,0 +1,2 @@
+'SigmaThick.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.scope.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]

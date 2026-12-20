@@ -1,0 +1,3 @@
+'SigmaRelativeArea.Patch.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRelativeArea.Patch.own' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRelativeArea.Patch.one' depends on axioms: [propext, Classical.choice, Quot.sound]

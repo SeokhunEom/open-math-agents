@@ -1,0 +1,2 @@
+'SigmaCapacity.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

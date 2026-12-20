@@ -1,7 +1,7 @@
 import SigmaSeriesHitting
 import SigmaProductGrowthHit
 
-/-! Every putative counterexample grows uniformly with each exponent below thirteen quarters, up to logarithms. -/
+/-! Every putative counterexample grows uniformly with each exponent below seven halves, up to logarithms. -/
 
 namespace SigmaProductGrowth
 noncomputable section
@@ -12,7 +12,7 @@ open SigmaSeries (Good)
 open scoped ArithmeticFunction.sigma Nat Classical
 variable {x : ℕ → ℕ} {a q n C K N M J L T j i k b r α β γ : ℕ} {V : Finset ℕ}
 
-theorem growth (z₀ : 4*α<β) : ∃ K : ℕ,0 < K ∧ ∀ {x : ℕ → ℕ},Chain x →
+theorem growth (z₀ : 2*α<β) : ∃ K : ℕ,0 < K ∧ ∀ {x : ℕ → ℕ},Chain x →
     (∀ i,¬Squarefree (x i)) → ∀ j,j^(3*β+α) < (K*size j)^(3*β+α)*x j^β := by
   obtain ⟨C,k,V,_,_,h⟩ := SigmaSeries.hitting z₀
   obtain ⟨T,g⟩ := eventually_atTop.mp h
@@ -42,7 +42,7 @@ theorem growth (z₀ : 4*α<β) : ∃ K : ℕ,0 < K ∧ ∀ {x : ℕ → ℕ},Ch
     (Nat.log_mono_right (Nat.pow_le_pow_left (u.trans hj) 5)))
   exact ⟨i,d,t,jump z₀ s ns (by omega) c (m M y) r w⟩
 
-theorem orbit (z₀ : 4*α<β) :
+theorem orbit (z₀ : 2*α<β) :
     ∃ K : ℕ, 0 < K ∧ ∀ n : ℕ, 1 < n →
       (∀ i a b : ℕ, (fun m : ℕ => σ 1 m - 1)^[i] n = a * b → a.Coprime b →
         a % 12 ∈ ({0, 1, 4, 9} : Finset ℕ)) →

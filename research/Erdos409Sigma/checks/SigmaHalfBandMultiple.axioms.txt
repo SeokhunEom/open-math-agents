@@ -1,0 +1,2 @@
+'SigmaHalfBand.unscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHalfBand.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaCleanSeries.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCleanSeries.Series.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]

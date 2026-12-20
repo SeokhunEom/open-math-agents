@@ -1,0 +1,3 @@
+'SigmaHalfBand.outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHalfBand.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHalfBand.integral' depends on axioms: [propext, Classical.choice, Quot.sound]

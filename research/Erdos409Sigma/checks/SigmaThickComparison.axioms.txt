@@ -1,0 +1,3 @@
+'SigmaThick.Track.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.bound_box' depends on axioms: [propext, Classical.choice, Quot.sound]

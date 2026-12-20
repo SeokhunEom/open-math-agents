@@ -1,0 +1,3 @@
+'SigmaCapacity.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCapacity.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

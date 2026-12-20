@@ -1,0 +1,2 @@
+'SigmaTall.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.axis' depends on axioms: [propext, Classical.choice, Quot.sound]

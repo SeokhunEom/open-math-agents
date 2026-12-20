@@ -14,7 +14,7 @@ variable {x : ℕ → ℕ} {a q n C K N M J L T j i k b r α β γ : ℕ} {V : F
 def Hits (α β : ℕ) (N M : ℕ) (V : Finset ℕ) :=
   ∀ a q,Good α β N M a q → ∃ j ≤ 4*M+4,a j*q j^2∈V
 
-lemma hit (l : 4*α < β) (s : Chain x) (ns : ∀ i,¬Squarefree (x i)) (p : 3 ≤ N)
+lemma hit (l : 2*α < β) (s : Chain x) (ns : ∀ i,¬Squarefree (x i)) (p : 3 ≤ N)
     (w : Hits α β N M V) (cap : x (b+length M)^β ≤ N^(3*β+α))
     (slow : N*(x (b+length M)-x b)< x b) :
     ∃ j < length M,x (b+j)∈V := by
@@ -38,7 +38,7 @@ lemma hit (l : 4*α < β) (s : Chain x) (ns : ∀ i,¬Squarefree (x i)) (p : 3 �
   obtain ⟨i,a,r⟩ := w _ _ c
   exact ⟨i,by unfold length;omega,by rw [z i a];exact r⟩
 
-theorem jump (w₀ : 4*α<β) (s : Chain x) (ns : ∀ i,¬Squarefree (x i)) (p : 3 ≤ N)
+theorem jump (w₀ : 2*α<β) (s : Chain x) (ns : ∀ i,¬Squarefree (x i)) (p : 3 ≤ N)
     (g : V.card < N) (w : Hits α β N M V)
     (a : b+256*N*length M ≤ j) (c : x j^β ≤ N^(3*β+α)) :
     256*x b ≤ x j := by

@@ -1,6 +1,6 @@
 import SigmaWideTrack
 
-/-! Logarithmic margins from the product bound below nine quarters. -/
+/-! Logarithmic margins from the product bound below five halves. -/
 
 namespace SigmaWide
 noncomputable section
@@ -41,11 +41,11 @@ variable (t : Track d e u N) (v : ℤ)
 
 def gap (d e : ℕ) : ℝ := (d:ℝ)/e
 
-def width (d e : ℕ) : ℝ := (gap d e+1/4)/2
+def width (d e : ℕ) : ℝ := (gap d e+1/2)/2
 
-lemma room (k : 4*d<e) :
-    gap d e<width d e ∧ 4*width d e<1 ∧ 4*gap d e<1 := by
-  have h : 4*gap d e < 1 := by
+lemma room (k : 2*d<e) :
+    gap d e<width d e ∧ 2*width d e<1 ∧ 2*gap d e<1 := by
+  have h : 2*gap d e < 1 := by
     unfold gap
     rw [←mul_div_assoc]
     apply (div_lt_iff₀ (by exact_mod_cast (by omega : 0<e) : (0:ℝ)<e)).mpr
@@ -54,7 +54,7 @@ lemma room (k : 4*d<e) :
   unfold width
   exact ⟨by linarith,by linarith,h⟩
 
-lemma scope.logarithm {N a q : ℕ} (s : scope d e N a q) (k : 4*d<e)
+lemma scope.logarithm {N a q : ℕ} (s : scope d e N a q) (k : 2*d<e)
     (ha : N<a) (hq : N<q) (p : 0<N) :
     log a+log q-2*log N ≤ gap d e * log N := by
   have a₀ := p.trans ha

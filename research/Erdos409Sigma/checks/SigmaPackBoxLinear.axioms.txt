@@ -1,0 +1,2 @@
+'SigmaPackBox.linear_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPackBox.linear_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

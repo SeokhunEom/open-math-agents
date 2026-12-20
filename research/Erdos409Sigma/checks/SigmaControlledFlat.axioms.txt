@@ -1,0 +1,2 @@
+'SigmaControlled.Flat.exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.Flat.clean' depends on axioms: [propext, Classical.choice, Quot.sound]

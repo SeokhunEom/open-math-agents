@@ -1,0 +1,2 @@
+'SigmaRelativeArea.Patch.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRelativeArea.Patch.no_loss' depends on axioms: [propext, Classical.choice, Quot.sound]

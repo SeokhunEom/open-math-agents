@@ -1,0 +1,4 @@
+'SigmaThick.Track.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThick.Track.nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]

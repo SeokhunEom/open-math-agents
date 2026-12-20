@@ -16,12 +16,12 @@ variable {s s' : L}
 variable {P : Route F} {u v p h : ℤ} {W : Submodule F L}
 
 def Safe (G : SigmaCorrespondence.Graph L) (P : Route F) :=
-  ∀ (u v : ℤ) y,G (P.S u) y → y⁻¹∈P.R v
+  Alternative F P.A P.Q P.T → ∀ (u v : ℤ) y,G (P.S u) y → y⁻¹∈P.R v
 
-lemma Route.scale_mem (P : Route F) (i j : ℤ) : P.S i∈P.R j := by
+lemma Route.scale_mem (P : Route F) (d : Alternative F P.A P.Q P.T) (i j : ℤ) : P.S i∈P.R j := by
   by_cases k : P.S i∈F
   · exact P.regular j (P.base _ k)
-  exact P.unit i j _ k (P.curve i i k)
+  exact P.unit d i j _ k (P.curve d i i k)
 
 lemma Route.inverse (f : G.Fixes F) (b : P.S u∈F)
     (k : G (P.S u) y) : y⁻¹∈P.R v := by
@@ -35,8 +35,8 @@ lemma safe_of_move [CharZero L] (f : G.Fixes F)
     intro m
     have a := F.mul_mem b m
     exact h (((G.eq k (f _ a)).mpr rfl).symm ▸ a)
-  intro i j y e
-  exact P.unit v j _ g (transfer_field f k b (G.inv e) (P.curve u i h).inv)
+  intro d i j y e
+  exact P.unit d v j _ g (transfer_field f k b (G.inv e) (P.curve d u i h).inv)
 
 #print axioms Route.scale_mem
 #print axioms Route.inverse

@@ -1,0 +1,5 @@
+'SigmaControlled.hull_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.hull_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaControlled.Stable.image' depends on axioms: [propext, Classical.choice, Quot.sound]

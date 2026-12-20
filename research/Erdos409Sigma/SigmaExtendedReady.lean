@@ -19,12 +19,12 @@ variable {P : Route F} {u v p h : ℤ} {W : Submodule F L}
 def Ready (G : SigmaCorrespondence.Graph L) (P : Route F) (u v : ℤ) :=
   Safe G P ∨ P.S u∉F ∨ ∀ i,u ≤ i → i < v → P.S i∈F
 
-lemma Ready.advance [CharZero L] (f : G.Fixes F) (r : Ready G P u v) (p : u+1<v)
+lemma Ready.advance [CharZero L] (f : G.Fixes F) (q : Alternative F P.A P.Q P.T) (r : Ready G P u v) (p : u+1<v)
     (g : G (P.S u) (t⁻¹*P.S v)) (h : t∈F) (n : t≠0) :
     Ready G P (u+1) (v+1) ∧
       ∀ j y,G (P.S (u+1)) y → y⁻¹∈P.R j := by
   by_cases k : Safe G P
-  · exact ⟨Or.inl k,k _⟩
+  · exact ⟨Or.inl k,k q _⟩
   have c : P.S u∈F := by
     by_contra h₁
     exact k (safe_of_move f g (F.inv_mem h) h₁)

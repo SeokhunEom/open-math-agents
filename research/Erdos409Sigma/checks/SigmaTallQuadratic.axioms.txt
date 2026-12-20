@@ -1,0 +1,2 @@
+'SigmaTall.graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.graph' depends on axioms: [propext, Classical.choice, Quot.sound]

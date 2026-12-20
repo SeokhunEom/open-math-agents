@@ -1,0 +1,2 @@
+'SigmaClean.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaClean.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]

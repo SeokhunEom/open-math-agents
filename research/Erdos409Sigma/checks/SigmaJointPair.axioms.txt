@@ -1,0 +1,2 @@
+'SigmaJoint.joint_pos' depends on axioms: [propext, Quot.sound]
+'SigmaJoint.two' depends on axioms: [propext, Classical.choice, Quot.sound]

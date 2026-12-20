@@ -32,7 +32,7 @@ open SigmaRecurrence (atStep Follows)
 variable {A T : ℕ → ℕ → ℕ} {d e m n j α β : ℕ} {a q r b z M p k : ℕ → ℕ}
 variable {c : Fin (d+1) → constants l} {v : ℤ}
 
-theorem obstruction (w₀ : 4*α<β) (N M : ℕ → ℕ) (A Q : ℕ → ℕ → ℕ) :
+theorem obstruction (w₀ : 2*α<β) (N M : ℕ → ℕ) (A Q : ℕ → ℕ → ℕ) :
     ∃ (D : ℕ) (V : ℕ → Finset ℕ),RareList V ∧
       ∀ i,ample α β N M A Q D i → ¬avoids N M A Q V i := by
   by_contra h
@@ -58,7 +58,7 @@ theorem obstruction (w₀ : 4*α<β) (N M : ℕ → ℕ) (A Q : ℕ → ℕ → 
   obtain ⟨_,w,r⟩ := (t.and (a C)).exists
   exact w.not_ge r.2.1
 
-theorem hitting (w₀ : 4*α<β) :
+theorem hitting (w₀ : 2*α<β) :
     ∃ (C k : ℕ) (V : ℕ → Finset ℕ),0 < C ∧ 0 < k ∧
       ∀ᶠ n in atTop,(V n).card^(k+1) ≤ n^k ∧
         ∀ m : ℕ,C*size n ≤ m → ∀ a q,Good α β n m a q →

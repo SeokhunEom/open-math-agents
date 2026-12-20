@@ -1,6 +1,6 @@
 import SigmaWideCoefficients
 
-/-! A product bound strictly below nine quarters gives a two-transition window. -/
+/-! A product bound strictly below five halves gives a two-transition window. -/
 
 namespace SigmaWide
 noncomputable section
@@ -40,7 +40,7 @@ variable {P Q : Partial l} {v w : ℤ}
 
 def scope (d e N a q : ℕ) := (a*q)^e ≤ N^(2*e+d)
 
-lemma scope.primes {N a q : ℕ} (s : scope d e N a q) (k : 4*d<e)
+lemma scope.primes {N a q : ℕ} (s : scope d e N a q) (k : 2*d<e)
     (ha : N<a) (hq : N<q) (p : 0<N) :
     a^3≤N^5 ∧ q^3≤N^5 := by
   have b : (a*q)^3 ≤ N^8 := by
@@ -62,7 +62,7 @@ lemma scope.primes {N a q : ℕ} (s : scope d e N a q) (k : 4*d<e)
 def SmallChain (d e N : ℕ) (a q : ℕ → ℕ) :=
   Chain N 4 a q ∧ ∀ j≤3,scope d e N (a j) (q j)
 
-lemma SmallChain.region {N : ℕ} (k : 4*d<e) (p : 0<N)
+lemma SmallChain.region {N : ℕ} (k : 2*d<e) (p : 0<N)
     (c : SmallChain d e N a q) : SigmaPlace.region N a q := by
   have t (j : ℕ) (h : j≤3) : a j^3≤N^5 ∧ q j^3≤N^5 := by
     obtain ⟨_,_,_,_,_,y,z,_⟩ := c.1.1 j (by omega)
