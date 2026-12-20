@@ -1,0 +1,3 @@
+'SigmaReef.substate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.product' depends on axioms: [propext, Classical.choice, Quot.sound]

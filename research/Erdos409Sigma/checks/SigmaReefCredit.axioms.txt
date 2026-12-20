@@ -1,0 +1,5 @@
+'SigmaReef.Credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.Full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.Extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.credit' depends on axioms: [propext, Classical.choice, Quot.sound]

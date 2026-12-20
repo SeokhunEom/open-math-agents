@@ -1,0 +1,4 @@
+'SigmaReef.Single' depends on axioms: [propext, Quot.sound]
+'SigmaReef.Double' depends on axioms: [propext, Quot.sound]
+'SigmaReef.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.double' depends on axioms: [propext, Classical.choice, Quot.sound]

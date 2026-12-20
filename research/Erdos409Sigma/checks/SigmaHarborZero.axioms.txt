@@ -1,0 +1,3 @@
+'SigmaHarbor.pred_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Path.zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Path.countable' depends on axioms: [propext, Classical.choice, Quot.sound]

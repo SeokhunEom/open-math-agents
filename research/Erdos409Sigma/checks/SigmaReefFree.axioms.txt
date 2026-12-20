@@ -1,0 +1,3 @@
+'SigmaReef.Triples' depends on axioms: [propext, Quot.sound]
+'SigmaReef.Triples.swap' depends on axioms: [propext, Quot.sound]
+'SigmaReef.free' depends on axioms: [propext, Classical.choice, Quot.sound]

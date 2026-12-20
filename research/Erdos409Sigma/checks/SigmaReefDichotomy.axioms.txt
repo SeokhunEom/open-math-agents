@@ -1,0 +1,2 @@
+'SigmaReef.partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]

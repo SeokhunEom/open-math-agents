@@ -1,0 +1,2 @@
+'SigmaReef.rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.settle' depends on axioms: [propext, Classical.choice, Quot.sound]

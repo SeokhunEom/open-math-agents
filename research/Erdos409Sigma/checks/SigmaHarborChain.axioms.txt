@@ -1,0 +1,3 @@
+'SigmaHarbor.Chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Closed.covers' depends on axioms: [propext, Classical.choice, Quot.sound]

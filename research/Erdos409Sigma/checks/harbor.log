@@ -1,0 +1,190 @@
+Lean 4.34.1. Individual builds and kernel checks of the next 36 application modules.
+Axiom lists come from Lean, with the kernel replay status recorded per module.
+
+20f30180313d01b6315abe10bf3e3cde76f2fb8a2fbf94658a29079d8e01a991  SigmaReefCargo.lean
+'SigmaReef.cargo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefCargo, 1 module(s)
+
+313feece14363fdac525a459b4be55f458d450fe469048128f8a75cc40830ccd  SigmaReefDuet.lean
+'SigmaReef.duet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefDuet, 1 module(s)
+
+9546f04d2d99a95e31aa2677dcbaa68a4ac4637b8de790a6c72f019c3cd1015f  SigmaReefOptions.lean
+'SigmaReef.special' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefOptions, 1 module(s)
+
+8a2e50c89c985973ee6ea1e7dbb0f9e44622ae79cdfd6baaf1bb8728441b875e  SigmaReefFallback.lean
+'SigmaReef.fallback' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefFallback, 1 module(s)
+
+e91ba83736c2deb21f7e3a24204ff07ffc808468b9f9e6d5bef7b6433f3fda56  SigmaReefMenu.lean
+'SigmaReef.menu' does not depend on any axioms
+'SigmaReef.Offers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.offers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefMenu, 1 module(s)
+
+df64b46aa05d8de6ba37e85ce1baa3e89ed6e6b074570454ba5668c6d99f1187  SigmaReefRep.lean
+'SigmaReef.rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefRep, 1 module(s)
+
+68dac065f7c633490708977b8a0f599632fafd90a186392bb7adc937473aba4f  SigmaReefUniversal.lean
+'SigmaReef.Fits' depends on axioms: [propext, Quot.sound]
+'SigmaReef.Fits.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.Fits.menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefUniversal, 1 module(s)
+
+d072f90ee2016b5de42c9e00e292917cdbd02616a0c748bdf255325e17798828  SigmaReefIncome.lean
+'SigmaReef.Fits.earns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefIncome, 1 module(s)
+
+2b5357b4200216474377a5e644020a3ea2a3e490a3303e5b85e23fd78d02eab4  SigmaReefCredit.lean
+'SigmaReef.Credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.Full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.Extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefCredit, 1 module(s)
+
+cfef301fcbac14f7659c0d48466dbc7cca84fcb4912f770defb35b9c716a4a27  SigmaReefCases.lean
+'SigmaReef.Single' depends on axioms: [propext, Quot.sound]
+'SigmaReef.Double' depends on axioms: [propext, Quot.sound]
+'SigmaReef.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefCases, 1 module(s)
+
+fa3b4abcb54038b0df55cbd891fd322a11a192fa914041945eee3ae75d96cec2  SigmaReefFree.lean
+'SigmaReef.Triples' depends on axioms: [propext, Quot.sound]
+'SigmaReef.Triples.swap' depends on axioms: [propext, Quot.sound]
+'SigmaReef.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefFree, 1 module(s)
+
+3dc718dbb8544c935f10257cfd342f53c1c8c53ba70a774a059a6677ce09574a  SigmaReefKnown.lean
+'SigmaReef.substate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefKnown, 1 module(s)
+
+a16ad825e2ed05b92994c02ac7123911b57be148c666b1d17de392acc5eafa0c  SigmaReefPaired.lean
+'SigmaReef.lower_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefPaired, 1 module(s)
+
+804f545008f57ca87522b7575c91f4c930308d06727445fd846583977b78b0a2  SigmaReefDichotomy.lean
+'SigmaReef.partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaReefDichotomy, 1 module(s)
+
+06831b4c0692f48c3ec154d0d99d475374e59a6a67f974e68090c0b9b5bae01f  SigmaHarborMove.lean
+'SigmaHarbor.Cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done.quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborMove, 1 module(s)
+
+a4b985bed09a56ccecb55916f13711dfd524fbe4f298ba4a35866c767d7a471d  SigmaHarborGrid.lean
+'SigmaHarbor.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborGrid, 1 module(s)
+
+5a041c50e6088bed62c4a642ce6c6ef0914271ad51f34ab3a7e1e2463560e26c  SigmaHarborFresh.lean
+'SigmaHarbor.no_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.all_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborFresh, 1 module(s)
+
+c9c475275d374a82bf7c0464eee970264bf70818179993ec51bc4551c0845cf1  SigmaHarborPath.lean
+'SigmaHarbor.Path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Path.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Path.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.high_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborPath, 1 module(s)
+
+879562d495cb1133330b3744498d41df3746892780147868943540a4a14880a8  SigmaHarborSuccessor.lean
+'SigmaHarbor.next_desk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborSuccessor, 1 module(s)
+
+ae304c4ec3a80523fc9342e977e54af759c5548024031a7f4a52808cfcd7c823  SigmaHarborZero.lean
+'SigmaHarbor.pred_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Path.zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Path.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborZero, 1 module(s)
+
+6d51edca2c8af7482fbfa06c7ff904fffe174f70053abd4722c083d078651990  SigmaHarborRun.lean
+'SigmaHarbor.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborRun, 1 module(s)
+
+1f4124de579d34d820e26cedbdb8a6103bbfcd52ba2383c69f19553e907ecf6d  SigmaHarborCut.lean
+'SigmaHarbor.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.end_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborCut, 1 module(s)
+
+0363e4a6add550726660fe6e61077be448ada26b18b00c128cb4263a64cda283  SigmaHarborStop.lean
+'SigmaHarbor.Stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.stop_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborStop, 1 module(s)
+
+0698b5415066e3817a614b5f52d89ddeca095887db0197d90625753dee2da492  SigmaHarborSmall.lean
+'SigmaHarbor.Path.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborSmall, 1 module(s)
+
+b31c27102e47163d3c4dff58836b038685ff97f095465de8c84160097f026853  SigmaHarborPackage.lean
+'SigmaHarbor.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborPackage, 1 module(s)
+
+877b85efcc9f6221a648122538aa26a7e76d7e50f231178527e93c4268304d28  SigmaHarborRestore.lean
+'SigmaHarbor.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborRestore, 1 module(s)
+
+c11d76fdffce07e8fd8a01a2f23718bfac71db7320dce0137e6d58068c540a46  SigmaHarborCompact.lean
+'SigmaHarbor.Path.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborCompact, 1 module(s)
+
+a3c635478e95704b1c28492e01db869fb734dab852337a9d082a27dd484a60d5  SigmaHarborClosed.lean
+'SigmaHarbor.Closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborClosed, 1 module(s)
+
+16bba4c4f800a21ed2bd64b15adf10abda62c47546ff8d2309081ca97ceced06  SigmaHarborSpace.lean
+'SigmaHarbor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborSpace, 1 module(s)
+
+c2b23fa85d09383afbe52b5f9a8ad129f61b8342003210f107a0bcfe7742cd7b  SigmaHarborOutput.lean
+'SigmaHarbor.Closed.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Closed.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborOutput, 1 module(s)
+
+34cc51773b7bd8fecfa1ee859ca80bff2bccc75e3d5dfc01902c35fd25e1bbf2  SigmaHarborSeed.lean
+'SigmaHarbor.Restorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborSeed, 1 module(s)
+
+8bd296347ade2ffcd02e2ec93f784a661d01f6f7f932dadbbb504230bc5931da  SigmaHarborMixed.lean
+'SigmaHarbor.Mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Closed.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborMixed, 1 module(s)
+
+a93a78069a8eebc481906c0111f0003d546a423c32595adabec884401410e4eb  SigmaHarborChain.lean
+'SigmaHarbor.Chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Closed.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborChain, 1 module(s)
+
+1930b8d26e4dc34c9fec0a75dea447c010c2f4203bdc17f007688f79f7d9fbd5  SigmaHarborBasis.lean
+'SigmaHarbor.finite_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborBasis, 1 module(s)
+
+e8a32a0af94655ea7ce7f7e97eaa110080c4ea1894cd1172161a8895a8b69b37  SigmaHarborFinite.lean
+'SigmaHarbor.Restorable.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborFinite, 1 module(s)
+
+c4c45bc85f410e199744cb2882444370cb29aa7ad6c8a56e5899b4b7f0b3b64c  SigmaHarborResult.lean
+'SigmaHarbor.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHarborResult, 1 module(s)

@@ -1,0 +1,4 @@
+'SigmaHarbor.Path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Path.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Path.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.high_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

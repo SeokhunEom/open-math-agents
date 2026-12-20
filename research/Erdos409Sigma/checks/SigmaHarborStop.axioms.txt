@@ -1,0 +1,3 @@
+'SigmaHarbor.Stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.stop_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.stop' depends on axioms: [propext, Classical.choice, Quot.sound]

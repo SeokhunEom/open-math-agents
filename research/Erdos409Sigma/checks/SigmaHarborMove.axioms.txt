@@ -1,0 +1,6 @@
+'SigmaHarbor.Cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Done.quiet' depends on axioms: [propext, Classical.choice, Quot.sound]

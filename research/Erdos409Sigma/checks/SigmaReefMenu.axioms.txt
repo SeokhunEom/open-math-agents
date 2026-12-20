@@ -1,0 +1,3 @@
+'SigmaReef.menu' does not depend on any axioms
+'SigmaReef.Offers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.offers' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaHarbor.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbor.Compact' depends on axioms: [propext, Classical.choice, Quot.sound]

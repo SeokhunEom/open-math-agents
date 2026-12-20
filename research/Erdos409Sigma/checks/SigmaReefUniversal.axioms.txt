@@ -1,0 +1,3 @@
+'SigmaReef.Fits' depends on axioms: [propext, Quot.sound]
+'SigmaReef.Fits.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReef.Fits.menu' depends on axioms: [propext, Classical.choice, Quot.sound]
