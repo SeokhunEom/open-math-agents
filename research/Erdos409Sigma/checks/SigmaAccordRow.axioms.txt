@@ -1,0 +1,4 @@
+'SigmaAccord.single' depends on axioms: [propext, Quot.sound]
+'SigmaAccord.paired' depends on axioms: [propext]
+'SigmaAccord.point' depends on axioms: [propext, Quot.sound]
+'SigmaAccord.factor' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaCargo.Trace.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]

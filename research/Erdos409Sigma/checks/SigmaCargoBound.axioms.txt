@@ -1,0 +1,2 @@
+'SigmaCargo.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.size' depends on axioms: [propext, Classical.choice, Quot.sound]

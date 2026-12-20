@@ -1,0 +1,4 @@
+'SigmaCargo.included' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.transport' depends on axioms: [propext, Classical.choice, Quot.sound]

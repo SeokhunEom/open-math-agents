@@ -1,0 +1,4 @@
+'SigmaIncline.rate_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.lift_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.earned' depends on axioms: [propext, Classical.choice, Quot.sound]

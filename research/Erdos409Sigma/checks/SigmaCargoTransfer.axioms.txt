@@ -1,0 +1,3 @@
+'SigmaCargo.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

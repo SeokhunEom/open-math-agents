@@ -1,0 +1,2 @@
+'SigmaAccord.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.contained' depends on axioms: [propext, Classical.choice, Quot.sound]

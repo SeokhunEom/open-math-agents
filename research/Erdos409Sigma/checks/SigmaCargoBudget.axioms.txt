@@ -1,0 +1,2 @@
+'SigmaCargo.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaCargo.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.depend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

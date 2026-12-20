@@ -1,0 +1,4 @@
+'SigmaAccord.spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.admit_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.Saturated.previous' depends on axioms: [propext, Classical.choice, Quot.sound]

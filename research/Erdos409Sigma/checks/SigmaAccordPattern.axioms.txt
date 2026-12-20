@@ -1,0 +1,3 @@
+'SigmaAccord.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.Pattern.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.bundle' depends on axioms: [propext, Classical.choice, Quot.sound]

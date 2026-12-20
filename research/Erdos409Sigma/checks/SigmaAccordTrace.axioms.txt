@@ -1,0 +1,4 @@
+'SigmaAccord.Trace.init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.Trace.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.Trace.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.Trace.earn' depends on axioms: [propext, Classical.choice, Quot.sound]

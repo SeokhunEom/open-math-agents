@@ -1,0 +1,4 @@
+'SigmaCargo.Cell.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.cast_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.cast_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.cast_grad' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'SigmaDuet.diff_point' depends on axioms: [propext, Classical.choice, Quot.sound]

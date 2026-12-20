@@ -1,0 +1,4 @@
+'SigmaIncline.earn_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.earn_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.units' depends on axioms: [propext, Classical.choice, Quot.sound]

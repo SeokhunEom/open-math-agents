@@ -1,0 +1,4 @@
+'SigmaIncline.Layer.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.Layer.hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.Layer.rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.Layer.along' depends on axioms: [propext, Classical.choice, Quot.sound]

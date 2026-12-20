@@ -1,0 +1,2 @@
+'SigmaDuet.Cell.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.Cell.orders' depends on axioms: [propext, Classical.choice, Quot.sound]

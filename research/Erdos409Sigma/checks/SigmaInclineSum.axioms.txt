@@ -1,0 +1,3 @@
+'SigmaIncline.fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.total' depends on axioms: [propext, Classical.choice, Quot.sound]

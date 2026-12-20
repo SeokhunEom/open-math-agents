@@ -1,0 +1,4 @@
+'SigmaCargo.Cell.nx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]

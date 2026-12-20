@@ -1,0 +1,3 @@
+'SigmaIncline.pnz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.rnz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.local_price' depends on axioms: [propext, Classical.choice, Quot.sound]

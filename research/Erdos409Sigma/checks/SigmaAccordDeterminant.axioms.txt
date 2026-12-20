@@ -1,0 +1,2 @@
+'SigmaAccord.jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]

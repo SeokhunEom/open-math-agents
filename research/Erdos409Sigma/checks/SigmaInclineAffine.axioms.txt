@@ -1,0 +1,3 @@
+'SigmaIncline.slope_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.outside' depends on axioms: [propext, Classical.choice, Quot.sound]

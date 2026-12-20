@@ -1,0 +1,3 @@
+'SigmaCargo.vanish' depends on axioms: [propext, Quot.sound]
+'SigmaCargo.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.den' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaCargo.Pair.swap' depends on axioms: [propext]
+'SigmaCargo.Pair.aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Pair.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.normal_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.liftG' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaDuet.out_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.point_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.factor_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

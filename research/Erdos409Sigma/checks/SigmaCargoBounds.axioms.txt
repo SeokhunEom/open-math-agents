@@ -1,0 +1,3 @@
+'SigmaCargo.Cell.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.inv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.cut_info' depends on axioms: [propext, Classical.choice, Quot.sound]

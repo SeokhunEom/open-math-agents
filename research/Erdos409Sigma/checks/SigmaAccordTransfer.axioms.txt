@@ -1,0 +1,3 @@
+'SigmaAccord.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

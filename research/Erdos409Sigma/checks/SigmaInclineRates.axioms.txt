@@ -1,0 +1,3 @@
+'SigmaIncline.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.inner' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaCargo.Cell.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Cell.special' depends on axioms: [propext, Classical.choice, Quot.sound]

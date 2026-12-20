@@ -1,0 +1,3 @@
+'SigmaAccord.Trace.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]

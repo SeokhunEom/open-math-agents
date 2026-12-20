@@ -1,0 +1,4 @@
+'SigmaDuet.Cell.xc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.Cell.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.Cell.residue' depends on axioms: [propext, Quot.sound]
+'SigmaDuet.Cell.cop' depends on axioms: [propext, Classical.choice, Quot.sound]

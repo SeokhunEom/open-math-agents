@@ -1,0 +1,2 @@
+'SigmaDuet.transport_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.transport_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

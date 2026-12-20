@@ -1,0 +1,3 @@
+'SigmaCargo.Pattern.prohibit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.bounded_items' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.finite_base' depends on axioms: [propext, Classical.choice, Quot.sound]

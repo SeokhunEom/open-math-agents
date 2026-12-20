@@ -1,0 +1,3 @@
+'SigmaCargo.Cell.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Row.point_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.Row.factor_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

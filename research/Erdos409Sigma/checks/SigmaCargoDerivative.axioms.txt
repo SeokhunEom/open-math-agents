@@ -1,0 +1,4 @@
+'SigmaCargo.diff_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.diff_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.diff_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.diff_point' depends on axioms: [propext, Classical.choice, Quot.sound]

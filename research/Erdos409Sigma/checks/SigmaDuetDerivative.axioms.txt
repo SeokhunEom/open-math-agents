@@ -1,0 +1,5 @@
+'SigmaDuet.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.diff_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.diff_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDuet.diff_disc' depends on axioms: [propext, Classical.choice, Quot.sound]

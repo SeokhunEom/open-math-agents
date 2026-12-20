@@ -1,0 +1,2 @@
+'SigmaAccord.shop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

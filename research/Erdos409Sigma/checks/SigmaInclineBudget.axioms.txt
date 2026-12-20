@@ -1,0 +1,2 @@
+'SigmaIncline.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIncline.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

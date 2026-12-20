@@ -1,0 +1,2 @@
+'SigmaAccord.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.start' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaAccord.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAccord.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]

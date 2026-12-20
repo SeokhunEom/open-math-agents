@@ -1,0 +1,4 @@
+'SigmaCargo.spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCargo.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
