@@ -1,0 +1,5 @@
+'SigmaWake.Transition.qnz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.Transition.anz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.Transition.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.Transition.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.Transition.out' depends on axioms: [propext, Classical.choice, Quot.sound]

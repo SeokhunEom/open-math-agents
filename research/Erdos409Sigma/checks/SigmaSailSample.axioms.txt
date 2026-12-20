@@ -1,0 +1,4 @@
+'SigmaSail.Sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Sample.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Sample.wide' depends on axioms: [propext, Classical.choice, Quot.sound]

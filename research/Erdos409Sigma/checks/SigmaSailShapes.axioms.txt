@@ -1,0 +1,5 @@
+'SigmaSail.Shape' depends on axioms: [propext]
+'SigmaSail.Power' depends on axioms: [propext]
+'SigmaSail.Row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

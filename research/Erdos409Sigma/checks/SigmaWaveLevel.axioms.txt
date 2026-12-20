@@ -1,0 +1,2 @@
+'SigmaWave.Level.exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.Level.top' depends on axioms: [propext, Quot.sound]

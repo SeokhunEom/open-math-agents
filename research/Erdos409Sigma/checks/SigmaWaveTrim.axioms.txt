@@ -1,0 +1,2 @@
+'SigmaWave.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.Level.locus' depends on axioms: [propext, Classical.choice, Quot.sound]

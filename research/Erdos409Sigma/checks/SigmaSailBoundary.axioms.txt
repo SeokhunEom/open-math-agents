@@ -1,0 +1,3 @@
+'SigmaSail.height' depends on axioms: [propext, Quot.sound]
+'SigmaSail.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.many' depends on axioms: [propext, Classical.choice, Quot.sound]

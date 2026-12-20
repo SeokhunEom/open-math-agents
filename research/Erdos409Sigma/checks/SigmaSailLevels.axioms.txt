@@ -1,0 +1,4 @@
+'SigmaSail.Returns' depends on axioms: [propext]
+'SigmaSail.Level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.level' depends on axioms: [propext, Classical.choice, Quot.sound]

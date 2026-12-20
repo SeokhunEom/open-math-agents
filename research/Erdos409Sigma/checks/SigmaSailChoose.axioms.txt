@@ -1,0 +1,3 @@
+'SigmaSail.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.selections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.dense' depends on axioms: [propext, Classical.choice, Quot.sound]

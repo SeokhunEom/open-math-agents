@@ -2,6 +2,12 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+A [finite basis drawn from actual divisors](WAVE.md) spans every fixed offset after a varying interior shift, over a field determined by one short label and the sample level. This strengthens algebraic recovery at the fifth-power boundary. Termination remains open.
+
+## Divisors at the fifth-power boundary
+
+[The orbit theorem](SAIL.md) recovers all divisors at fixed offsets from any interior shift in a family of long runs. It includes [a polynomial transition criterion](SigmaWakeClosed.lean) that handles fourth powers. Run `--target SigmaSailOrbit`.
+
 ## Mixed prime transitions
 
 [Simultaneous recovery](HARBOR.md) covers mixed chains without an independence hypothesis. It supplies one closed field over a fixed seed, a short common label and finitely many actual factors for all fixed positions. Run `--target SigmaHarborResult`.
@@ -30,9 +36,65 @@ These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](ht
 
 [The variable power argument](TALL.md) gives a set of at most $D+1$ generators when the input values and the starting value are at most $M^D$, with the next prime above $M$. The exponent can be any fixed positive integer. Run the checker with the extra argument `--target SigmaTallPropagation`.
 
+## Frequent triples of distinct primes
+
+[The fourth-power sieve and the two-step estimate](TRIO.md) ensure that in a positive proportion of the blocks below we can take three different primes in every slightly enlarged window, for all sufficiently large fixed $k$. See the [uniform statement](SigmaTrioOrbit.lean) and the [finite counting result](SigmaQuarticMarkSparse.lean).
+
+## Balanced products at the fifth power
+
+[The necessary condition at quintic height](HEAVY.md) gives disjoint blocks containing many terms $a(qr)^2$ with all primes near the index on the logarithmic scale. The two repeated primes may coincide. The [formal statement](SigmaHeavyOrbit.lean) is uniform in the starting value.
+
+## A subpower length bound at any fixed exponent
+
+[The prime-pair chain bound](ROUTE.md) excludes sufficiently long chains of length $n$ below $n^D$ for each positive integer $D$, with the repeated prime congruent to two modulo three. The argument uses [control by a field with at most $D+1$ generators](TALL.md) at the corresponding prime scale.
+
+## Growth at every exponent below five
+
+[The near-quintic estimate](QUINTIC.md) gives a lower bound of $Cj^r$ for the $j$th iterate in a counterexample to R2.H2, eventually and uniformly in the starting value, for any fixed real $r<5$ and $C>0$. The [formal statement](SigmaQuintEventual.lean) also gives a sufficient subsequence condition for a squarefree iterate. The endpoint $r=5$ and faster orbits remain open.
+
 ## Six generators for the prime transitions
 
 [The triangular argument](TRIANGULAR.md) puts the two coordinates and the successor state of each qualifying cell in the relative algebraic closure of a field with at most six generators. The hypotheses include a broad initial state and a fifth-power height bound. Use the [verification record](checks/triangular.log) or run the checker below with the extra argument --target SigmaTriPropagation.
+
+## A fixed growth exponent strictly above four
+
+[STRIDE.md](STRIDE.md) proves [uniform eventual growth](SigmaFreshEventual.lean) of a possible counterexample to R2.H2. There is a fixed positive integer $D$ such that $x_j/j^{4+1/D}$ tends to infinity. The proof combines [sampling the orbit](SigmaFreshAlbum.lean), [short-time prediction](SigmaRangeProgram.lean), [matrix evolution at a returning position](SigmaRepeatProgram.lean) and [interlacing the phases](SigmaStrideCycle.lean). No numerical value of $D$ or general upper bound is obtained.
+
+## Predicting initial segments from a single table value
+
+[FORECAST.md](FORECAST.md) gives a common rational program for initial segments of the interior of a uniformly broad quartic chain, under a length hypothesis. It uses [independent pairs](SigmaRemovePlane.lean), [finite linear rank](SigmaBankFinite.lean) and [uniform uniqueness](SigmaReachRigid.lean). The theorem is [SigmaReach.Stage.program](SigmaReachProgram.lean).
+
+## Dependence at the quartic boundary
+
+[REWIND.md](REWIND.md) proves that uniformly broad quartic prime chains of subpower length growing faster than a logarithm have algebraically dependent triples in their interior. The [first failure of a recurrence](SigmaRewindImpossible.lean) would recover three independent coordinates from just two, even for a singular companion matrix. The proof also shows that [independence of the first two coordinates propagates backward](SigmaMarks2Backward.lean).
+
+## A common recurrence in the three-variable case
+
+[MATCH.md](MATCH.md) proves a simultaneous linear recurrence on a two-sided sequence of broad quartic chains whose consecutive triples are independent. [The linear rank argument](SigmaShortRankStable.lean) minimizes the number of algebraic generators required under small lists of labels and uses diagonal selection to remove these labels. It also [weakens the independence hypothesis](SigmaBorderIndependent.lean) for the two-variable uniqueness theorem in [BORDER.md](BORDER.md).
+
+## The three independent coordinates at exponent four
+
+[THIRD.md](THIRD.md) treats broad chains under a quartic bound up to a subpower. When the initial cofactor and the first two bases are algebraically independent over the table constants, [the next triple is independent](SigmaTripleStepForward.lean). A [four-step formula](SigmaTripleStepMotion.lean) controls the motion of the third base by the fourth. [A separate test](SigmaTripleStepFresh.lean) rules out a table-valued second base from an independent initial pair. The results use a trilinear Jacobian and do not require an a priori list of algebraic equations for the chain.
+
+## Two-dimensional uniqueness at exponent four
+
+[BORDER](BORDER.md) rules out alternate square transitions at a nontrivial subpower change of scale for a broad, generic prime pair followed by two algebraic square bases. The bound on the intermediate state is $N^{4+o(1)}$. The proof controls the saturated Jacobian denominator, proves transversality at the middle prime, and applies a finite-dimensional differential obstruction at the initial prime.
+
+## Frequent large cofactor products
+
+[CROSS](CROSS.md) proves that any sufficiently long part of a putative R2.H2 counterexample below $N^5$ contains more than $N$ distinct indices with adjacent states $a q^2,b r^2$ with all four primes above $N$ and $ab>N^{4-\varepsilon}$. A length of $C_\varepsilon N(1+\lfloor\log_2(N^5)\rfloor)^2$ suffices. The finite-chain theorem permits individual cofactors above $N^2$ whenever the geometric mean of adjacent cofactors stays sufficiently small.
+
+## Growth at all exponents below 4
+
+[FOUR](FOUR.md) proves $Cj^{3e+d}<x_j^e$ for all sufficiently large $j$ in any counterexample to R2.H2, uniformly in the starting value, whenever $d<e$. The finite theorem permits the two primes to range separately up to $N^{1+d/e}$ within the quintic bound on the state.
+
+## Growth at all exponents below 11/3
+
+[CLEAN](CLEAN.md) proves $Cj^{3e+d}<x_j^e$ for all sufficiently large $j$ in any counterexample to R2.H2, uniformly in the starting value, whenever $3d<2e$. A finite counting argument gives a repeated block with control of denominators and absolute values under linear maps. This control, together with the Jacobian estimate, forces exact continuation of the match.
+
+## Growth at all exponents below 7/2
+
+[HALF](HALF.md) proves $Cj^{3e+d}<x_j^e$ for all sufficiently large $j$ in any counterexample to R2.H2, uniformly in the starting value, whenever $2d<e$. A joint denominator estimate and a comparison in both directions extend the prime chain bound to the full product range $(a_iq_i)^e\le N^{2e+d}$ with $2d<e$.
 
 ## Growth at all exponents below 13/4
 
@@ -495,4 +557,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 1512 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The [previous replay](checks/replay-wide.log) covers the first 1117 applications. The [triangular verification record](checks/triangular.log) covers all 386 modules required by the six-generator theorem. The [height record](checks/tall.log) and [three-prime record](checks/accord.log) cover the remaining 90.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 2443 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The [previous verification record](checks/replay-quintic.log) lists the first 1915 applications. The [next record](checks/route.log) covers the next 36 applications and [the balanced block record](checks/heavy.log) covers 16. The [fourth-power and distinct triple record](checks/trio.log) covers the next 96. The remaining modules include the polynomial-height and mixed-transition results linked above. Use `--target SigmaQuintEventual` for the 1835 applications needed by the near-quintic theorem. The earlier logs cover smaller sets of applications.

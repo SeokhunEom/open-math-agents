@@ -1,0 +1,3 @@
+'SigmaSail.PrimeData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Row.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.from_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

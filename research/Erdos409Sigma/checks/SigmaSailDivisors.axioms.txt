@@ -1,0 +1,5 @@
+'SigmaSail.All' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.All.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.All.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Row.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.forward' depends on axioms: [propext, Classical.choice, Quot.sound]

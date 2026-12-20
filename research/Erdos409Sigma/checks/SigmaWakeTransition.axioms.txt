@@ -1,0 +1,6 @@
+'SigmaWake.Transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.N_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.Transition.to_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.Transition.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.Transition.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.Transition.large' depends on axioms: [propext, Classical.choice, Quot.sound]

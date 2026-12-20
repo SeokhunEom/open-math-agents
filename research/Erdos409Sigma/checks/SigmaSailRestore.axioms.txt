@@ -1,0 +1,2 @@
+'SigmaSail.Recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaWake.Strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWake.strong' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaWave.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.transcendence' depends on axioms: [propext, Classical.choice, Quot.sound]

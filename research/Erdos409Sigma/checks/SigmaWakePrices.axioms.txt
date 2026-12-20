@@ -1,0 +1,2 @@
+'SigmaWake.charts' does not depend on any axioms
+'SigmaWake.offer' depends on axioms: [propext, Classical.choice, Quot.sound]

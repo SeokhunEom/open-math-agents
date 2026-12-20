@@ -1,0 +1,3 @@
+'SigmaSail.Family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

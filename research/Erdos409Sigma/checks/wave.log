@@ -1,0 +1,55 @@
+Lean 4.34.1. Individual builds and kernel checks of the next 10 application modules.
+Axiom lists come from Lean, with the kernel replay status recorded per module.
+
+201a7374fe958493118a4618965a6132fdc6c56464a06645b141d44456683ac7  SigmaWaveIndex.lean
+'SigmaWave.read_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.slot_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveIndex, 1 module(s)
+
+85aed297b615bdb8f7dbc08393e494499d859475e4e5eca5464dbf63d58c4644  SigmaWaveLevel.lean
+'SigmaWave.Level.exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.Level.top' depends on axioms: [propext, Quot.sound]
+Kernel replay OK: SigmaWaveLevel, 1 module(s)
+
+d3507c4d22930210751b2f3f053a08dd1a1c365135642f4dfc11a9d18204e818  SigmaWaveTransfer.lean
+'SigmaWave.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveTransfer, 1 module(s)
+
+27db4db906c5707f9ccf4ef6503702b6d96da62d5868b0057e343cb8bfd254e4  SigmaWaveTables.lean
+'SigmaWave.Level.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.Level.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveTables, 1 module(s)
+
+377305b454d1e674366c05c62dd1ae213ba7641634dd80886f99e5f70fe4d287  SigmaWaveIndependent.lean
+'SigmaWave.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.transcendence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveIndependent, 1 module(s)
+
+59d2f5a030a3b468181f0705354613aa471807e30e596d219581c76ce3a384ad  SigmaWaveBase.lean
+'SigmaWave.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveBase, 1 module(s)
+
+31353ca7e56853f8d0ae97354aa953baf6713fc76ec3415d4dfc4206bc3ec781  SigmaWaveTrim.lean
+'SigmaWave.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.Level.locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveTrim, 1 module(s)
+
+105af5f70e6319e92a92689fea0bf7e352a74a0ee7beeaaee224defd5d1353c0  SigmaWaveBasis.lean
+'SigmaWave.Linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveBasis, 1 module(s)
+
+1c6568ed5c247239ae619d6cdf0ae0804f07efa8ed8d4e5ee56ed64627629bc4  SigmaWaveValues.lean
+'SigmaWave.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.Level.natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveValues, 1 module(s)
+
+9a56a96e102a6d0177905abd03c35ddbfbea8dc7ece18cf379616c398e84939a  SigmaWaveWindow.lean
+'SigmaWave.Compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaWaveWindow, 1 module(s)

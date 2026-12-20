@@ -1,0 +1,3 @@
+'SigmaWave.Compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.window' depends on axioms: [propext, Classical.choice, Quot.sound]

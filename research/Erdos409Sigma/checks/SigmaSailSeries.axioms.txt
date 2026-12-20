@@ -1,0 +1,5 @@
+'SigmaSail.Track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Track.known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Track.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Track.self' depends on axioms: [propext, Classical.choice, Quot.sound]

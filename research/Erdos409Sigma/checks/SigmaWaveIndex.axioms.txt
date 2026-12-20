@@ -1,0 +1,4 @@
+'SigmaWave.read_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.slot_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaWave.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

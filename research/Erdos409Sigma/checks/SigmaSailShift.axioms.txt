@@ -1,0 +1,6 @@
+'SigmaSail.Possible.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Interior' depends on axioms: [propext, Quot.sound]
+'SigmaSail.states' does not depend on any axioms
+'SigmaSail.Sample.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Sample.broad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSail.Sample.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
