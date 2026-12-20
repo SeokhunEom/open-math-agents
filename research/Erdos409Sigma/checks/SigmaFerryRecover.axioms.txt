@@ -1,0 +1,2 @@
+'SigmaFerry.spanOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]

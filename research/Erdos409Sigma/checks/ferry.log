@@ -1,0 +1,225 @@
+Lean 4.34.1. Individual builds and kernel checks of the next 42 application modules.
+Axiom lists come from Lean, with the kernel replay status recorded per module.
+
+2275145e6db452b60c31bb63457c988e5902950f1ae6ba6adfb8d0305ae4b80d  SigmaBeaconValuation.lean
+'SigmaBeacon.nat_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.int_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconValuation, 1 module(s)
+
+08cd2f0aeca9ca6c40639809634915b5b1e5fabcd36a6cb365fa257814e73f93  SigmaBeaconWeights.lean
+'SigmaBeacon.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconWeights, 1 module(s)
+
+bf9f3ab01e946883ce87a25f8d28d1fdb81107aa4472a17dc16f382a3241ee1d  SigmaBeaconFactors.lean
+'SigmaBeacon.linear_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.quadratic_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconFactors, 1 module(s)
+
+ad5e3cc36fd4df01e43bf38e1c237aec4b8f53accf3968a3ab0842daf58e0953  SigmaBeaconRescue.lean
+'SigmaBeacon.linear_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.quadratic_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.bounded_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconRescue, 1 module(s)
+
+4a5a3f33541005b9f8064f5ce4362bb3b5b9440ae3058b7d769c3c3a79bacd8e  SigmaBeaconSingle.lean
+'SigmaBeacon.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconSingle, 1 module(s)
+
+61f91e95f62cde9fa58dbe57be7a7be324591cbafc88ff03e433312c60dce9b0  SigmaBeaconEscapes.lean
+'SigmaBeacon.no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconEscapes, 1 module(s)
+
+1d2a1573e0aec25eba94edf4e84f6079d4b8146538b1576d32278024c8ac5f2b  SigmaBeaconRatios.lean
+'SigmaBeacon.ratio_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.ratio_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.ratio_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconRatios, 1 module(s)
+
+9276f6511544ed828a3a9ccdf9fe4aa43b43647e389c2b7a23c64669de308a9f  SigmaBeaconAtMost.lean
+'SigmaBeacon.swap_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconAtMost, 1 module(s)
+
+00a7f8d0c8618abfccff7b489eca776e97c9b64b87219134fe8caf7aa4358dc1  SigmaBeaconIntegral.lean
+'SigmaBeacon.Same.expands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconIntegral, 1 module(s)
+
+c5b446ae5c0979d5d96185e49150f6b4679258b0303d2792493de7c4463d0176  SigmaBeaconSmall.lean
+'SigmaBeacon.inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconSmall, 1 module(s)
+
+0780e2a2dcddf6d6be6ef1dbdd9f983e2aa4fe00b0177053dac60bcda58ffdda  SigmaBeaconSelect.lean
+'SigmaBeacon.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconSelect, 1 module(s)
+
+61a8fd829ecfb47c2e9f1e601898b99076f072839a79ea8c8bb367a882730c9f  SigmaBeaconThird.lean
+'SigmaBeacon.companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.fill_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.fill_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconThird, 1 module(s)
+
+7546ec410bd2122b5a2b0bd26582708294ef905b430643bd0374c769b7b44c7c  SigmaBeaconCoordinates.lean
+'SigmaBeacon.picked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.restored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconCoordinates, 1 module(s)
+
+fb073f02c668463ef2dd92f6c7b4b9f185249a258aa3f5e0e629b23f64a788ff  SigmaBeaconTransport.lean
+'SigmaBeacon.map_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.map_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconTransport, 1 module(s)
+
+e3b49a179b8c00124719ef26b3cde9f7b8056de9bae873af5ff2f97167c62464  SigmaBeaconConjugate.lean
+'SigmaBeacon.large_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.finite_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconConjugate, 1 module(s)
+
+efafb391a99a9fd1927f3cec1142be38c613837d213eea96216868857ddcce30  SigmaBeaconDisk.lean
+'SigmaBeacon.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconDisk, 1 module(s)
+
+a5a83e6e7f488a1bbeae2bfbc670ef6502a83191cb119e1e6ba8dcc193a5035c  SigmaBeaconLift.lean
+'SigmaBeacon.choose_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.all_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconLift, 1 module(s)
+
+1d30aa3f36d142cdf2efae481601d44962435173d847dc924afdef874e1d13e9  SigmaBeaconExclude.lean
+'SigmaBeacon.contradiction_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeaconExclude, 1 module(s)
+
+d123682fc7b028681fda3a3b935a5a2eed57cc0209f2e5c26321531fb0026af3  SigmaBeamLarge.lean
+'SigmaBeam.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeamLarge, 1 module(s)
+
+63a2fe75bb7aac9a4fa4f741a77ca78b056f1bb4c0e2e333a7816435dcf31292  SigmaBeamObservation.lean
+'SigmaBeam.Observation.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeamObservation, 1 module(s)
+
+56986193257cab62eae04959a45dd6dbda10c549712ae4bf8b09db05232dee7b  SigmaBeamConstants.lean
+'SigmaBeam.Observation.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeamConstants, 1 module(s)
+
+6f47bd79caceb6d028b50687377df4029cb2ee62951137805129af6042c53bb8  SigmaBeamTicket.lean
+'SigmaBeam.Observation.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeamTicket, 1 module(s)
+
+4ab597f3b414dac3b6d38f28e600138abb34730f40930c169b3104374f8b7106  SigmaBeamChoice.lean
+'SigmaBeam.choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBeamChoice, 1 module(s)
+
+b47c74b3b5c76cb1d0a5a8c79a140ee52e6baa0d976245deeec8448f6f0e8031  SigmaFortWitness.lean
+'SigmaFort.Track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFort.Track.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFort.Track.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFortWitness, 1 module(s)
+
+c9d8523a03a96329783518cca03d022b6d113c80d669d7412a9b156dd055a9a1  SigmaFortParameters.lean
+'SigmaFort.Track.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFortParameters, 1 module(s)
+
+46a1531907808cda3b26e57ce30756c812aaf1521fdce264af73e6960dbd6de6  SigmaFortJacobian.lean
+'SigmaFort.Track.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFortJacobian, 1 module(s)
+
+5b7d938834ae8046abb0a0cad9c7679ef433539602c94245828202737aba94b6  SigmaFortFinite.lean
+'SigmaFort.Track.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFortFinite, 1 module(s)
+
+b0107bbcce3d23b38b6d15c64569c2ac1df05eab03309b32f8718f45660b229a  SigmaFortSupports.lean
+'SigmaFort.Track.requires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFort.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFortSupports, 1 module(s)
+
+ab2b0cda6142d1440b509563c3e7c1eb9f08d6b9b52e7e2f5e2d1b57260e1e39  SigmaFortRetain.lean
+'SigmaFort.Track.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFortRetain, 1 module(s)
+
+9849c2b314fdb99dacd0fb236080442702ac45a7b24f5f22fecd5ed4add7fab5  SigmaFortSummable.lean
+'SigmaFort.Track.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFort.Track.summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFort.Track.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFortSummable, 1 module(s)
+
+35c774e12f1a711cab7511c0429c9857490813edf54e876ff5c636811419a06c  SigmaFortResult.lean
+'SigmaFort.Active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFort.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFortResult, 1 module(s)
+
+124d878120cb43afbc7fc9a5c7110d6b2cac61ff4b3bcab7831d1f500a6d0945  SigmaFerrySpace.lean
+'SigmaFerry.diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerrySpace, 1 module(s)
+
+d77b26a77154fe8b5766556a726fb2464e43274e0f93e3ebda87473010c98402  SigmaFerryBase.lean
+'SigmaFerry.Fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.Fresh.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryBase, 1 module(s)
+
+518465400bc562bd7c417510a32a6fb5f14c4c6df9ea649e9da008d888925ffc  SigmaFerryStep.lean
+'SigmaFerry.Step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.Step.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.Step.bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryStep, 1 module(s)
+
+a75c8582e6e73124dc107d8d0a016eedbdc2163eee68d0ecf43617480d5d5046  SigmaFerryRow.lean
+'SigmaFerry.Step.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryRow, 1 module(s)
+
+808fd676eb5b3df2c63d883810476077a47a12be00a131372f5e608a5e796c91  SigmaFerryStationary.lean
+'SigmaFerry.Step.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryStationary, 1 module(s)
+
+deac0381fda2b2208a8144a9540b3d2c1e1c8a746e2ae62c961d454a01ce98c6  SigmaFerryPositive.lean
+'SigmaFerry.Step.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryPositive, 1 module(s)
+
+a7f53f816f1c5d8dce55f420a011e809f1239b511902fdd90efc60943e4d0650  SigmaFerryCountable.lean
+'SigmaFerry.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryCountable, 1 module(s)
+
+67862b4baa487c58721610e310a3aeda2a1bc4be89c6075f20d7532e6815ffc1  SigmaFerryEnumerate.lean
+'SigmaFerry.enumerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryEnumerate, 1 module(s)
+
+dfe0dc2eb3de07b8606bf24b043e1f2ddfe2cb7c5dfd25dc9128fbfde4fcc794  SigmaFerryCoordinates.lean
+'SigmaFerry.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryCoordinates, 1 module(s)
+
+141198d3c1c547af8ee1c95925b804adba4513964d44935a061daca28436d079  SigmaFerryRecover.lean
+'SigmaFerry.spanOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryRecover, 1 module(s)
+
+6fc55a492e18820fb0e5a8d2973c63b75822204bc337ae0aca9c9c8c62509f0c  SigmaFerryLabel.lean
+'SigmaFerry.finite_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaFerryLabel, 1 module(s)

@@ -1,0 +1,3 @@
+'SigmaFerry.Step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.Step.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.Step.bundle' depends on axioms: [propext, Classical.choice, Quot.sound]

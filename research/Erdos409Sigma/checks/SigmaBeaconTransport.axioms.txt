@@ -1,0 +1,3 @@
+'SigmaBeacon.map_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.map_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

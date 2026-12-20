@@ -1,0 +1,4 @@
+'SigmaBeacon.companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.fill_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.fill_two' depends on axioms: [propext, Classical.choice, Quot.sound]

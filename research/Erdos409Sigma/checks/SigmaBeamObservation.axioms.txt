@@ -1,0 +1,2 @@
+'SigmaBeam.Observation.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.alive' depends on axioms: [propext, Classical.choice, Quot.sound]

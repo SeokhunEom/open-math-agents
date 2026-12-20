@@ -1,0 +1,4 @@
+'SigmaFerry.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.all' depends on axioms: [propext, Classical.choice, Quot.sound]

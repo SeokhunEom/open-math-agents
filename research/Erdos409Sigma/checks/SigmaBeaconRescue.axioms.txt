@@ -1,0 +1,3 @@
+'SigmaBeacon.linear_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.quadratic_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.bounded_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

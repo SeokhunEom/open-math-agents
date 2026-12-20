@@ -1,0 +1,2 @@
+'SigmaFerry.Step.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.active' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaBeacon.linear_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.quadratic_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

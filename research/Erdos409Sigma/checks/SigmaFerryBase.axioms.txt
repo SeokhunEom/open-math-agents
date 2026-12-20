@@ -1,0 +1,3 @@
+'SigmaFerry.Fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.Fresh.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFerry.direction' depends on axioms: [propext, Classical.choice, Quot.sound]

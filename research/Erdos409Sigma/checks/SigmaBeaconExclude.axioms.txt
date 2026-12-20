@@ -1,0 +1,2 @@
+'SigmaBeacon.contradiction_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

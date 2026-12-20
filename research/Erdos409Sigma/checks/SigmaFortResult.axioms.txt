@@ -1,0 +1,2 @@
+'SigmaFort.Active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFort.countable' depends on axioms: [propext, Classical.choice, Quot.sound]

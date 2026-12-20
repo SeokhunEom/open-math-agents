@@ -1,0 +1,3 @@
+'SigmaBeam.Observation.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

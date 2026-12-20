@@ -1,0 +1,4 @@
+'SigmaBeacon.nat_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.int_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.other' depends on axioms: [propext, Classical.choice, Quot.sound]

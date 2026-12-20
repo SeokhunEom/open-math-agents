@@ -1,0 +1,2 @@
+'SigmaBeam.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

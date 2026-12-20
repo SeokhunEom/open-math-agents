@@ -1,0 +1,4 @@
+'SigmaBeacon.picked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.restored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

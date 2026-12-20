@@ -1,0 +1,4 @@
+'SigmaBeam.Observation.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeam.Observation.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]

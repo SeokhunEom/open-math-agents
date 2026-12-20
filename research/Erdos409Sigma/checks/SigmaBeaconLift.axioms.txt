@@ -1,0 +1,2 @@
+'SigmaBeacon.choose_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.all_inside' depends on axioms: [propext, Classical.choice, Quot.sound]

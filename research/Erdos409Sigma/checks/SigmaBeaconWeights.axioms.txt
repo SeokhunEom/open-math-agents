@@ -1,0 +1,2 @@
+'SigmaBeacon.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.units' depends on axioms: [propext, Classical.choice, Quot.sound]

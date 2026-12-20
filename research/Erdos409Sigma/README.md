@@ -2,6 +2,10 @@
 
 These supplementary Lean proofs address [Erdős 409, the σ(n) − 1 variant](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination). The termination problem and its steps R1.H2, R2.H1 and R2.H2 remain open here. Each folder includes its verification instructions.
 
+## Countability of fresh splits
+
+[The countability theorem](FERRY.md) allows arbitrary relative sizes of the distinct input primes under a polynomial upper bound. The balanced case also admits [one common label](SigmaFerryLabel.lean) for an arbitrary well ordering. Run `--target SigmaFerryLabel`.
+
 ## Algebraic recovery from a single short label
 
 [One common label](SEQUENCE.md) of arbitrarily small exponent suffices for an infinite sequence of balanced splits under a triangular algebraicity condition. See [the theorem](SigmaSequenceResult.lean) and run `--target SigmaSequenceResult`.
@@ -487,4 +491,4 @@ python3 -u replay.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 1434 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The [previous replay](checks/replay-wide.log) covers the first 1117 applications. The [triangular verification record](checks/triangular.log) covers all 386 modules required by the six-generator theorem. The [height record](checks/tall.log) and [three-prime record](checks/accord.log) cover the remaining 90.
+The checker verifies the file digests, rebuilds 916 OAI modules from source, compiles the 1476 application modules with warnings as errors, compares the printed axiom sets with the files under [checks](checks), [ratios](ratios/axioms.txt), [words](words/axioms.txt) and [three-minima](three-minima/axioms.txt), and runs leanchecker on the dependency modules and each application. It checks the exact module sets reported by leanchecker. The Lean source hashes are recorded in [applications.json](applications.json) and [sources.json](sources.json). The [OpenAI Math license](LICENSE.OAI) and source attributions accompany this material. The [previous replay](checks/replay-wide.log) covers the first 1117 applications. The [triangular verification record](checks/triangular.log) covers all 386 modules required by the six-generator theorem. The [height record](checks/tall.log) and [three-prime record](checks/accord.log) cover the remaining 90.

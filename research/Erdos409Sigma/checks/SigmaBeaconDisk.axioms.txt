@@ -1,0 +1,3 @@
+'SigmaBeacon.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]

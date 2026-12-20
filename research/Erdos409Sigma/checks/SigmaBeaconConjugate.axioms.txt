@@ -1,0 +1,2 @@
+'SigmaBeacon.large_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBeacon.finite_field' depends on axioms: [propext, Classical.choice, Quot.sound]
