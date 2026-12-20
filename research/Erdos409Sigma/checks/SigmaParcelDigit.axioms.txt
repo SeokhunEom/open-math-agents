@@ -1,0 +1,5 @@
+'SigmaParcel.width' does not depend on any axioms
+'SigmaParcel.pair' depends on axioms: [propext]
+'SigmaParcel.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.decode' depends on axioms: [propext, Classical.choice, Quot.sound]

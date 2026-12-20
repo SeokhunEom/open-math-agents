@@ -1,0 +1,2 @@
+'SigmaSequence.Ledger.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Ledger.countable' depends on axioms: [propext, Classical.choice, Quot.sound]

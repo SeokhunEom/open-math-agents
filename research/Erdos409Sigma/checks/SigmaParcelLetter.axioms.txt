@@ -1,0 +1,4 @@
+'SigmaParcel.letter' depends on axioms: [propext]
+'SigmaParcel.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.cost' depends on axioms: [propext, Classical.choice, Quot.sound]

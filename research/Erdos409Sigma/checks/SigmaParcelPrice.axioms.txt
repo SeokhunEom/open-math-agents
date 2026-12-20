@@ -1,0 +1,5 @@
+'SigmaParcel.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.choose_low' depends on axioms: [propext, Classical.choice, Quot.sound]

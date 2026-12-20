@@ -1,0 +1,6 @@
+'SigmaSequence.desk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.at_set' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaParcel.sum_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Affordable.total' depends on axioms: [propext, Classical.choice, Quot.sound]

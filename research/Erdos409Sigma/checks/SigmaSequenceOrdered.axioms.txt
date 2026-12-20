@@ -1,0 +1,2 @@
+'SigmaSequence.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.joint' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaSequence.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]

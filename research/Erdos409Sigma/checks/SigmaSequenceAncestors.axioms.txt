@@ -1,0 +1,2 @@
+'SigmaSequence.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.ancestors' depends on axioms: [propext, Classical.choice, Quot.sound]

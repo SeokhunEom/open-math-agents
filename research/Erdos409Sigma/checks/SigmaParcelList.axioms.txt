@@ -1,0 +1,6 @@
+'SigmaParcel.code' depends on axioms: [propext]
+'SigmaParcel.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.exact_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.bill' depends on axioms: [propext, Classical.choice, Quot.sound]

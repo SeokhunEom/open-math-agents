@@ -1,0 +1,4 @@
+'SigmaSequence.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.here' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Needs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Ledger.need' depends on axioms: [propext, Classical.choice, Quot.sound]

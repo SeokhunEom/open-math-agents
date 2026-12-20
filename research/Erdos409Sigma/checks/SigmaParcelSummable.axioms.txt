@@ -1,0 +1,5 @@
+'SigmaParcel.Budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Budget.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Budget.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Budget.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Budget.countable' depends on axioms: [propext, Classical.choice, Quot.sound]

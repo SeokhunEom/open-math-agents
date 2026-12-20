@@ -1,0 +1,4 @@
+'SigmaParcel.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.cap' depends on axioms: [propext, Classical.choice, Quot.sound]

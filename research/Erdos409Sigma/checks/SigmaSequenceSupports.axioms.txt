@@ -1,0 +1,3 @@
+'SigmaSequence.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.closure' depends on axioms: [propext, Classical.choice, Quot.sound]

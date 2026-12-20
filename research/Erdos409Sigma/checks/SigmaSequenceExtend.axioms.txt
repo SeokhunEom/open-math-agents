@@ -1,0 +1,3 @@
+'SigmaSequence.widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.extend' depends on axioms: [propext, Classical.choice, Quot.sound]

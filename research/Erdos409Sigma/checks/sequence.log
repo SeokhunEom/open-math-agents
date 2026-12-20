@@ -1,0 +1,169 @@
+Lean 4.34.1. Individual builds and kernel checks of the next 28 application modules.
+Axiom lists come from Lean, with the kernel replay status recorded per module.
+
+cdc0a0bae374645cc5f45eb7ffe716e14e3c87a3762e2cbe3f01259679e33c13  SigmaParcelDigit.lean
+'SigmaParcel.width' does not depend on any axioms
+'SigmaParcel.pair' depends on axioms: [propext]
+'SigmaParcel.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelDigit, 1 module(s)
+
+c3fe2b8d29dea45471ad1c7cdae1e8e64357949abfbc21c867fecf40ec992578  SigmaParcelSize.lean
+'SigmaParcel.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelSize, 1 module(s)
+
+82f099f0d0ebecc740aa240db0961c5a4592e58e1e91ad3759c771f9e6e98813  SigmaParcelLetter.lean
+'SigmaParcel.letter' depends on axioms: [propext]
+'SigmaParcel.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelLetter, 1 module(s)
+
+3f8f759a0279b16e11fb4686e2e0a3c04a1e29c7887c0edb22cab1608fcb231e  SigmaParcelList.lean
+'SigmaParcel.code' depends on axioms: [propext]
+'SigmaParcel.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.exact_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelList, 1 module(s)
+
+89c6472c08e290b9913507f150611caa16761d7eec68cf504385500f6a03e880  SigmaParcelCode.lean
+'SigmaParcel.Fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelCode, 1 module(s)
+
+65013e67c32340b48743fe441484a547b74416ca753fae33f64afffab3e0d9ce  SigmaParcelPrice.lean
+'SigmaParcel.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.choose_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelPrice, 1 module(s)
+
+4452aebd7f558241872b50eb028db178035461fefde94193c5b28a1470f37410  SigmaParcelTail.lean
+'SigmaParcel.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelTail, 1 module(s)
+
+441b520f7ee2b65d8a83f333c118b633b3794da547a70feea2ac53176de0196a  SigmaParcelFinite.lean
+'SigmaParcel.sum_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Affordable.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelFinite, 1 module(s)
+
+ad83e25abd1b6c4e5a4cec26c4649cef5ed510af65a526a3bbb5f0e71472b85f  SigmaParcelSummable.lean
+'SigmaParcel.Budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Budget.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Budget.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Budget.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Budget.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelSummable, 1 module(s)
+
+16efbc677cf40a026185b93423833fcfe6fe77e058371217aef13ffb1102cfbe  SigmaParcelPrefixes.lean
+'SigmaParcel.Prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Prefixes.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaParcel.Prefixes.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaParcelPrefixes, 1 module(s)
+
+fcbc6ecd4d4e2d2030de6cad5034e82b9845877b6dd2600c6a1d8653ee9bed8b  SigmaSequenceExtend.lean
+'SigmaSequence.widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceExtend, 1 module(s)
+
+f0fad24d5dee93727c00a91d6a3cb274ecc91e7954abcd3a71691b304ebca2c0  SigmaSequenceLedger.lean
+'SigmaSequence.desk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.at_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceLedger, 1 module(s)
+
+71cedb100305f85d4009ae6ba02cab19a4c3a4391f24ac95161b722adb362abe  SigmaSequenceSupports.lean
+'SigmaSequence.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceSupports, 1 module(s)
+
+558bda57a0beda3e0292deb5c5c09c142291a60db6f179975c757c66466b2e41  SigmaSequenceOrdered.lean
+'SigmaSequence.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceOrdered, 1 module(s)
+
+884962088c2ef677c0110399e000775ac37dd8ebb2ff9b0ec3f0952f9bcb8f33  SigmaSequencePrune.lean
+'SigmaSequence.Ledger.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequencePrune, 1 module(s)
+
+9f05adcb6ea793600fb39f3ad01246d85fd66f41c1199751aa35dc61e4483977  SigmaSequenceFuel.lean
+'SigmaSequence.Fuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.zero_fuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Fuel.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceFuel, 1 module(s)
+
+553e262a447ac186aedacd4911b2dbfaad7e8e4231df1a690e1335708bd6d719  SigmaSequenceInsert.lean
+'SigmaSequence.Fuel.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceInsert, 1 module(s)
+
+f29e99d625a5061ee954be12bdf9d70157bb1e6f02ebc40f6136a62e30abd835  SigmaSequenceAllowance.lean
+'SigmaSequence.Ledger.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceAllowance, 1 module(s)
+
+bacc384a333408e11ac94ca026d70032465cb096ef077b0962f54167396d316b  SigmaSequenceAncestors.lean
+'SigmaSequence.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.ancestors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceAncestors, 1 module(s)
+
+a5312902c62f4bc10c87f6c4ce0a194a3ccdd7a674964390e33dfab9935a6aca  SigmaSequenceNeed.lean
+'SigmaSequence.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.here' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Needs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Ledger.need' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceNeed, 1 module(s)
+
+321ee3deb551e905d25e6e3cc8fc03c1f95bf807de5ac1e54c78fcc8db4a114f  SigmaSequenceRestrict.lean
+'SigmaSequence.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceRestrict, 1 module(s)
+
+2aeccfb55674adf7dca97210dadc4997fabd26ebcee32d40b3d3d2c6e4a203dd  SigmaSequenceBudget.lean
+'SigmaSequence.Ledger.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Ledger.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceBudget, 1 module(s)
+
+656e8c040a60a29638a4c1896fc25955b72a22516f63e496cf127174758f5942  SigmaSequenceCompress.lean
+'SigmaSequence.Ledger.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceCompress, 1 module(s)
+
+de3da375372929b42d49fdde4330edad004f040c9c725f20f47e0cbb375e915f  SigmaSequenceLabel.lean
+'SigmaSequence.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceLabel, 1 module(s)
+
+80e16b1c71174a2d00ce07acf33957ef86fce36079a6cc49a778e684597687f2  SigmaSequenceCoordinates.lean
+'SigmaSequence.Contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Ledger.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceCoordinates, 1 module(s)
+
+a6bbd6a3c32c28fd0e5dff707687bfaf3e4602ea9d2ce94fc2f55b0fb976ffaf  SigmaSequencePrefix.lean
+'SigmaSequence.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequencePrefix, 1 module(s)
+
+8f7b055e90e2f4cde04d03b95366991041bc9cd7db93cb07f8f65a400da61496  SigmaSequenceSeed.lean
+'SigmaSequence.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceSeed, 1 module(s)
+
+00fb8cced6d188d7df53c1b3efd17718e79b1d31972a0c5bb47f2b231cc99fd1  SigmaSequenceResult.lean
+'SigmaSequence.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.Ledger.finite_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSequence.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaSequenceResult, 1 module(s)
