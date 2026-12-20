@@ -1,0 +1,5 @@
+'SigmaMatch3.hull_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaMatch3.hull_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaMatch3.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaMatch3.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaMatch3.Stable.image' depends on axioms: [propext, Classical.choice, Quot.sound]

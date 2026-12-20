@@ -1,0 +1,5 @@
+'SigmaVolume3.Samples.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Samples.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Samples.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Samples.mn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Samples.affine' depends on axioms: [propext, Classical.choice, Quot.sound]

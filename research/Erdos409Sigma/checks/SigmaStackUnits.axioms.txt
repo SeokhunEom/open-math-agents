@@ -1,0 +1,3 @@
+'SigmaStack.unlisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStack.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStack.unit_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

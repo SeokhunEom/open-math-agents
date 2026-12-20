@@ -1,0 +1,3 @@
+'SigmaJac3.Context.db' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.dlast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.det' depends on axioms: [propext, Classical.choice, Quot.sound]

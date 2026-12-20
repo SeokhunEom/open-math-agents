@@ -1,0 +1,3 @@
+'SigmaJac3.Context.oc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.no_jump' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SigmaJac3.oa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.oq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.ot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.ob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.or'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.balance' depends on axioms: [propext, Classical.choice, Quot.sound]

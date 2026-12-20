@@ -1,0 +1,2 @@
+'SigmaJac3.dual_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.closed' depends on axioms: [propext, Classical.choice, Quot.sound]

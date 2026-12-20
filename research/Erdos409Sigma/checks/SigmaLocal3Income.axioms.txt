@@ -1,0 +1,1 @@
+'SigmaLocal3.mean' depends on axioms: [propext, Classical.choice, Quot.sound]

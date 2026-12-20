@@ -1,0 +1,1 @@
+'SigmaTrack3.Track.Plane.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

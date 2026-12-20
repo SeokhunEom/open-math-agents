@@ -1,0 +1,2 @@
+'SigmaVolume3.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaVolume3.by_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.separate' depends on axioms: [propext, Classical.choice, Quot.sound]

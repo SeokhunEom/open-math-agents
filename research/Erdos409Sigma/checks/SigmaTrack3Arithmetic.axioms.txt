@@ -1,0 +1,3 @@
+'SigmaTrack3.Track.Full.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Full.local_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Full.separate' depends on axioms: [propext, Classical.choice, Quot.sound]

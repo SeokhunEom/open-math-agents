@@ -1,0 +1,2 @@
+'SigmaShortRank.join_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortRank.forget' depends on axioms: [propext, Classical.choice, Quot.sound]

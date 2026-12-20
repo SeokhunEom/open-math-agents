@@ -1,0 +1,2 @@
+'SigmaThird.euler_second' depends on axioms: [propext, Quot.sound]
+'SigmaThird.euler_third' depends on axioms: [propext, Quot.sound]

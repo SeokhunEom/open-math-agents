@@ -1,0 +1,6 @@
+'SigmaTrack3.Track.Plane.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.common' depends on axioms: [propext, Classical.choice, Quot.sound]

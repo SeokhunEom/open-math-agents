@@ -1,0 +1,3 @@
+'SigmaTrack3.entries_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaJac3.triple_ai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]

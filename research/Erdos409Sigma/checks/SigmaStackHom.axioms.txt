@@ -1,0 +1,3 @@
+'SigmaStack.Stack.nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStack.Stack.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStack.Stack.inv' depends on axioms: [propext, Classical.choice, Quot.sound]

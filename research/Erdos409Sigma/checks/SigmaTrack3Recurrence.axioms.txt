@@ -1,0 +1,4 @@
+'SigmaTrack3.Track.Full.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Full.structured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Full.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Full.extend' depends on axioms: [propext, Classical.choice, Quot.sound]

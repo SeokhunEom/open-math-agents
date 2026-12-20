@@ -1,0 +1,2 @@
+'SigmaVolume3.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.liftvol' depends on axioms: [propext, Classical.choice, Quot.sound]

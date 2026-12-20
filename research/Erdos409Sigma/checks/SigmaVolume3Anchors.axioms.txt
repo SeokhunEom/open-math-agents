@@ -1,0 +1,3 @@
+'SigmaVolume3.Account.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Account.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Account.dual' depends on axioms: [propext, Classical.choice, Quot.sound]

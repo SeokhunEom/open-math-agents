@@ -1,0 +1,4 @@
+'SigmaTrack3.Track.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.contain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.finite' depends on axioms: [propext, Classical.choice, Quot.sound]

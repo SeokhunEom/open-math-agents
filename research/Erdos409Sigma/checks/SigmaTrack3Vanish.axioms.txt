@@ -1,0 +1,2 @@
+'SigmaTrack3.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

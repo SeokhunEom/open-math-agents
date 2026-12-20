@@ -1,0 +1,4 @@
+'SigmaVolume3.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.along_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.along_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

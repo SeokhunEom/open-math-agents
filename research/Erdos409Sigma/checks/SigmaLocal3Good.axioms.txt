@@ -1,0 +1,1 @@
+'SigmaLocal3.Valid.good' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaVolume3.selectRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Samples.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Samples.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Samples.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.Samples.same' depends on axioms: [propext, Classical.choice, Quot.sound]

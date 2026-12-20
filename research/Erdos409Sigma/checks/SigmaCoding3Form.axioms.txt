@@ -1,0 +1,2 @@
+'SigmaCoding3.put_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoding3.asForm_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

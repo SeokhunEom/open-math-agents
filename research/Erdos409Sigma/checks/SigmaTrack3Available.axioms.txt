@@ -1,0 +1,3 @@
+'SigmaTrack3.Track.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaResidue3.create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidue3.Test.ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidue3.Test.constant_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidue3.Test.unit' depends on axioms: [propext, Classical.choice, Quot.sound]

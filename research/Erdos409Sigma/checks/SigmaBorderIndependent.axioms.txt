@@ -1,0 +1,3 @@
+'SigmaBorder.Chart.finite_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.cannot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

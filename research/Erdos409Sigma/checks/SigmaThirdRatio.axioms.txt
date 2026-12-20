@@ -1,0 +1,2 @@
+'SigmaThird.Slice.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThird.Slice.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

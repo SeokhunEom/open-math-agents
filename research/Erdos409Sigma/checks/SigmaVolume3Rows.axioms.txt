@@ -1,0 +1,2 @@
+'SigmaVolume3.Accounts.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.small_vars' depends on axioms: [propext, Classical.choice, Quot.sound]

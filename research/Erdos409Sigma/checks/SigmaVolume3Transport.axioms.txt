@@ -1,0 +1,2 @@
+'SigmaVolume3.cube_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVolume3.cube_first' depends on axioms: [propext, Classical.choice, Quot.sound]

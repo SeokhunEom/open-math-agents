@@ -1,0 +1,3 @@
+'SigmaTrack3.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]

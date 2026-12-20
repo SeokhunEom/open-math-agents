@@ -1,0 +1,5 @@
+'SigmaTrack3.Track.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.bound_box' depends on axioms: [propext, Classical.choice, Quot.sound]

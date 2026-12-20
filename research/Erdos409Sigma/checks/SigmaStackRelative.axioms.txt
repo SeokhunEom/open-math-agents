@@ -1,0 +1,2 @@
+'SigmaStack.Stack.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStack.Stack.li' depends on axioms: [propext, Classical.choice, Quot.sound]

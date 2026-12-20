@@ -1,0 +1,4 @@
+'SigmaJac3.first_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.second_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.change' depends on axioms: [propext, Classical.choice, Quot.sound]

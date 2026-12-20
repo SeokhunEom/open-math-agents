@@ -1,0 +1,4 @@
+'SigmaJac3.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.mb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

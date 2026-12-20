@@ -1,0 +1,2 @@
+'SigmaShortRank.Robust.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortRank.generic' depends on axioms: [propext, Classical.choice, Quot.sound]

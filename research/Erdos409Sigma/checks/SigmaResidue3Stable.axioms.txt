@@ -1,0 +1,3 @@
+'SigmaResidue3.Test.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidue3.Test.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaResidue3.Test.derive' depends on axioms: [propext, Classical.choice, Quot.sound]

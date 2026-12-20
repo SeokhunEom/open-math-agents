@@ -1,0 +1,1 @@
+'SigmaMatch3.Match.extend' depends on axioms: [propext, Classical.choice, Quot.sound]

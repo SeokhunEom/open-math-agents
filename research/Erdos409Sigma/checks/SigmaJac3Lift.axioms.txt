@@ -1,0 +1,2 @@
+'SigmaJac3.lift_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.nvol' depends on axioms: [propext, Classical.choice, Quot.sound]

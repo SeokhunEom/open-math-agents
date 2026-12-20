@@ -1,0 +1,7 @@
+'SigmaJac3.next_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.qa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.ra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.za' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.sa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.sb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.sc' depends on axioms: [propext, Classical.choice, Quot.sound]

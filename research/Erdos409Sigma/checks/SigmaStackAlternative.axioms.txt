@@ -1,0 +1,2 @@
+'SigmaStack.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStack.Test.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

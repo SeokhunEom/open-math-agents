@@ -1,0 +1,3 @@
+'SigmaTripleStep.record_broad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleStep.broad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleStep.base' depends on axioms: [propext, Classical.choice, Quot.sound]

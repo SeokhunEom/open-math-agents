@@ -1,0 +1,4 @@
+'SigmaTrack3.Track.Full.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Full.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Full.ai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Full.nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]

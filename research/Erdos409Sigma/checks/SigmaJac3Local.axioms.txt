@@ -1,0 +1,3 @@
+'SigmaJac3.Context.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.local_est' depends on axioms: [propext, Classical.choice, Quot.sound]

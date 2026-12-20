@@ -1,0 +1,4 @@
+'SigmaJac3.Context.nb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.first_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.second_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.align' depends on axioms: [propext, Classical.choice, Quot.sound]

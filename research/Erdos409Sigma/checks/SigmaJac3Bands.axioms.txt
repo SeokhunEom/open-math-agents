@@ -1,0 +1,3 @@
+'SigmaJac3.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJac3.Context.bands' depends on axioms: [propext, Classical.choice, Quot.sound]

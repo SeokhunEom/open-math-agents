@@ -1,0 +1,6 @@
+'SigmaThird.Slice.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThird.Slice.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThird.Slice.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThird.Slice.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThird.Slice.kills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThird.Slice.repeat_value' depends on axioms: [propext, Classical.choice, Quot.sound]

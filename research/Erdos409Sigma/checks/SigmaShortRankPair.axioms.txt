@@ -1,0 +1,2 @@
+'SigmaShortRank.short_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortRank.pool_le' depends on axioms: [propext, Classical.choice, Quot.sound]

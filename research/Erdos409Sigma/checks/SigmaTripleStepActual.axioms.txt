@@ -1,0 +1,2 @@
+'SigmaTripleStep.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTripleStep.context' depends on axioms: [propext, Classical.choice, Quot.sound]

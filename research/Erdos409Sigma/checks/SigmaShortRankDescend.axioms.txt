@@ -1,0 +1,3 @@
+'SigmaShortRank.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortRank.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShortRank.Robust.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
