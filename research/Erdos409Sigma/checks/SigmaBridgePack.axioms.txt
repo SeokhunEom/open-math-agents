@@ -1,0 +1,4 @@
+'SigmaBridge.Pack.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Pack.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Pack.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Pack.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]

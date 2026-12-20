@@ -1,0 +1,4 @@
+'SigmaRoute.down' depends on axioms: [propext, Quot.sound]
+'SigmaRoute.short' depends on axioms: [propext, Quot.sound]
+'SigmaRoute.lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.returns' depends on axioms: [propext, Classical.choice, Quot.sound]

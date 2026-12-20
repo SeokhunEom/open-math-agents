@@ -1,0 +1,3 @@
+'SigmaGeometric.slope_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.slope_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.extend_at' depends on axioms: [propext, Classical.choice, Quot.sound]

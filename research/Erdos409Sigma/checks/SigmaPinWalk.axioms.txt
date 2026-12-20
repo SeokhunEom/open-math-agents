@@ -1,0 +1,2 @@
+'SigmaPin.hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.Frame.compare' depends on axioms: [propext, Classical.choice, Quot.sound]

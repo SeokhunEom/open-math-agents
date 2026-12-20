@@ -1,0 +1,2 @@
+'SigmaQuarticMark.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.Step.case' depends on axioms: [propext, Classical.choice, Quot.sound]

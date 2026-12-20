@@ -1,0 +1,2 @@
+'SigmaHarvest.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarvest.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]

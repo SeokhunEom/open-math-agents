@@ -1,0 +1,3 @@
+'SigmaPin.Frame.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.Frame.seedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

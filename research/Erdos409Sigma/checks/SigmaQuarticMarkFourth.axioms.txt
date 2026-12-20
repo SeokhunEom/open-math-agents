@@ -1,0 +1,4 @@
+'SigmaQuarticMark.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.no_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.base_simple' depends on axioms: [propext, Classical.choice, Quot.sound]

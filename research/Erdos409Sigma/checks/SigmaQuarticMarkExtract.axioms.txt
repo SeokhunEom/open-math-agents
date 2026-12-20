@@ -1,0 +1,4 @@
+'SigmaQuarticMark.square_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.square_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.split_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaFourth.Window.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]

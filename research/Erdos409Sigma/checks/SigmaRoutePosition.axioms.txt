@@ -1,0 +1,3 @@
+'SigmaRoute.Chain.advance' depends on axioms: [propext, Quot.sound]
+'SigmaRoute.Chain.strict' depends on axioms: [propext, Quot.sound]
+'SigmaRoute.Chain.avoid' depends on axioms: [propext, Quot.sound]

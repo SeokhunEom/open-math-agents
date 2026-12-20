@@ -1,0 +1,3 @@
+'SigmaPin.Eligible.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.prime_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

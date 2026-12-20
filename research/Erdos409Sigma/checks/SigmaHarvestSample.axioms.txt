@@ -1,0 +1,2 @@
+'SigmaHarvest.Sample.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarvest.Sample.listed' depends on axioms: [propext, Classical.choice, Quot.sound]

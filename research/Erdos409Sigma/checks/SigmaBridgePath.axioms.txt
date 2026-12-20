@@ -1,0 +1,5 @@
+'SigmaBridge.Fit.mp' depends on axioms: [propext]
+'SigmaBridge.Fit.xle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Fit.tle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Fit.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Fit.cop' depends on axioms: [propext, Classical.choice, Quot.sound]

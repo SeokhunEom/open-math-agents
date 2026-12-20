@@ -1,0 +1,3 @@
+'SigmaHeavy.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]

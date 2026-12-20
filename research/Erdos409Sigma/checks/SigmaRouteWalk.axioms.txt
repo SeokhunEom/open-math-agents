@@ -1,0 +1,3 @@
+'SigmaRoute.Window.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.compare' depends on axioms: [propext, Classical.choice, Quot.sound]

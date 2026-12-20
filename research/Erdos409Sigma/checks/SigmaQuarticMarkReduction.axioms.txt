@@ -1,0 +1,3 @@
+'SigmaQuarticMark.cast_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.row_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.row_large' depends on axioms: [propext, Classical.choice, Quot.sound]

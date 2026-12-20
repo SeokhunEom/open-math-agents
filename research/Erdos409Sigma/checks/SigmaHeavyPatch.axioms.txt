@@ -1,0 +1,2 @@
+'SigmaHeavy.subquiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.patch' depends on axioms: [propext, Classical.choice, Quot.sound]

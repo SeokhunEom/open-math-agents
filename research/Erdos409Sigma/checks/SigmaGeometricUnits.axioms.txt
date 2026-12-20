@@ -1,0 +1,3 @@
+'SigmaGeometric.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]

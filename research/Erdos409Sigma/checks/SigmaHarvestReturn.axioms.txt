@@ -1,0 +1,3 @@
+'SigmaHarvest.Sample.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarvest.Sample.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarvest.Sample.returns' depends on axioms: [propext, Classical.choice, Quot.sound]

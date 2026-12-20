@@ -1,0 +1,210 @@
+Lean 4.34.1. Individual builds and kernel checks of the next 36 application modules.
+See replay-quintic.log for the first 1915.
+
+16759ef02f73822c410338710256619923496ed639491ab1d2794938f828f6a9  SigmaTallOrders.lean
+'SigmaTall.Cell.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Cell.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Cell.invariant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallOrders, 1 module(s)
+
+2ebe838c30982b32d726d4df7bde580f0cc0f97e24049fdf5f570e7e97dae345  SigmaTallPrice.lean
+'SigmaTall.Cell.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Cell.point_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Cell.factor_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallPrice, 1 module(s)
+
+570f66bfe91c2c086ce691a03cce5e4fed25e7f0655ec65b7d8c3dd094ce7ef9  SigmaTallVolume.lean
+'SigmaTall.diff_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.transport_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.transport_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallVolume, 1 module(s)
+
+12b4767677674fd42a36b447a669c0328f012256e1a8e859da94f89870d63e9e  SigmaTallSelect.lean
+'SigmaTall.shop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallSelect, 1 module(s)
+
+ebf5736f4c11c6e1fc63aa67008737c9161a33e2021ef521e140d5e060384a63  SigmaTallDeterminant.lean
+'SigmaTall.jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallDeterminant, 1 module(s)
+
+9f3b1f32a28799144767d328676e2c11d8b5b0c76a107f0748e24bedda797d80  SigmaTallBalance.lean
+'SigmaTall.expense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.overflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallBalance, 1 module(s)
+
+628935050fda912284489d5dc624e1fcac467c0a213cb5bb2f473e10899e8485  SigmaTallTransfer.lean
+'SigmaTall.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallTransfer, 1 module(s)
+
+b5e6e0d63aaf18a0fa3eb24e9dc1574a267ddb4c4fd14d0ed92b1cdcfadbe7a8  SigmaTallBudget.lean
+'SigmaTall.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallBudget, 1 module(s)
+
+55431a30239f8842c451c9246aa21a0334e8bf9535e603ecb6c0afd65277047d  SigmaTallLayout.lean
+'SigmaTall.place_inj' depends on axioms: [propext, Quot.sound]
+'SigmaTall.rows_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallLayout, 1 module(s)
+
+e74766998dbeae885d4ee7399a2cfbc7a6a782a089cfd39b1d07ef1a0ef7dd0f  SigmaTallPattern.lean
+'SigmaTall.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Pattern.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Pattern.prohibit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallPattern, 1 module(s)
+
+aa53cee4ddb9196b2771a3b78ede3ebedaf873864ae8d7e477fc7e44156d7fb0  SigmaTallSamples.lean
+'SigmaTall.selectRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Samples.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Samples.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallSamples, 1 module(s)
+
+d52239ec97bd40f523c0b65b9d59367e0f731e7690efa3ed33eb766f34a20034  SigmaTallGreedy.lean
+'SigmaTall.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.choose_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallGreedy, 1 module(s)
+
+b7b858c6c17eb20a47ae83eb37f0780d8d1a3ab3423b602af1a10d22519fe5ab  SigmaTallPackets.lean
+'SigmaTall.finite_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallPackets, 1 module(s)
+
+b9ed372aa6d7d57c4ffae179b6e151c7abfbc82f3a8cef5433fd2eee45c95230  SigmaTallAccounts.lean
+'SigmaTall.Samples.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Accounts.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallAccounts, 1 module(s)
+
+f4517cba6d2ad1f0311cac6382242e57c39921173b0d4f073efae456edff2b2d  SigmaTallIndependent.lean
+'SigmaTall.exists_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Samples.accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.bounded_items' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallIndependent, 1 module(s)
+
+a3901f4a60a1944fea68bb55aee5efb3ad8ce42c35a09ae2740af8c80f6392af  SigmaTallIndependence.lean
+'SigmaTall.limit_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallIndependence, 1 module(s)
+
+0162b497753a4d292e7a6418a959c6df6242e037cae3acc7e2e391d7d40ee712  SigmaTallPropagation.lean
+'SigmaTall.Series.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Series.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTall.Series.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaTallPropagation, 1 module(s)
+
+cf797615d763c545bf4b093a01e7465d5887696d82d50a3cfb1d9349606b8cc3  SigmaRouteScale.lean
+'SigmaRoute.down' depends on axioms: [propext, Quot.sound]
+'SigmaRoute.short' depends on axioms: [propext, Quot.sound]
+'SigmaRoute.lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteScale, 1 module(s)
+
+7506cef588268e88538d64bcb50213225e19f5424a32ca3793639a226c962b92  SigmaRouteField.lean
+'SigmaRoute.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.constants_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.field_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteField, 1 module(s)
+
+9aedeae1d4ed53e4da29dfed58dd2a82d316c16b583bb27b6a89d7e5559258d7  SigmaRouteChain.lean
+'SigmaRoute.Chain.shrink' depends on axioms: [propext]
+'SigmaRoute.Chain.cell' depends on axioms: [propext]
+'SigmaRoute.rootBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteChain, 1 module(s)
+
+b029e1d83a76865b5a505a07ad1a491b61e76418ca9222f58475e49a9b8fec60  SigmaRouteSource.lean
+'SigmaRoute.Source.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Source.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteSource, 1 module(s)
+
+f377360e122a64c1d2baa4bcf8e500d99951331c9abd28cf5d28ea869464d5e0  SigmaRouteWindow.lean
+'SigmaRoute.Source.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Window.natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteWindow, 1 module(s)
+
+2c74da53002034c48d6db3b66b7b73c6b7387b9b9e2af1894bd912c7686d6819  SigmaRouteBasis.lean
+'SigmaRoute.row_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.beginAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.basis_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteBasis, 1 module(s)
+
+7648ad04069727563a3ba9117410afa8bc97ef3fbc688d4faf8984915f747d14  SigmaRouteFrame.lean
+'SigmaRoute.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteFrame, 1 module(s)
+
+e61b0f83c1af9c4ac346b33c3c030b4dab120a83febc2b8ff7a479fd7bf90552  SigmaRouteWalk.lean
+'SigmaRoute.Window.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteWalk, 1 module(s)
+
+83901703d53d97e15f3647b800c77af06c35285673f71f37f7c4fff32505b2ca  SigmaRouteMachine.lean
+'SigmaRoute.Frame.setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.seedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteMachine, 1 module(s)
+
+703053820ef51981eaae3316a88ba371aad53d9ba6cc903920a9607c79b4d9f3  SigmaRoutePattern.lean
+'SigmaRoute.Frame.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRoutePattern, 1 module(s)
+
+1fc76cc6c39005ac42e6f441e89831e47c82dcc9aec807037bbb998a400f7d07  SigmaRoutePredict.lean
+'SigmaRoute.Frame.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.program' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRoutePredict, 1 module(s)
+
+4526c47dc5caec8dcf39ad483c447371c432ce4fe8a05bceefc25bf610f6989d  SigmaRouteCeiling.lean
+'SigmaRoute.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteCeiling, 1 module(s)
+
+b21ea7a766e85e5377b1819c2726b09698c9e3c760f8433f349d5c1a01326088  SigmaRouteExclude.lean
+'SigmaRoute.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteExclude, 1 module(s)
+
+25d1eb53d1db7b2aa0ff816ed318fc21148598c58d8f91ed721a8f25a30d2a51  SigmaRouteIsolation.lean
+'SigmaRoute.Frame.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Source.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteIsolation, 1 module(s)
+
+76628671492d9ae03e2b669452614caf9bf1a6ebcbc64f7aa86f8705b5e3f5d4  SigmaRoutePosition.lean
+'SigmaRoute.Chain.advance' depends on axioms: [propext, Quot.sound]
+'SigmaRoute.Chain.strict' depends on axioms: [propext, Quot.sound]
+'SigmaRoute.Chain.avoid' depends on axioms: [propext, Quot.sound]
+Kernel replay OK: SigmaRoutePosition, 1 module(s)
+
+aa5a67744b81c41bec4d0481b11507be67347514a70fda65996ecf4c5d7668ed  SigmaRouteGrid.lean
+'SigmaRoute.Grid.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Grid.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Grid.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteGrid, 1 module(s)
+
+48f769718f9008d54d71b0d467d3b41129dde7f2ce0c199850ffbb305f13c129  SigmaRouteSlow.lean
+'SigmaRoute.Grid.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Grid.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Grid.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteSlow, 1 module(s)
+
+9fee29da08e88862a23f70ef84aecf7d8e114ba447e4095ffd82d178cd4e3b21  SigmaRoutePopulation.lean
+'SigmaRoute.Grid.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Grid.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Grid.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRoutePopulation, 1 module(s)
+
+720725329ce020f64d8fe64ccf10833ddf6617bcc90727db1979b5661f64184c  SigmaRouteLength.lean
+'SigmaRoute.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaRouteLength, 1 module(s)

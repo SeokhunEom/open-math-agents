@@ -1,0 +1,3 @@
+'SigmaRoute.Chain.shrink' depends on axioms: [propext]
+'SigmaRoute.Chain.cell' depends on axioms: [propext]
+'SigmaRoute.rootBound' depends on axioms: [propext, Classical.choice, Quot.sound]

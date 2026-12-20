@@ -1,0 +1,2 @@
+'SigmaBridge.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.dependence' depends on axioms: [propext, Classical.choice, Quot.sound]

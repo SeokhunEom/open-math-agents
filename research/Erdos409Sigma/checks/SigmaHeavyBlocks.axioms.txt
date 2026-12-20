@@ -1,0 +1,3 @@
+'SigmaHeavy.sum_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.space' depends on axioms: [propext, Classical.choice, Quot.sound]

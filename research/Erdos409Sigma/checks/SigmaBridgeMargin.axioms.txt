@@ -1,0 +1,3 @@
+'SigmaBridge.Fit.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Fit.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Fit.gain' depends on axioms: [propext, Classical.choice, Quot.sound]

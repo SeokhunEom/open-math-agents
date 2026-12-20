@@ -1,0 +1,2 @@
+'SigmaQuint.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.real_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

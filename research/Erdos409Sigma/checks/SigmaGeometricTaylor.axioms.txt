@@ -1,0 +1,4 @@
+'SigmaGeometric.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.shiftedTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.atConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.sumTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]

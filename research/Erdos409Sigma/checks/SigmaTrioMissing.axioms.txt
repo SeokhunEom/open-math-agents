@@ -1,0 +1,2 @@
+'SigmaTrio.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrio.small_list' depends on axioms: [propext, Classical.choice, Quot.sound]

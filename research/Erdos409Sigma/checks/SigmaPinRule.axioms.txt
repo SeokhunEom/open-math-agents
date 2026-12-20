@@ -1,0 +1,3 @@
+'SigmaPin.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.eligible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaRoute.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

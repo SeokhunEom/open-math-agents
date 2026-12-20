@@ -1,0 +1,2 @@
+'SigmaHeavy.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.classify' depends on axioms: [propext, Classical.choice, Quot.sound]

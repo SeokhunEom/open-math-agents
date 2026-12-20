@@ -1,0 +1,3 @@
+'SigmaHeavy.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.interval' depends on axioms: [propext, Classical.choice, Quot.sound]

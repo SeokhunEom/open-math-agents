@@ -1,0 +1,4 @@
+'SigmaQuint.Basis.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.Basis.beginAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.Basis.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.Basis.move' depends on axioms: [propext, Classical.choice, Quot.sound]

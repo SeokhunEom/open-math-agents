@@ -1,0 +1,2 @@
+'SigmaHarvest.Sample.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarvest.Sample.holds' depends on axioms: [propext, Classical.choice, Quot.sound]

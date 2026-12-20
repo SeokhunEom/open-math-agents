@@ -1,0 +1,2 @@
+'SigmaFourth.Rows.dne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Rows.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

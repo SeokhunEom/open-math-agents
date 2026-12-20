@@ -1,0 +1,2 @@
+'SigmaBridge.Box.arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Box.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

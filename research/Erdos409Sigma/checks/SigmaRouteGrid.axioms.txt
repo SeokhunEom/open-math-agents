@@ -1,0 +1,3 @@
+'SigmaRoute.Grid.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Grid.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Grid.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

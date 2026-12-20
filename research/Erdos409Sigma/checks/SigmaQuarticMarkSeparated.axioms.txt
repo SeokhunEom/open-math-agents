@@ -1,0 +1,4 @@
+'SigmaQuarticMark.second_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.second_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.separated' depends on axioms: [propext, Classical.choice, Quot.sound]

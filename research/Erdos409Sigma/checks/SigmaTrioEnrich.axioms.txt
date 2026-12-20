@@ -1,0 +1,3 @@
+'SigmaTrio.disjoint' depends on axioms: [propext, Quot.sound]
+'SigmaTrio.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrio.enrich' depends on axioms: [propext, Classical.choice, Quot.sound]

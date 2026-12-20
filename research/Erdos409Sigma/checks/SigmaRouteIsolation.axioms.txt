@@ -1,0 +1,3 @@
+'SigmaRoute.Frame.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Source.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

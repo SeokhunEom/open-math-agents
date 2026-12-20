@@ -1,0 +1,2 @@
+'SigmaRoute.Source.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Source.segment' depends on axioms: [propext, Classical.choice, Quot.sound]

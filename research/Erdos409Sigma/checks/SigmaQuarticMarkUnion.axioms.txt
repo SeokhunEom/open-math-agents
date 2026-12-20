@@ -1,0 +1,2 @@
+'SigmaQuarticMark.extras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.save' depends on axioms: [propext, Classical.choice, Quot.sound]

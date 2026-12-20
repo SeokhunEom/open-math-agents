@@ -1,0 +1,2 @@
+'SigmaQuarticMark.prime_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.classify' depends on axioms: [propext, Classical.choice, Quot.sound]

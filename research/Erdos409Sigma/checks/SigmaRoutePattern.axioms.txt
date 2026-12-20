@@ -1,0 +1,3 @@
+'SigmaRoute.Frame.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Frame.pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.run' depends on axioms: [propext, Classical.choice, Quot.sound]

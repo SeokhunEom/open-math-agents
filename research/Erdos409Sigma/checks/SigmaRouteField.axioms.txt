@@ -1,0 +1,3 @@
+'SigmaRoute.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.constants_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.field_power' depends on axioms: [propext, Classical.choice, Quot.sound]

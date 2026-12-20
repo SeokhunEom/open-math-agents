@@ -1,0 +1,2 @@
+'SigmaHeavy.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

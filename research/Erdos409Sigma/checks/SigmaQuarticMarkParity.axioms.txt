@@ -1,0 +1,3 @@
+'SigmaQuarticMark.row_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.row_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.parity' depends on axioms: [propext, Classical.choice, Quot.sound]

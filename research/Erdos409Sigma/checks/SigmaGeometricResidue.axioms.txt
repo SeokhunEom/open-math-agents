@@ -1,0 +1,3 @@
+'SigmaGeometric.fractionResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.closedResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.residue' depends on axioms: [propext, Classical.choice, Quot.sound]

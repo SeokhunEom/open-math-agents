@@ -1,0 +1,4 @@
+'SigmaQuint.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]

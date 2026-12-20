@@ -1,0 +1,4 @@
+'SigmaPin.natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.Frame.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.Frame.setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.Frame.initial' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaPin.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.Frame.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.Frame.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

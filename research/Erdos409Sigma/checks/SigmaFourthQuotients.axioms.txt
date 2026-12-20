@@ -1,0 +1,2 @@
+'SigmaFourth.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.source_small' depends on axioms: [propext, Classical.choice, Quot.sound]

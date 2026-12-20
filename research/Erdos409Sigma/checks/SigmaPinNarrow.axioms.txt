@@ -1,0 +1,3 @@
+'SigmaPin.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.Narrow.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

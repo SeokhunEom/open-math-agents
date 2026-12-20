@@ -1,0 +1,2 @@
+'SigmaQuarticMark.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.finite' depends on axioms: [propext, Classical.choice, Quot.sound]

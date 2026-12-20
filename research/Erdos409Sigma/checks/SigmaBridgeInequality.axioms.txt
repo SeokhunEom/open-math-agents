@@ -1,0 +1,3 @@
+'SigmaBridge.Boxes.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Boxes.points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Boxes.det' depends on axioms: [propext, Classical.choice, Quot.sound]

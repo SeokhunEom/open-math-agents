@@ -1,0 +1,3 @@
+'SigmaQuarticMark.Case.vertical_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.vertical_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.vertical_simple' depends on axioms: [propext, Classical.choice, Quot.sound]

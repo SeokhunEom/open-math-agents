@@ -1,0 +1,2 @@
+'SigmaPin.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.large' depends on axioms: [propext, Classical.choice, Quot.sound]

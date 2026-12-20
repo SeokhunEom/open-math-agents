@@ -1,0 +1,3 @@
+'SigmaPin.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

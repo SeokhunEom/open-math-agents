@@ -1,0 +1,2 @@
+'SigmaFourth.cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.raised' depends on axioms: [propext, Classical.choice, Quot.sound]

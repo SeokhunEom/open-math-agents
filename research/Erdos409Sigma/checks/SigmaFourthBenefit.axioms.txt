@@ -1,0 +1,2 @@
+'SigmaFourth.Valid.infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Valid.pick' depends on axioms: [propext, Classical.choice, Quot.sound]

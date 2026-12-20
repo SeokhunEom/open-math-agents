@@ -1,0 +1,2 @@
+'SigmaTrio.Fourth.enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrio.charge' depends on axioms: [propext, Classical.choice, Quot.sound]

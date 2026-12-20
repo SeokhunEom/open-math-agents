@@ -1,0 +1,88 @@
+Lean 4.34.1. Individual builds and kernel checks of the next 16 application modules.
+See replay-quintic.log and route.log for the earlier applications.
+
+4ffe86c48952c29cde793eb359d60337da915525278a11af74ff8e6671c66d76  SigmaHeavySplit.lean
+'SigmaHeavy.split_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.square_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavySplit, 1 module(s)
+
+54e91ea0eab4af4b01016a9d176bcdb0117d24f43bb43e016a8f369ff565ca1b  SigmaHeavyShape.lean
+'SigmaHeavy.high' depends on axioms: [propext, Quot.sound]
+'SigmaHeavy.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyShape, 1 module(s)
+
+721319ad5ba4bccf81609a7b32a7a7d5b3aef44832a96c941fa7dc632aef160e  SigmaHeavyRun.lean
+'SigmaHeavy.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyRun, 1 module(s)
+
+038246be6969ddcd0ca0030a7dc917c26fbf008c3e593ef09d08b1fcaa7fdefb  SigmaHeavyCount.lean
+'SigmaHeavy.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.double' depends on axioms: [propext, Quot.sound]
+'SigmaHeavy.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyCount, 1 module(s)
+
+276d9ae1cfc7e0a79e3c5e9e026d4b9b3f0f8dd102d040a54601c793b105e35f  SigmaHeavyCharge.lean
+'SigmaHeavy.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyCharge, 1 module(s)
+
+c78c106cc9d59eea90c336bee3948f83aad58a8a4c309fa635b0f19146fd1e9e  SigmaHeavyVisits.lean
+'SigmaHeavy.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyVisits, 1 module(s)
+
+0a69efc1ae390419849ac595900823c5f9a64e073b942a4875beb21b5a338d8d  SigmaHeavySeventh.lean
+'SigmaHeavy.left_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.Deep.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.width' depends on axioms: [propext]
+Kernel replay OK: SigmaHeavySeventh, 1 module(s)
+
+ffe7f5bc8a2012a744009bd4334e463667f01008dea1ec13c4cb4a64fc8a8c69  SigmaHeavyDiagonal.lean
+'SigmaHeavy.power_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.power_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyDiagonal, 1 module(s)
+
+5d8c97681b455fd4cc8513f2bad5694d41f51bfca7a6ec2294030bbcdda3cd32  SigmaHeavyResidues.lean
+'SigmaHeavy.sigma_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyResidues, 1 module(s)
+
+943542456986baa3664fa56446c87089990923ef2b3b7a79836dfc4cc3ff3849  SigmaHeavyBalanced.lean
+'SigmaHeavy.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyBalanced, 1 module(s)
+
+bd0a9049151786ec57b99200fe0636f022a5e4cc5bd27e5e5eae3e6165b40ff7  SigmaHeavyBlocks.lean
+'SigmaHeavy.sum_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyBlocks, 1 module(s)
+
+d32fec471213c5b38253c7288ed4188d6b70da788f59cb05c6e4786080c32e42  SigmaHeavyPatch.lean
+'SigmaHeavy.subquiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyPatch, 1 module(s)
+
+0ddafecd85d88fa15bdab31ed11568be9d429e3fd02170cbe87267d93ef49fea  SigmaHeavyNeighborhoods.lean
+'SigmaHeavy.neighborhoods' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyNeighborhoods, 1 module(s)
+
+e0f4f3e22f030d3cd26a9dd41c70f86c196122bd4c614ea08318e98228992311  SigmaHeavyEndpoint.lean
+'SigmaHeavy.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.from_end' depends on axioms: [propext, Quot.sound]
+Kernel replay OK: SigmaHeavyEndpoint, 1 module(s)
+
+fafb0f5d66bf65d427ec6acc32fe273dbad7f035fd04f9e511ad920cefa3bf2b  SigmaHeavyQuintic.lean
+'SigmaHeavy.quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyQuintic, 1 module(s)
+
+1b2c15d6ff03e15d8e66b721b16f3b7cdb57849ebfab5e587b844ebe01a826d1  SigmaHeavyOrbit.lean
+'SigmaHeavy.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaHeavyOrbit, 1 module(s)

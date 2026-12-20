@@ -1,0 +1,3 @@
+'SigmaFourth.Window.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Window.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Window.action' depends on axioms: [propext, Classical.choice, Quot.sound]

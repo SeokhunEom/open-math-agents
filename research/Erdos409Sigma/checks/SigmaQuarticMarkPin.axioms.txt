@@ -1,0 +1,4 @@
+'SigmaQuarticMark.geo_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.geo_lc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.pin_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.pin_red' depends on axioms: [propext, Classical.choice, Quot.sound]

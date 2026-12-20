@@ -1,0 +1,3 @@
+'SigmaQuarticMark.second_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.second_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.positive_deg' depends on axioms: [propext, Classical.choice, Quot.sound]

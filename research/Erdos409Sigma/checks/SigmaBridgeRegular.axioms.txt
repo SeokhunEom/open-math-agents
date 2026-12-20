@@ -1,0 +1,3 @@
+'SigmaBridge.Box.mne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Box.fne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Box.dne' depends on axioms: [propext, Classical.choice, Quot.sound]

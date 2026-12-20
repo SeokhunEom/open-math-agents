@@ -1,0 +1,7 @@
+'SigmaQuarticMark.red_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.red_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.red_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.zerotwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.pin_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

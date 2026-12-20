@@ -1,0 +1,4 @@
+'SigmaGeometric.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.slope_at' depends on axioms: [propext, Classical.choice, Quot.sound]

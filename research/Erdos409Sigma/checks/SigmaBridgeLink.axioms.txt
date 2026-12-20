@@ -1,0 +1,3 @@
+'SigmaBridge.Link.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Link.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.Link.slope' depends on axioms: [propext, Classical.choice, Quot.sound]

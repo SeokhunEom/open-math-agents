@@ -1,0 +1,3 @@
+'SigmaHeavy.left_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.Deep.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.width' depends on axioms: [propext]

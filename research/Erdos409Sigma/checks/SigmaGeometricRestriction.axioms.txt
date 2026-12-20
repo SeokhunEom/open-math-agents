@@ -1,0 +1,3 @@
+'SigmaGeometric.stableAdjoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGeometric.restrict' depends on axioms: [propext, Quot.sound]
+'SigmaGeometric.finite' depends on axioms: [propext, Classical.choice, Quot.sound]

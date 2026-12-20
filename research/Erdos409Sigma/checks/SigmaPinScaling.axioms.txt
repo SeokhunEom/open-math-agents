@@ -1,0 +1,2 @@
+'SigmaPin.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPin.one' depends on axioms: [propext, Classical.choice, Quot.sound]

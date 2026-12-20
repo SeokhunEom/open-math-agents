@@ -1,0 +1,1 @@
+'SigmaPin.Frame.future' depends on axioms: [propext, Classical.choice, Quot.sound]

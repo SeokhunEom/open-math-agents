@@ -1,0 +1,5 @@
+'SigmaRoute.row_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.beginAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.basis_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.move' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaQuarticMark.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.Step.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.Step.different' depends on axioms: [propext, Classical.choice, Quot.sound]

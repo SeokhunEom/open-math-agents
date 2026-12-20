@@ -1,0 +1,3 @@
+'SigmaBridge.addr' depends on axioms: [propext, Quot.sound]
+'SigmaBridge.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBridge.inc' depends on axioms: [propext, Classical.choice, Quot.sound]

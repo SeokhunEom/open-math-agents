@@ -1,0 +1,3 @@
+'SigmaHeavy.power_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.power_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

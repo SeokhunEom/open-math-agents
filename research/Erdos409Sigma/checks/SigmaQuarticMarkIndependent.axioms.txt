@@ -1,0 +1,3 @@
+'SigmaQuarticMark.savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

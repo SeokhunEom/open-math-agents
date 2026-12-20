@@ -1,0 +1,6 @@
+'SigmaFourth.small_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.geom_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Window.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Window.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Window.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Window.regular_right' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaQuarticMark.nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.Level.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.Level.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.Level.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.hits' depends on axioms: [propext, Classical.choice, Quot.sound]

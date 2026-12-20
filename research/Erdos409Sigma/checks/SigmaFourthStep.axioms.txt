@@ -1,0 +1,3 @@
+'SigmaFourth.Step.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourth.Step.pos' depends on axioms: [propext]
+'SigmaFourth.transition' depends on axioms: [propext, Classical.choice, Quot.sound]

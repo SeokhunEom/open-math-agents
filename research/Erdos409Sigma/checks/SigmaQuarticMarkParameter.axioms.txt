@@ -1,0 +1,3 @@
+'SigmaQuarticMark.to_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.steep' depends on axioms: [propext, Classical.choice, Quot.sound]

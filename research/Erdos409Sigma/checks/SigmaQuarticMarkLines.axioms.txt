@@ -1,0 +1,2 @@
+'SigmaQuarticMark.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuarticMark.axis' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaRoute.Source.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoute.Window.natural' depends on axioms: [propext, Classical.choice, Quot.sound]

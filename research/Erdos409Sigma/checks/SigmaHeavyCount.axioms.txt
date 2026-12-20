@@ -1,0 +1,5 @@
+'SigmaHeavy.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeavy.double' depends on axioms: [propext, Quot.sound]
+'SigmaHeavy.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
