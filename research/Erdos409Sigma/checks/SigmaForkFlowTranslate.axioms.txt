@@ -1,0 +1,2 @@
+'SigmaForkFlow.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForkFlow.quadratic' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaBorder.factor_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

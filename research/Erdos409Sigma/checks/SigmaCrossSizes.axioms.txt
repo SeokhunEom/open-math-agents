@@ -1,0 +1,4 @@
+'SigmaCross.cubic_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Edge.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Edge.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.ceiling_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

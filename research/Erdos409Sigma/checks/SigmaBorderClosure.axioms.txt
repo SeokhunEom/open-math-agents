@@ -1,0 +1,4 @@
+'SigmaBorder.Extension.qa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.ra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.ab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.keeps' depends on axioms: [propext, Classical.choice, Quot.sound]

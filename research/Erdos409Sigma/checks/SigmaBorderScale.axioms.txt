@@ -1,0 +1,4 @@
+'SigmaBorder.Full.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.big' depends on axioms: [propext, Classical.choice, Quot.sound]

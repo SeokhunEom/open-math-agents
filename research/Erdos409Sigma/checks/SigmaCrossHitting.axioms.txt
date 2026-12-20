@@ -1,0 +1,4 @@
+'SigmaCrossSeries.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossSeries.Series.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossSeries.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossSeries.hitting' depends on axioms: [propext, Classical.choice, Quot.sound]

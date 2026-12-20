@@ -1,0 +1,4 @@
+'SigmaFourthCap.Track.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.place' depends on axioms: [propext, Classical.choice, Quot.sound]

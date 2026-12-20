@@ -1,0 +1,3 @@
+'SigmaForkFlow.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForkFlow.raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForkFlow.at_top' depends on axioms: [propext, Classical.choice, Quot.sound]

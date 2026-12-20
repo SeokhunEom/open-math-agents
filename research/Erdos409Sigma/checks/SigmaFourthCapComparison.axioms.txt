@@ -1,0 +1,3 @@
+'SigmaFourthCap.Track.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.bound_box' depends on axioms: [propext, Classical.choice, Quot.sound]

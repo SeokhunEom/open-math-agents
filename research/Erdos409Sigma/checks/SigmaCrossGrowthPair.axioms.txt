@@ -1,0 +1,2 @@
+'SigmaCrossGrowth.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossGrowth.short' depends on axioms: [propext, Classical.choice, Quot.sound]

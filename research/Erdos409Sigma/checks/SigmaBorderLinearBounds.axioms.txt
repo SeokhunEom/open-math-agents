@@ -1,0 +1,6 @@
+'SigmaBorder.Scale.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.scale_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.phi' depends on axioms: [propext, Classical.choice, Quot.sound]

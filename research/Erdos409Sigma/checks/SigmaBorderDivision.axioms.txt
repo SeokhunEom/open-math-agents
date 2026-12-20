@@ -1,0 +1,2 @@
+'SigmaBorder.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.division' depends on axioms: [propext, Classical.choice, Quot.sound]

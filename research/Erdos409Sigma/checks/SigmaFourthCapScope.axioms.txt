@@ -1,0 +1,2 @@
+'SigmaFourthCap.from_state' depends on axioms: [propext, Quot.sound]
+'SigmaFourthCap.taller' depends on axioms: [propext, Classical.choice, Quot.sound]

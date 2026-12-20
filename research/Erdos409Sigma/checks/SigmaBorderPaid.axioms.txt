@@ -1,0 +1,4 @@
+'SigmaBorder.Extension.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.size_y' depends on axioms: [propext, Classical.choice, Quot.sound]

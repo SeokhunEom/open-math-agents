@@ -1,0 +1,2 @@
+'SigmaBorder.save' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]

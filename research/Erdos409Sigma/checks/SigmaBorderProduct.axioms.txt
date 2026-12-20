@@ -1,0 +1,4 @@
+'SigmaBorder.add_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.High.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

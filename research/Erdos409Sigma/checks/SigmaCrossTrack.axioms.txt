@@ -1,0 +1,4 @@
+'SigmaCrossPath.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.window' depends on axioms: [propext, Classical.choice, Quot.sound]

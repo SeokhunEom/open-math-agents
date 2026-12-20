@@ -1,0 +1,4 @@
+'SigmaCrossSeries.Series.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossSeries.Series.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossSeries.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossSeries.copy' depends on axioms: [propext]

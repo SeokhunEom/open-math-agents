@@ -1,0 +1,2 @@
+'SigmaCross.arms_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.arms_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

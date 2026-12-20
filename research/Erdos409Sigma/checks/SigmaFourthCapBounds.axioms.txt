@@ -1,0 +1,4 @@
+'SigmaFourthCap.Track.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]

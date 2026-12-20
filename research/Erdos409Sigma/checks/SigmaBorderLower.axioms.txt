@@ -1,0 +1,5 @@
+'SigmaBorder.High.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.high_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.high_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.High.nz' depends on axioms: [propext, Classical.choice, Quot.sound]

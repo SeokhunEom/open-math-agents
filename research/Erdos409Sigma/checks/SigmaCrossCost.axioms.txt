@@ -1,0 +1,2 @@
+'SigmaCross.Edge.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.Edge.variable' depends on axioms: [propext, Classical.choice, Quot.sound]

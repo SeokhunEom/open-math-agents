@@ -1,0 +1,4 @@
+'SigmaBorder.High.divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.High.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.High.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.High.full' depends on axioms: [propext, Classical.choice, Quot.sound]

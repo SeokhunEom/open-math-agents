@@ -1,0 +1,7 @@
+'SigmaBorder.Window.big_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.bq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.rq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.qb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.rel_jac' depends on axioms: [propext, Classical.choice, Quot.sound]

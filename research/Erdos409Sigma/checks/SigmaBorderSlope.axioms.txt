@@ -1,0 +1,3 @@
+'SigmaBorder.large_of_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Scale.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Exceeds.shift' depends on axioms: [propext, Classical.choice, Quot.sound]

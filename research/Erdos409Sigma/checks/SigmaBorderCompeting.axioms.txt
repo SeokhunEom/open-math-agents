@@ -1,0 +1,2 @@
+'SigmaBorder.Extension.vary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.moves' depends on axioms: [propext, Classical.choice, Quot.sound]

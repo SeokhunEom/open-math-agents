@@ -1,0 +1,2 @@
+'SigmaFourthGrowth.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthGrowth.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaBorder.Window.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.factors' depends on axioms: [propext, Classical.choice, Quot.sound]

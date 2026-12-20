@@ -1,0 +1,4 @@
+'SigmaBorder.pole_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.divide_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.divide_reg' depends on axioms: [propext, Classical.choice, Quot.sound]

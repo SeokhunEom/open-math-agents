@@ -1,0 +1,2 @@
+'SigmaFourthCap.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.common' depends on axioms: [propext, Classical.choice, Quot.sound]

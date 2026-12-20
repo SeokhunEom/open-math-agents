@@ -1,0 +1,3 @@
+'SigmaBorder.Extension.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.output_size' depends on axioms: [propext, Classical.choice, Quot.sound]

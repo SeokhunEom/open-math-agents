@@ -1,0 +1,3 @@
+'SigmaBorder.full_of_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.fall_reg' depends on axioms: [propext, Classical.choice, Quot.sound]

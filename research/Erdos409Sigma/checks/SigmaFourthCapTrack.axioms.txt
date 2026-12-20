@@ -1,0 +1,3 @@
+'SigmaFourthCap.Track.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.window' depends on axioms: [propext, Classical.choice, Quot.sound]

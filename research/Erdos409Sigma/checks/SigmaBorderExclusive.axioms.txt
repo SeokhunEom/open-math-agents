@@ -1,0 +1,1 @@
+'SigmaBorder.Extension.exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]

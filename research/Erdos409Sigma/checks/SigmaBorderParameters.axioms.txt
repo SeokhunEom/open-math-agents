@@ -1,0 +1,5 @@
+'SigmaBorder.frozen_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.frozen_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.d_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.d_residual' depends on axioms: [propext, Classical.choice, Quot.sound]

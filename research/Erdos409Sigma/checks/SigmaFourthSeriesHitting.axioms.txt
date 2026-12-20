@@ -1,0 +1,2 @@
+'SigmaFourthSeries.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthSeries.hitting' depends on axioms: [propext, Classical.choice, Quot.sound]

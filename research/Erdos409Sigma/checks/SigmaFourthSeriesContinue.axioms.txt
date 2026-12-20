@@ -1,0 +1,2 @@
+'SigmaFourthSeries.Series.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthSeries.Series.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]

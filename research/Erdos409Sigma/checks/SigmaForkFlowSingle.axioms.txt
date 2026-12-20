@@ -1,0 +1,2 @@
+'SigmaForkFlow.slope_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForkFlow.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaFourthCap.SmallChain.two' depends on axioms: [propext, Quot.sound]
+'SigmaFourthCap.SmallChain.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.SmallChain.margin' depends on axioms: [propext, Classical.choice, Quot.sound]

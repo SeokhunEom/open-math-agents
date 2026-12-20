@@ -1,0 +1,3 @@
+'SigmaForkFlow.positive_degree' depends on axioms: [propext, Quot.sound]
+'SigmaForkFlow.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForkFlow.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaCross.SmallChain.edge' depends on axioms: [propext, Quot.sound]
+'SigmaCross.SmallChain.three' depends on axioms: [propext, Quot.sound]
+'SigmaCross.SmallChain.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.SmallChain.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.SmallChain.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]

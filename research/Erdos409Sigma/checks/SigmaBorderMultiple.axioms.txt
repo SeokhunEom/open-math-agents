@@ -1,0 +1,2 @@
+'SigmaBorder.divide_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]

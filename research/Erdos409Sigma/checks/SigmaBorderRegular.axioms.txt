@@ -1,0 +1,4 @@
+'SigmaBorder.subpower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.base_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.absorb_clear' depends on axioms: [propext, Classical.choice, Quot.sound]

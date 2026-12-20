@@ -1,0 +1,8 @@
+'SigmaCrossPath.Track.surfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.common' depends on axioms: [propext, Classical.choice, Quot.sound]

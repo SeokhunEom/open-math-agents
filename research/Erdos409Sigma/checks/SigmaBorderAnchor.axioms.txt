@@ -1,0 +1,4 @@
+'SigmaBorder.signed_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Full.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.join_right' depends on axioms: [propext, Classical.choice, Quot.sound]

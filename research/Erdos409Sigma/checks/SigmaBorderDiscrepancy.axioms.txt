@@ -1,0 +1,3 @@
+'SigmaBorder.Fork.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.phi_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]

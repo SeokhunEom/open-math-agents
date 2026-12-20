@@ -1,0 +1,5 @@
+'SigmaFourthCap.Track.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFourthCap.Track.free' depends on axioms: [propext, Classical.choice, Quot.sound]

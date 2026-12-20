@@ -1,0 +1,4 @@
+'SigmaBorder.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.no_sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.no_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.no_disc' depends on axioms: [propext, Classical.choice, Quot.sound]

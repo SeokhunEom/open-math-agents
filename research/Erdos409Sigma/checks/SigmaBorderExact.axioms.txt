@@ -1,0 +1,5 @@
+'SigmaBorder.Order.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Order.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Order.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.order_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Order.phi' depends on axioms: [propext, Classical.choice, Quot.sound]

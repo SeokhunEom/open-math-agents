@@ -1,0 +1,3 @@
+'SigmaThird.cyclo_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThird.phi_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaThird.divided' depends on axioms: [propext, Classical.choice, Quot.sound]

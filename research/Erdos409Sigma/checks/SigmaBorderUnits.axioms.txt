@@ -1,0 +1,4 @@
+'SigmaBorder.inv_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.inv_divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.twist_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]

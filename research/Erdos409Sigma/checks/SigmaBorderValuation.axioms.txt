@@ -1,0 +1,3 @@
+'SigmaBorder.prime_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.prime_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.prime_plain' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaBorder.in_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.diff_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.disc_base' depends on axioms: [propext, Classical.choice, Quot.sound]

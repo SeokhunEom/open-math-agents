@@ -1,0 +1,3 @@
+'SigmaForkFlow.not_fixed' depends on axioms: [propext, Quot.sound]
+'SigmaForkFlow.nonzero' depends on axioms: [propext, Quot.sound]
+'SigmaForkFlow.Model.zero' depends on axioms: [propext, Classical.choice, Quot.sound]

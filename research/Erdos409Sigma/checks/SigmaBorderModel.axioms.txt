@@ -1,0 +1,2 @@
+'SigmaBorder.smem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Chart.realize' depends on axioms: [propext, Classical.choice, Quot.sound]

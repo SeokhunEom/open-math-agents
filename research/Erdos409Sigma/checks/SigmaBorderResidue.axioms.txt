@@ -1,0 +1,2 @@
+'SigmaBorder.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.single' depends on axioms: [propext, Classical.choice, Quot.sound]

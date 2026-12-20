@@ -1,0 +1,2 @@
+'SigmaCross.select_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.cover_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

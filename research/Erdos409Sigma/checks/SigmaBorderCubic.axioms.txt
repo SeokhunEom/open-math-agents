@@ -1,0 +1,3 @@
+'SigmaBorder.translated' depends on axioms: [propext]
+'SigmaBorder.disc_twist' depends on axioms: [propext, Quot.sound]
+'SigmaBorder.term_twist' depends on axioms: [propext, Quot.sound]

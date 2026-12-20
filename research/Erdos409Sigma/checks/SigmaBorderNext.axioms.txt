@@ -1,0 +1,3 @@
+'SigmaBorder.Window.future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.phi_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.phi_nz' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SigmaCrossPath.Track.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.dependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrossPath.Track.space' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaBorder.Window.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.iter' depends on axioms: [propext, Classical.choice, Quot.sound]

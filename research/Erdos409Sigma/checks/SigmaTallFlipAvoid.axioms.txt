@@ -1,0 +1,3 @@
+'SigmaTallFlip.curves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTallFlip.savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTallFlip.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

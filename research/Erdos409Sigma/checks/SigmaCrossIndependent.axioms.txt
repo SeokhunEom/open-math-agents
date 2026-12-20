@@ -1,0 +1,3 @@
+'SigmaCross.SmallChain.enlarge' depends on axioms: [propext, Quot.sound]
+'SigmaCross.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCross.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaBorder.Extension.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.test' depends on axioms: [propext, Classical.choice, Quot.sound]

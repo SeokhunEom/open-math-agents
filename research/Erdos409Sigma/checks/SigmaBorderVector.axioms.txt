@@ -1,0 +1,4 @@
+'SigmaBorder.Window.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Window.bezout' depends on axioms: [propext, Classical.choice, Quot.sound]

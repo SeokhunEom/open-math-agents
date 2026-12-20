@@ -1,0 +1,2 @@
+'SigmaBorder.Window.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBorder.Extension.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
