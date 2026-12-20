@@ -1,0 +1,30 @@
+{
+  "SigmaOarPaper": {
+    "sha256": "c7e56d190fb4ddff7edc219958659d7213ebb2d0ab32db2b6c019c595fc4b307",
+    "axioms": "'SigmaTern.bases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaOar.interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaOar.zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaOar.fit_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaOar.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaOar.bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaOar.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaHingePaper": {
+    "sha256": "b0b9749d0636c9ff21020f5c5e932381431ff07674f8d4ae2f6893fef87b0ea8",
+    "axioms": "'SigmaHinge.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaHinge.expand_back' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaHinge.Walk.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaHinge.Band.regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaHinge.Clean.bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaHinge.Graphs.bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaHinge.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaBendPaper": {
+    "sha256": "1869290fb000feab50d16e99f976c6759c3d08b10fd16ff91ed34e6ce546aac2",
+    "axioms": "'SigmaBend.turn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaBend.Passage.trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaBend.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaBend.Strong.flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaBend.odd_steps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaBend.Path.pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaBend.Path.gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaPulsePaper": {
+    "sha256": "0ac42011d8a1751f5c5644ce50cff17f85c49fb00af6890bce991e2beb418db7",
+    "axioms": "'SigmaPulse.previous' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaPulse.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaPulse.exact_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaPulse.Tail.depth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaPulse.gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaPulse.lock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaPulse.common' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaPulse.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaPulse.four' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaValleyPaper": {
+    "sha256": "981dd53b382de19beeadf8d241073912330f82b5498b7d4fd786d15227c9b62c",
+    "axioms": "'SigmaValley.valley' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaValley.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaValley.trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaValley.counts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaValley.exact_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaValley.measured' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaValley.last' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaFlankPaper": {
+    "sha256": "61d4b22ea394bd01e6947d654395368037b51853ff2586fe2a47eff1916bc316",
+    "axioms": "'SigmaFlank.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaFlank.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaFlank.ending' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaFlank.five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaFlank.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaFlank.change_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaFlank.graphs' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSchedulePaper": {
+    "sha256": "bb862c15824542418523a1808508d1d1493de40df0d91f41c5d3e91e5175a79a",
+    "axioms": "'SigmaSchedule.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSchedule.early' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSchedule.three' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+}
