@@ -1,0 +1,2 @@
+'SigmaKeel.travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.distance' depends on axioms: [propext, Classical.choice, Quot.sound]

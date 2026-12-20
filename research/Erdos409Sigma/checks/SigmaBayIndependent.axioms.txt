@@ -1,0 +1,3 @@
+'SigmaBay.dash_pow' depends on axioms: [propext, Quot.sound]
+'SigmaBay.Loop.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

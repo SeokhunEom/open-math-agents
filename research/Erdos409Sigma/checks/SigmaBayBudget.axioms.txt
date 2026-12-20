@@ -1,0 +1,3 @@
+'SigmaBay.origin' does not depend on any axioms
+'SigmaBay.pow_dash' depends on axioms: [propext, Quot.sound]
+'SigmaBay.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]

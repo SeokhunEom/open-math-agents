@@ -1,0 +1,4 @@
+'SigmaBay.price' does not depend on any axioms
+'SigmaBay.slot' depends on axioms: [propext]
+'SigmaBay.tag' does not depend on any axioms
+'SigmaBay.charge' depends on axioms: [propext, Classical.choice, Quot.sound]

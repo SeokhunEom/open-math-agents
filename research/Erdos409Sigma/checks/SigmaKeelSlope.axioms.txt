@@ -1,0 +1,3 @@
+'SigmaKeel.up_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.up_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.slope' depends on axioms: [propext, Classical.choice, Quot.sound]

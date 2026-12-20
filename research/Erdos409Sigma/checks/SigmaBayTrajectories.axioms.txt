@@ -1,0 +1,2 @@
+'SigmaBay.trajectories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.recover' depends on axioms: [propext, Classical.choice, Quot.sound]

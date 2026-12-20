@@ -1,0 +1,2 @@
+'SigmaBay.orbit' does not depend on any axioms
+'SigmaBay.slow' depends on axioms: [propext, Classical.choice, Quot.sound]

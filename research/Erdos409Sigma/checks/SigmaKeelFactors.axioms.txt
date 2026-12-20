@@ -1,0 +1,3 @@
+'SigmaKeel.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.pair_support' depends on axioms: [propext, Classical.choice, Quot.sound]

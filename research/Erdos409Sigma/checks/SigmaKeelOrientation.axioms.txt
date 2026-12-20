@@ -1,0 +1,3 @@
+'SigmaKeel.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.move_geom' depends on axioms: [propext, Classical.choice, Quot.sound]

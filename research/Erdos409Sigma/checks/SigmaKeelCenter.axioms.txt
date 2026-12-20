@@ -1,0 +1,5 @@
+'SigmaKeel.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

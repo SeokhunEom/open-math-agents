@@ -1,0 +1,4 @@
+'SigmaKeel.Rate.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]

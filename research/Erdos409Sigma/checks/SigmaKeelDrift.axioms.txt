@@ -1,0 +1,3 @@
+'SigmaKeel.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.part_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_step' depends on axioms: [propext, Classical.choice, Quot.sound]

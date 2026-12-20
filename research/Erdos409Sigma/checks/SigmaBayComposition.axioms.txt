@@ -1,0 +1,2 @@
+'SigmaBay.Loop.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.Loop.composition' depends on axioms: [propext, Classical.choice, Quot.sound]

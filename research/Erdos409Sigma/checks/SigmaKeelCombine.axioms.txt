@@ -1,0 +1,3 @@
+'SigmaKeel.Rate.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.mul' depends on axioms: [propext, Classical.choice, Quot.sound]

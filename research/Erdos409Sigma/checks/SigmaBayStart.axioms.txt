@@ -1,0 +1,2 @@
+'SigmaBay.line_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.start_close' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,231 @@
+Lean 4.34.1. Individual builds and kernel checks of the next 44 application modules.
+Axiom lists come from Lean, with the kernel replay status recorded per module.
+
+a1dfe3543f02625bbb7d4e63d6de0b0ce1444b67c464121c8c6a34912150724a  SigmaBayBudget.lean
+'SigmaBay.origin' does not depend on any axioms
+'SigmaBay.pow_dash' depends on axioms: [propext, Quot.sound]
+'SigmaBay.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayBudget, 1 module(s)
+
+10e54435b6ffca8b0ff7c08ec368d9064b45b79bd477538ce534154df695045a  SigmaBayCharge.lean
+'SigmaBay.price' does not depend on any axioms
+'SigmaBay.slot' depends on axioms: [propext]
+'SigmaBay.tag' does not depend on any axioms
+'SigmaBay.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayCharge, 1 module(s)
+
+b313c1f1dfa6b25d10919562691b08bffc5e852052a3cf7c8cb020382e9aa423  SigmaBaySlow.lean
+'SigmaBay.orbit' does not depend on any axioms
+'SigmaBay.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBaySlow, 1 module(s)
+
+f1de84784086f9855c48750fe130d2483a4cfc4dc7888594c413603495f29853  SigmaBayChange.lean
+'SigmaBay.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayChange, 1 module(s)
+
+f6f2c0549011cec7c703bd6de05b310eae86d990edf70eeba487343dbb378973  SigmaBayAllowance.lean
+'SigmaBay.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayAllowance, 1 module(s)
+
+f968801c29e5a09eae2e2ad96759f2ab5dde74349897fa2850cef4ec6cd80f50  SigmaBaySegment.lean
+'SigmaBay.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBaySegment, 1 module(s)
+
+d3b093cea0175a72330c5d0b4e1d67ced6c91784d0fd6e6970157ec8bd7345e6  SigmaBayPower.lean
+'SigmaBay.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayPower, 1 module(s)
+
+a8e2e4d9558ee6c45f3450a730b22b82a9ce28aa3fb7bef56e8876cb8a5fbbeb  SigmaBayTransfer.lean
+'SigmaBay.near_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.close_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayTransfer, 1 module(s)
+
+80cedbaa5c9685db6663b8038df3635a4392a9c59307497ae9884801d3326a07  SigmaBayStart.lean
+'SigmaBay.line_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.start_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayStart, 1 module(s)
+
+d2be6c1174b6042548490a1faeaaa9bf20b01b95eb2723756a039f2b46218065  SigmaBayTrajectories.lean
+'SigmaBay.trajectories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayTrajectories, 1 module(s)
+
+4601fc635dc416adf3ab847534bbbb8d9056a672874893374df0e28678ce17c2  SigmaBayIndex.lean
+'SigmaBay.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayIndex, 1 module(s)
+
+0d3b30da59c7adc2e8a840140cb97c160978a09176786850752adc1802b14e67  SigmaBayReturns.lean
+'SigmaBay.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayReturns, 1 module(s)
+
+3cccf570e3b502f90205a47cb99332abd6a43449cddd8c7f288057ee4f3b4ac8  SigmaBayDivision.lean
+'SigmaBay.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.InBand' depends on axioms: [propext]
+Kernel replay OK: SigmaBayDivision, 1 module(s)
+
+fa7fb52423c9db3c21ad7510858603b611c999944416567c6c2ecd43b699141b  SigmaBayLoop.lean
+'SigmaBay.Loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayLoop, 1 module(s)
+
+2ccae1b02d069d5fca6684048cc9447200364b7ba35ee2205b60d4fdba1c730f  SigmaBayAffine.lean
+'SigmaBay.Affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.Loop.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayAffine, 1 module(s)
+
+4a0f98201dc04f8b73903177b27b676aa095752b38e8083cd1351ffb3852ad1b  SigmaBayComposition.lean
+'SigmaBay.Loop.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.Loop.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayComposition, 1 module(s)
+
+99d134f042980eb351424ecf41f7935fbe2425552da2f0dc81c934293db335b6  SigmaKeelGain.lean
+'SigmaKeel.Rate.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelGain, 1 module(s)
+
+e7fc6b0d3c1223c009715f5d58e5ce300db6d1b60c6c022eb26cc71680d50db5  SigmaKeelCombine.lean
+'SigmaKeel.Rate.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelCombine, 1 module(s)
+
+8d4e5b8dfc7b04d2e13c2922ef4c79c00bf4ca8e7c6f035f2a11b3b20c99122f  SigmaKeelUnit.lean
+'SigmaKeel.add_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelUnit, 1 module(s)
+
+e2b9673efa4aa6e1473190cad467245420f18937e9ef30c40292c03276427db0  SigmaKeelGeom.lean
+'SigmaKeel.pos_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.geom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.geom_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelGeom, 1 module(s)
+
+5d4dbeb48500ffb8ed14021383b47d01f5d77a9b0a39391d3711e55fb0c72b9e  SigmaKeelStep.lean
+'SigmaKeel.part_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.step_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelStep, 1 module(s)
+
+6b7431c427aa2e0144754a9c8e9c5180d8fcafe1104501aa51364a7f721ecdc3  SigmaKeelFactors.lean
+'SigmaKeel.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.pair_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelFactors, 1 module(s)
+
+589c3d68b3a2ddb59107606e1d1acec56df34ee4df983122dfa6358d06e80da0  SigmaKeelTriple.lean
+'SigmaKeel.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelTriple, 1 module(s)
+
+fbadb85a5eee34682a6591d2f4c580a7c502d23005fde32f0f4376ee4d288d1e  SigmaKeelRun.lean
+'SigmaKeel.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelRun, 1 module(s)
+
+e7162fcff4a35fd3348418e91cdef86d2030f72cda48f5b666d3ea7a365d1f54  SigmaKeelRational.lean
+'SigmaKeel.Rate.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Rate.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.fifth_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelRational, 1 module(s)
+
+bd0804c7e4a67ba812e78cea4c738fd333bf99d646241bf2ff08638a098a8fd5  SigmaKeelSlope.lean
+'SigmaKeel.up_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.up_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.Gain.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelSlope, 1 module(s)
+
+5b6ddff2ecefa114d137194be278f39a0a4809dfffcaab60d0fe116038331f07  SigmaKeelTranslation.lean
+'SigmaKeel.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelTranslation, 1 module(s)
+
+29339fa7f93cf8486d75b6384268b54d07918b7ec43043c21a7fee957866a0b1  SigmaKeelCenter.lean
+'SigmaKeel.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelCenter, 1 module(s)
+
+9e45a2da021f469c7ab76f35b04bd8cf5c7b31c6129cf4ec0c3f93a6276e8dfb  SigmaKeelTaylor.lean
+'SigmaKeel.center_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelTaylor, 1 module(s)
+
+e64a5c74b4ce41663e8d93b959a4783d9d95abe6d647eabb264791319e14f828  SigmaKeelCenterUnit.lean
+'SigmaKeel.center_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelCenterUnit, 1 module(s)
+
+2ca9e1387a39a1aabcd26f8ada4c7166061eff4cd7aa467acda8561b13583105  SigmaKeelCenterGeom.lean
+'SigmaKeel.center_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelCenterGeom, 1 module(s)
+
+2f080e2ba1f6e281dfab54174ebc5f2057dae1832e717b05d8c2cd15f79e87c1  SigmaKeelDrift.lean
+'SigmaKeel.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.part_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.center_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelDrift, 1 module(s)
+
+4aa334027a6266b1d970f693815e8d9d12d8f31953f97a2b1ed89e7544f7e696  SigmaKeelCost.lean
+'SigmaKeel.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.change_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelCost, 1 module(s)
+
+56be585fcaf7231a3c7a9e40fecf29196c0ac2d037255b1c48d5ed6d2f187c09  SigmaKeelTravel.lean
+'SigmaKeel.travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelTravel, 1 module(s)
+
+be1e027bec6498dac3e79dfafa40e3ceb322c2a95d1ca0bd2a6a920ba1a98018  SigmaKeelOrientation.lean
+'SigmaKeel.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.move_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelOrientation, 1 module(s)
+
+d0d81f9b0dc9d1ad965d933f3b452aa05ed081d3e7e1b10cd45fb4b444278372  SigmaKeelMove.lean
+'SigmaKeel.move_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.move_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.move_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelMove, 1 module(s)
+
+2b2298c8e07e7435a989544a93ab9598a3f39e3fb2af924023e6c8218cb5b911  SigmaKeelShift.lean
+'SigmaKeel.located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelShift, 1 module(s)
+
+bc4371ef9eb14c87e708256b32e5bcb5419a5f45ccf4a1d53f2307e4f12c2e61  SigmaKeelIterate.lean
+'SigmaKeel.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelIterate, 1 module(s)
+
+95b27762439aff42c2938c00c42c6bab6d1ae94504a6fc71f36bd1522a643009  SigmaKeelResidues.lean
+'SigmaKeel.positive_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelResidues, 1 module(s)
+
+25870a71b886738b55d0c0dccb227fb43f6488c573254b7e185afef24d321066  SigmaKeelSteep.lean
+'SigmaKeel.steep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelSteep, 1 module(s)
+
+c0303887b7cb9228becc4d7475300564879212aeb57b9402f2d4642db1189ab1  SigmaKeelNoShift.lean
+'SigmaKeel.no_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaKeelNoShift, 1 module(s)
+
+8b7008681fae61c63e26f5fd6416ba2df469ee24055136199314e069985899ad  SigmaBayIndependent.lean
+'SigmaBay.dash_pow' depends on axioms: [propext, Quot.sound]
+'SigmaBay.Loop.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBay.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayIndependent, 1 module(s)
+
+606cd16f2144d5ccd13f995ced3d65dfc738f60f98bbeebefec72239eae98f5b  SigmaBayBands.lean
+'SigmaBay.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayBands, 1 module(s)
+
+c9a59d1fe4b4298df29a8c965280376e6476a25f853437fe8a99bdf94ebbbc7f  SigmaBayExclusion.lean
+'SigmaBay.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: SigmaBayExclusion, 1 module(s)

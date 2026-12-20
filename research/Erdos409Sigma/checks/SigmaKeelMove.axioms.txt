@@ -1,0 +1,3 @@
+'SigmaKeel.move_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.move_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.move_output' depends on axioms: [propext, Classical.choice, Quot.sound]

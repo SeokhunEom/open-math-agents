@@ -1,0 +1,2 @@
+'SigmaKeel.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaKeel.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
