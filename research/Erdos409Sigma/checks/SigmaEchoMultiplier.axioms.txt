@@ -1,0 +1,2 @@
+'SigmaEcho.Response.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.Response.full' depends on axioms: [propext, Classical.choice, Quot.sound]

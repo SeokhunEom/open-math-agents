@@ -1,0 +1,3 @@
+'SigmaEcho.Control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.negligible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaEcho.action_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.action_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.action_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

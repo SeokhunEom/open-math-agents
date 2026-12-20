@@ -1,0 +1,5 @@
+'SigmaEcho.split_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.neq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.belongs' depends on axioms: [propext, Classical.choice, Quot.sound]

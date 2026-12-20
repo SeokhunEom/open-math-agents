@@ -1,0 +1,4 @@
+'SigmaEcho.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.integral_act' depends on axioms: [propext, Classical.choice, Quot.sound]

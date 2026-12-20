@@ -1,0 +1,2 @@
+'SigmaEcho.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.within' depends on axioms: [propext, Classical.choice, Quot.sound]

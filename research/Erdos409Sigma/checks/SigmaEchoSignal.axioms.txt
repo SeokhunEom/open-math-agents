@@ -1,0 +1,3 @@
+'SigmaEcho.Signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.Operates.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]

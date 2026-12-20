@@ -1,0 +1,4 @@
+'SigmaEcho.Short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.short_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.Short.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.Short.add' depends on axioms: [propext, Classical.choice, Quot.sound]

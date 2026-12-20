@@ -1,0 +1,2 @@
+'SigmaQuota.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.rational' depends on axioms: [propext, Classical.choice, Quot.sound]

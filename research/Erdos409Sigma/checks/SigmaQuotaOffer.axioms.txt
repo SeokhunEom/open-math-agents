@@ -1,0 +1,7 @@
+'SigmaQuota.Wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.qnz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.rnz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.anz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.normed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.motion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaQuota.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Layers.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]

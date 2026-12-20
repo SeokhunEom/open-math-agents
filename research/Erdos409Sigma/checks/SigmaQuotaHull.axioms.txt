@@ -1,0 +1,6 @@
+'SigmaQuota.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.fixed_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

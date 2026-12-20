@@ -1,0 +1,2 @@
+'SigmaQuota.Limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.total' depends on axioms: [propext, Classical.choice, Quot.sound]

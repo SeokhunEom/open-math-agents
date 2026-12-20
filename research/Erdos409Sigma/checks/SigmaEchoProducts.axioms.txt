@@ -1,0 +1,4 @@
+'SigmaEcho.Short.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.Short.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.Short.pow' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaQuota.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.along' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaQuota.NewAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Correction.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.result' depends on axioms: [propext, Classical.choice, Quot.sound]

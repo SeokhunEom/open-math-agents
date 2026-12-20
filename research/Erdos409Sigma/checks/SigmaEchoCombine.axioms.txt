@@ -1,0 +1,5 @@
+'SigmaEcho.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.number' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaQuota.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Window.good' depends on axioms: [propext, Classical.choice, Quot.sound]

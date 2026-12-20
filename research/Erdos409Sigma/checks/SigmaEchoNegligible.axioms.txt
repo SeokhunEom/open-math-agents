@@ -1,0 +1,2 @@
+'SigmaEcho.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.Operates.of_motion' depends on axioms: [propext, Classical.choice, Quot.sound]

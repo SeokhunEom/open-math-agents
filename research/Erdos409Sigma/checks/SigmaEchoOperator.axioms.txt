@@ -1,0 +1,2 @@
+'SigmaEcho.Operates.op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.Operates.flow' depends on axioms: [propext, Classical.choice, Quot.sound]

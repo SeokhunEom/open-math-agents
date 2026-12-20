@@ -1,0 +1,2 @@
+'SigmaQuota.step_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

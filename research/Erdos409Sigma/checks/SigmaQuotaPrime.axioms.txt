@@ -1,0 +1,2 @@
+'SigmaQuota.Row.slope_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.paid' depends on axioms: [propext, Classical.choice, Quot.sound]

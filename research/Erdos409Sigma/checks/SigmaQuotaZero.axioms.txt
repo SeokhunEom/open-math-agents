@@ -1,0 +1,3 @@
+'SigmaQuota.Earns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Wins.earns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.zero' depends on axioms: [propext, Classical.choice, Quot.sound]

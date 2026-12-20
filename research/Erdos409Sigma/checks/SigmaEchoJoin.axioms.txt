@@ -1,0 +1,5 @@
+'SigmaEcho.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.often' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.pair_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.full' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SigmaQuota.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.fieldAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.preceding' depends on axioms: [propext, Classical.choice, Quot.sound]

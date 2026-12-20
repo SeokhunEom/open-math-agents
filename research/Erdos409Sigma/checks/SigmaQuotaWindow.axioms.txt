@@ -1,0 +1,5 @@
+'SigmaQuota.Window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.critical' depends on axioms: [propext, Classical.choice, Quot.sound]

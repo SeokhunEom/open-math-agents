@@ -1,0 +1,2 @@
+'SigmaQuota.Row.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Row.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

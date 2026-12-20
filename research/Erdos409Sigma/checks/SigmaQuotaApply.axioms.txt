@@ -1,0 +1,2 @@
+'SigmaQuota.Layers.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Layers.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

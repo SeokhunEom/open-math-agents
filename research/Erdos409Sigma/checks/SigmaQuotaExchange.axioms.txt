@@ -1,0 +1,3 @@
+'SigmaQuota.nesting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.moves' depends on axioms: [propext, Classical.choice, Quot.sound]

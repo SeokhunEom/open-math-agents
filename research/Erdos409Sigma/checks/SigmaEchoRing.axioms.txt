@@ -1,0 +1,4 @@
+'SigmaEcho.localRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaEcho.unit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaQuota.Cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuota.Cells.check' depends on axioms: [propext, Classical.choice, Quot.sound]
