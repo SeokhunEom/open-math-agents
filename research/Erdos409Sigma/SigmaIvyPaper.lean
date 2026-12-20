@@ -737,7 +737,9 @@ lemma light (k : |c|^216≤ cost*|L|^67) (e : h*c^2=L) (n : c≠0) : Light c h :
   have := abs_pos.mpr n
   unfold Light
   apply le_of_mul_le_mul_right _ (show 0< |c|^134 by positivity)
-  convert k using 1 <;> ring
+  rw [←pow_add,show (82:ℕ)+134=216 by decide]
+  rw [mul_pow,←pow_mul,←mul_assoc] at k
+  exact k
 
 lemma Light.coarse (l : Light c h) (p : c≠0) : |c|≤16*|h| := by
   have a : 1≤|c| := by have := abs_pos.mpr p;omega

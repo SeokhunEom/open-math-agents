@@ -61,7 +61,7 @@ In particular the slope exponent falls from $9/28$ to $67/216$.
 
 ## From slopes to signed pairs
 
-For $16|L_0|\le N^2$ and $B\ge1$, require $a^{67}\le B^{52}x^{82}$ on eight successive prime rows. With the residue conditions above, there are [at most $1024B+1$ integer parameters](SigmaIvyPaper.lean#L941). At a row with slope $m$ we have $|c|^{82}\le343^{26}730^4 3^4 |b|^{67}$. For $y\ge1024|d|$, combine this with $x|d|\le2|c|y$ and $|b|y^2\le4a|d|^2$ to get $y\le1024 B|d|$. The possible $y$ lie in one progression. Passing to [rational paths](SigmaIvyPaper.lean#L1075) retains a power saving if $B^r\le N^{r-1}$ for fixed $r\ge6$.
+For $16|L_0|\le N^2$ and $B\ge1$, require $a^{67}\le B^{52}x^{82}$ on eight successive prime rows. With the residue conditions above, there are [at most $1024B+1$ integer parameters](SigmaIvyPaper.lean#L943). At a row with slope $m$ we have $|c|^{82}\le343^{26}730^4 3^4 |b|^{67}$. For $y\ge1024|d|$, combine this with $x|d|\le2|c|y$ and $|b|y^2\le4a|d|^2$ to get $y\le1024 B|d|$. The possible $y$ lie in one progression. Passing to [rational paths](SigmaIvyPaper.lean#L1077) retains a power saving if $B^r\le N^{r-1}$ for fixed $r\ge6$.
 
 For fixed bidegree bound and a family of at most $N^{1/(4992k)}$ nonzero bivariate equations, consider ten consecutive sites satisfying $B_i$ with the first three each on one of those curves. [Two lists](SigmaIvyListPaper.lean#L239) of at most $N^{47/48}$ and $N^{1-1/(416k)}$ prime pairs together hit one of the first three sites. The degree-five case uses $a^{108}\le N^{257}$, obtained by multiplying the cofactor test by $a^{41}$.
 
@@ -78,7 +78,7 @@ python3 -u check_juniper.py --oai-root /path/to/math/lean \
   --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 4
 ~~~
 
-The quartic result through [SigmaIvyPaper](SigmaIvyPaper.lean) requires only Mathlib. Its local import order is
+The quartic result through [SigmaIvyPaper](SigmaIvyPaper.lean) requires only Mathlib. Its local imports were also checked with Lean 4.33.1. The two builds gave matching axiom reports. The order is
 
 ~~~
 SigmaLatticeAll
