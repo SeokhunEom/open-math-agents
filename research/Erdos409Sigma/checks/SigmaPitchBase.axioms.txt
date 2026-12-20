@@ -1,0 +1,3 @@
+'SigmaPitch.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.insert_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.locate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaContact.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.project_set' depends on axioms: [propext, Classical.choice, Quot.sound]

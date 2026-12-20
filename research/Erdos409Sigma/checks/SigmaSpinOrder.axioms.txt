@@ -1,0 +1,4 @@
+'SigmaSpin.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.unit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.unit_div' depends on axioms: [propext, Classical.choice, Quot.sound]

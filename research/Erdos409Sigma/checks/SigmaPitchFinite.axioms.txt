@@ -1,0 +1,3 @@
+'SigmaPitch.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaContact.Flow.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.Flow.clamp' depends on axioms: [propext, Classical.choice, Quot.sound]

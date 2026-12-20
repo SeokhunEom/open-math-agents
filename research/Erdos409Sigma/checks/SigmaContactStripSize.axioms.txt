@@ -1,0 +1,3 @@
+'SigmaContact.as_flat' depends on axioms: [propext, Quot.sound]
+'SigmaContact.panel_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.edge_dim' depends on axioms: [propext, Classical.choice, Quot.sound]

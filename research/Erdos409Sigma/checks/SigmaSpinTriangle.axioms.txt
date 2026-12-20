@@ -1,0 +1,3 @@
+'SigmaSpin.tall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.three' depends on axioms: [propext, Classical.choice, Quot.sound]

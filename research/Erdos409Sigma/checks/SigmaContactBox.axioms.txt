@@ -1,0 +1,3 @@
+'SigmaContact.box_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.Flow.combine' depends on axioms: [propext, Quot.sound]
+'SigmaContact.Flow.stable' depends on axioms: [propext, Quot.sound]

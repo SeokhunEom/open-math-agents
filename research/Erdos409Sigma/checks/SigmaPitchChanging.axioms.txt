@@ -1,0 +1,2 @@
+'SigmaPitch.changing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.moving' depends on axioms: [propext, Classical.choice, Quot.sound]

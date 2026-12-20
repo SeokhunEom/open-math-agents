@@ -1,0 +1,2 @@
+'SigmaPitch.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.room' depends on axioms: [propext, Classical.choice, Quot.sound]

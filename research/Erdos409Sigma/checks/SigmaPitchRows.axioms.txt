@@ -1,0 +1,3 @@
+'SigmaPitch.map_state' depends on axioms: [propext, Quot.sound]
+'SigmaPitch.map_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.Row.positive' depends on axioms: [propext, Classical.choice, Quot.sound]

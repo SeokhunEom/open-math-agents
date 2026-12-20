@@ -1,0 +1,2 @@
+'SigmaPitch.dlog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

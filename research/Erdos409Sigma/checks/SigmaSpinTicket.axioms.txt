@@ -1,0 +1,2 @@
+'SigmaSpin.Sample.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.Sample.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]

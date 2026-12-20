@@ -1,0 +1,4 @@
+'SigmaSpin.vanish_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.local_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.powering' depends on axioms: [propext, Classical.choice, Quot.sound]

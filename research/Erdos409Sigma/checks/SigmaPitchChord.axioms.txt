@@ -1,0 +1,4 @@
+'SigmaPitch.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.integer_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.deriv_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.recover' depends on axioms: [propext, Classical.choice, Quot.sound]

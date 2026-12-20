@@ -1,0 +1,4 @@
+'SigmaSpin.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.test_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.Sample.nz' depends on axioms: [propext, Classical.choice, Quot.sound]

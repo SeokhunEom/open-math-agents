@@ -1,0 +1,2 @@
+'SigmaPitch.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaSpin.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.send_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.send' depends on axioms: [propext, Classical.choice, Quot.sound]

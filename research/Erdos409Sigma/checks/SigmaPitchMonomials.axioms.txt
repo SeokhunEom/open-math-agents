@@ -1,0 +1,2 @@
+'SigmaPitch.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.criteria' depends on axioms: [propext, Classical.choice, Quot.sound]

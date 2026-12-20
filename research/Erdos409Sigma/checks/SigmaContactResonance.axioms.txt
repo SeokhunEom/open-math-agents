@@ -1,0 +1,2 @@
+'SigmaContact.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.resonance' depends on axioms: [propext, Classical.choice, Quot.sound]

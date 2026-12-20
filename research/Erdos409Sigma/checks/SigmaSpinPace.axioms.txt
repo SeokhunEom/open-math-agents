@@ -1,0 +1,2 @@
+'SigmaSpin.runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.paces' depends on axioms: [propext, Classical.choice, Quot.sound]

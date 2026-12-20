@@ -1,0 +1,5 @@
+'SigmaContact.tile' depends on axioms: [propext, Quot.sound]
+'SigmaContact.panel_le' depends on axioms: [propext, Quot.sound]
+'SigmaContact.panel_mul' depends on axioms: [propext, Quot.sound]
+'SigmaContact.panel_one' depends on axioms: [propext, Quot.sound]
+'SigmaContact.panel_pow' depends on axioms: [propext, Quot.sound]

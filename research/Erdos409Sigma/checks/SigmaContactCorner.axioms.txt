@@ -1,0 +1,2 @@
+'SigmaContact.right_side' depends on axioms: [propext, Quot.sound]
+'SigmaContact.corner' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaPitch.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.limit' depends on axioms: [propext, Quot.sound]
+'SigmaPitch.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.next' depends on axioms: [propext, Classical.choice, Quot.sound]

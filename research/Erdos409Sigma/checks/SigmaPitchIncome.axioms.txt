@@ -1,0 +1,4 @@
+'SigmaPitch.earnings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.at_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.at_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.enhance' depends on axioms: [propext, Classical.choice, Quot.sound]

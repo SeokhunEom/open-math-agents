@@ -1,0 +1,5 @@
+'SigmaPitch.from_accord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.Trace.init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.Trace.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.Trace.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.Trace.earn' depends on axioms: [propext, Classical.choice, Quot.sound]

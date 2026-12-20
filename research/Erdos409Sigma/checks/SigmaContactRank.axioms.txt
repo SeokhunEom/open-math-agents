@@ -1,0 +1,4 @@
+'SigmaContact.Test.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.Test.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.Test.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.Test.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

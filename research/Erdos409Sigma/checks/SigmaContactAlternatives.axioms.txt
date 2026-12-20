@@ -1,0 +1,3 @@
+'SigmaContact.fixed_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.Resonance.mono' depends on axioms: [propext, Quot.sound]
+'SigmaContact.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]

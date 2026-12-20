@@ -1,0 +1,4 @@
+'SigmaContact.Test.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.Test.zero' depends on axioms: [propext, Quot.sound]
+'SigmaContact.Test.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.Test.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

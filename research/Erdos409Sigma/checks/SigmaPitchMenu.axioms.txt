@@ -1,0 +1,2 @@
+'SigmaPitch.Menu.convert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.members' depends on axioms: [propext, Classical.choice, Quot.sound]

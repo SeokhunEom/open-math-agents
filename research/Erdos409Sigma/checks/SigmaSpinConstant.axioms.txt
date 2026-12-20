@@ -1,0 +1,4 @@
+'SigmaSpin.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.fixedPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.under' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.original' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaContact.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaSpin.far_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.far_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.grow_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.grow_root' depends on axioms: [propext, Classical.choice, Quot.sound]

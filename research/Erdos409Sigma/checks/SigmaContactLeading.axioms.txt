@@ -1,0 +1,8 @@
+'SigmaContact.flip' depends on axioms: [propext, Quot.sound]
+'SigmaContact.along' depends on axioms: [propext, Quot.sound]
+'SigmaContact.first' depends on axioms: [propext, Quot.sound]
+'SigmaContact.plus_two' depends on axioms: [propext, Quot.sound]
+'SigmaContact.geo' depends on axioms: [propext, Quot.sound]
+'SigmaContact.low' depends on axioms: [propext, Quot.sound]
+'SigmaContact.geo_prod' depends on axioms: [propext, Quot.sound]
+'SigmaContact.joined' depends on axioms: [propext, Classical.choice, Quot.sound]

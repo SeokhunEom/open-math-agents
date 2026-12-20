@@ -1,0 +1,4 @@
+'SigmaSpin.map_source' depends on axioms: [propext, Quot.sound]
+'SigmaSpin.map_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.map_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.fixed_source' depends on axioms: [propext, Classical.choice, Quot.sound]

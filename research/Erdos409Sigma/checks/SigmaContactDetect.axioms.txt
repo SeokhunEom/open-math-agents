@@ -1,0 +1,4 @@
+'SigmaContact.Flow.smul' depends on axioms: [propext, Quot.sound]
+'SigmaContact.Flow.unit' depends on axioms: [propext, Quot.sound]
+'SigmaContact.Flow.pow' depends on axioms: [propext, Quot.sound]
+'SigmaContact.Flow.detect' depends on axioms: [propext, Classical.choice, Quot.sound]

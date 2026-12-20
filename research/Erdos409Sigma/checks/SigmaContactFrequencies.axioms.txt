@@ -1,0 +1,4 @@
+'SigmaContact.measured' depends on axioms: [propext, Quot.sound]
+'SigmaContact.lifted' depends on axioms: [propext, Quot.sound]
+'SigmaContact.same' depends on axioms: [propext, Quot.sound]
+'SigmaContact.different' depends on axioms: [propext, Quot.sound]

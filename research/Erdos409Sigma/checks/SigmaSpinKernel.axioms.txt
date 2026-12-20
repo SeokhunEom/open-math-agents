@@ -1,0 +1,4 @@
+'SigmaSpin.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.has' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.starting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.within' depends on axioms: [propext, Classical.choice, Quot.sound]

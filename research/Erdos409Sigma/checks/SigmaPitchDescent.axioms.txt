@@ -1,0 +1,3 @@
+'SigmaPitch.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.dependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.descent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaSpin.geo_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.mapped_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.Sample.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

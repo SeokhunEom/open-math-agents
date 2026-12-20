@@ -1,0 +1,2 @@
+'SigmaSpin.links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

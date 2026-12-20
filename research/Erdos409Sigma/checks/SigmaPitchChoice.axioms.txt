@@ -1,0 +1,4 @@
+'SigmaPitch.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.included' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]

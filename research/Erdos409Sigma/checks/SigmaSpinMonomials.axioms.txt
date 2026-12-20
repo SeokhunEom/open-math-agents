@@ -1,0 +1,3 @@
+'SigmaSpin.power_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.one_alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.Sample.alive' depends on axioms: [propext, Classical.choice, Quot.sound]

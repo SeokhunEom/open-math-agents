@@ -1,0 +1,4 @@
+'SigmaContact.van_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.shift' depends on axioms: [propext, Quot.sound]
+'SigmaContact.Test.iter' depends on axioms: [propext, Quot.sound]
+'SigmaContact.Test.sum' depends on axioms: [propext, Quot.sound]

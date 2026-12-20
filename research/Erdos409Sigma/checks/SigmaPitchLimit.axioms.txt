@@ -1,0 +1,3 @@
+'SigmaPitch.Trace.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]

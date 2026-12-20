@@ -1,0 +1,2 @@
+'SigmaSpin.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSpin.pole' depends on axioms: [propext, Classical.choice, Quot.sound]

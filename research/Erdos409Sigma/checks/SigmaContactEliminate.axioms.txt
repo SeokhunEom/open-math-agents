@@ -1,0 +1,4 @@
+'SigmaContact.cancelled' depends on axioms: [propext, Quot.sound]
+'SigmaContact.bidegrees' depends on axioms: [propext, Quot.sound]
+'SigmaContact.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaContact.clear' depends on axioms: [propext, Classical.choice, Quot.sound]

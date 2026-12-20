@@ -1,0 +1,4 @@
+'SigmaPitch.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPitch.unit_price' depends on axioms: [propext, Classical.choice, Quot.sound]
