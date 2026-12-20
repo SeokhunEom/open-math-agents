@@ -1,0 +1,3 @@
+'SigmaPad.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.smul' depends on axioms: [propext, Classical.choice, Quot.sound]

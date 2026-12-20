@@ -1,0 +1,2 @@
+'SigmaIndex.Ratio.rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]

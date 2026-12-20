@@ -1,0 +1,6 @@
+'SigmaTree.Same.refl' does not depend on any axioms
+'SigmaTree.Same.symm' does not depend on any axioms
+'SigmaTree.Same.trans' does not depend on any axioms
+'SigmaTree.Same.shrink' does not depend on any axioms
+'SigmaTree.Same.succ' does not depend on any axioms
+'SigmaTree.Same.ask' does not depend on any axioms

@@ -1,0 +1,3 @@
+'SigmaTree.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.enumerate' depends on axioms: [propext, Classical.choice, Quot.sound]

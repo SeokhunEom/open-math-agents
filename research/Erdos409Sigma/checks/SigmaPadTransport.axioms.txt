@@ -1,0 +1,2 @@
+'SigmaPad.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.cube_move' depends on axioms: [propext, Classical.choice, Quot.sound]

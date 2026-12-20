@@ -1,0 +1,3 @@
+'SigmaShift.form_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.express' depends on axioms: [propext, Classical.choice, Quot.sound]

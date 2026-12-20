@@ -1,0 +1,2 @@
+'SigmaMinor.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaMinor.height' depends on axioms: [propext, Classical.choice, Quot.sound]

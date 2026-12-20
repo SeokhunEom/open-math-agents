@@ -1,0 +1,2 @@
+'SigmaPad.Anchor.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.universal' depends on axioms: [propext, Classical.choice, Quot.sound]

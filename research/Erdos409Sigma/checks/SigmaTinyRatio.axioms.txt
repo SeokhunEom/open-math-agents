@@ -1,0 +1,3 @@
+'SigmaTiny.Thin.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTiny.Thin.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTiny.signed' depends on axioms: [propext, Classical.choice, Quot.sound]

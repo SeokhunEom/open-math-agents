@@ -1,0 +1,2 @@
+'SigmaPad.expense' depends on axioms: [propext, Quot.sound]
+'SigmaPad.issue' depends on axioms: [propext, Classical.choice, Quot.sound]

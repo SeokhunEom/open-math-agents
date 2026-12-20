@@ -1,0 +1,4 @@
+'SigmaCoarse.mkA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

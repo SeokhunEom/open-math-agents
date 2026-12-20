@@ -1,0 +1,4 @@
+'SigmaTree.Link.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Link.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.recordRowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Link.recordRow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaPad.major' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

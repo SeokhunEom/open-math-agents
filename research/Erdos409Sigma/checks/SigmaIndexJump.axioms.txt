@@ -1,0 +1,2 @@
+'SigmaIndex.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.gain' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaBox.cell_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.state' depends on axioms: [propext, Classical.choice, Quot.sound]

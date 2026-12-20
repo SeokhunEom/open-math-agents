@@ -1,0 +1,5 @@
+'SigmaPeak.Precision.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.Precision.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.Test.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.conv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.Test.tri' depends on axioms: [propext, Classical.choice, Quot.sound]

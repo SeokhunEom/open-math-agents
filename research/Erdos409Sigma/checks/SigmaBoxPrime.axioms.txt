@@ -1,0 +1,2 @@
+'SigmaBox.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.prime' depends on axioms: [propext, Classical.choice, Quot.sound]

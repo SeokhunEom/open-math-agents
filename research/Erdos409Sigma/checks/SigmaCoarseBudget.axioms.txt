@@ -1,0 +1,6 @@
+'SigmaCoarse.Light.zero' depends on axioms: [propext, Quot.sound]
+'SigmaCoarse.Light.add' depends on axioms: [propext, Quot.sound]
+'SigmaCoarse.Light.mul' depends on axioms: [propext, Quot.sound]
+'SigmaCoarse.one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.Cheap.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.Cheap.mul' depends on axioms: [propext, Classical.choice, Quot.sound]

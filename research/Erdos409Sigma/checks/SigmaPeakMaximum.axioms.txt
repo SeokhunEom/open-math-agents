@@ -1,0 +1,2 @@
+'SigmaPeak.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.peak' depends on axioms: [propext, Classical.choice, Quot.sound]

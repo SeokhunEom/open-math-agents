@@ -1,0 +1,2 @@
+'SigmaBox.Constraint.and' depends on axioms: [propext, Quot.sound]
+'SigmaBox.Chart.constraint' depends on axioms: [propext, Classical.choice, Quot.sound]

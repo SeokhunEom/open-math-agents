@@ -1,0 +1,6 @@
+'SigmaShift.sh_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaPad.Space.pushRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.tri_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.eq_map' depends on axioms: [propext, Classical.choice, Quot.sound]

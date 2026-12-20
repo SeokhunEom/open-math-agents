@@ -1,0 +1,3 @@
+'SigmaPad.damp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.Left.precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.start' depends on axioms: [propext, Classical.choice, Quot.sound]

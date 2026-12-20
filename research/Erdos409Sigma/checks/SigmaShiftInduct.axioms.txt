@@ -1,0 +1,2 @@
+'SigmaShift.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.can' depends on axioms: [propext, Classical.choice, Quot.sound]

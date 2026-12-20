@@ -1,0 +1,5 @@
+'SigmaIndex.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.mono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaPad.read_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.read_cube' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaPeak.First.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.First.atSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.First.mul' depends on axioms: [propext, Classical.choice, Quot.sound]

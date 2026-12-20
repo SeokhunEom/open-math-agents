@@ -1,0 +1,6 @@
+'SigmaPeak.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.subBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.Box.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.Box.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.Box.tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPeak.box_form' depends on axioms: [propext, Classical.choice, Quot.sound]

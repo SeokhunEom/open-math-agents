@@ -1,0 +1,2 @@
+'SigmaShift.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.pairedRows' depends on axioms: [propext, Classical.choice, Quot.sound]

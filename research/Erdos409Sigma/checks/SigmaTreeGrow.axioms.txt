@@ -1,0 +1,2 @@
+'SigmaTree.Family.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Family.stop' depends on axioms: [propext, Classical.choice, Quot.sound]

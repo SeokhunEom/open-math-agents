@@ -1,0 +1,3 @@
+'SigmaTree.popular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Family.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Block.next' depends on axioms: [propext, Classical.choice, Quot.sound]

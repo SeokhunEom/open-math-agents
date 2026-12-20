@@ -1,0 +1,3 @@
+'SigmaBox.generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.Natural.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.algebraic_small' depends on axioms: [propext, Classical.choice, Quot.sound]

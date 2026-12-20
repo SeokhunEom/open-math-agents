@@ -1,0 +1,2 @@
+'SigmaShift.plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.upgrade' depends on axioms: [propext, Quot.sound]

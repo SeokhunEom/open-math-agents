@@ -1,0 +1,4 @@
+'SigmaPad.weight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.weight_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.accurate_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

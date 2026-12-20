@@ -1,0 +1,4 @@
+'SigmaBox.Ratio.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.Ratio.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.Ratio.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.projected' depends on axioms: [propext, Classical.choice, Quot.sound]

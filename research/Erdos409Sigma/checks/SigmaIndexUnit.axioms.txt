@@ -1,0 +1,3 @@
+'SigmaIndex.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.Safe.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.clear_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

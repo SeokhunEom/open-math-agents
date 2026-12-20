@@ -1,0 +1,2 @@
+'SigmaShift.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaCoarse.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]

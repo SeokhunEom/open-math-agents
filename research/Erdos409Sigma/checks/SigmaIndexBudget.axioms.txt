@@ -1,0 +1,3 @@
+'SigmaIndex.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaIndex.split' depends on axioms: [propext, Classical.choice, Quot.sound]

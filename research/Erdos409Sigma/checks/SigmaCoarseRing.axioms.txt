@@ -1,0 +1,3 @@
+'SigmaCoarse.cheap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.localRing' depends on axioms: [propext, Classical.choice, Quot.sound]

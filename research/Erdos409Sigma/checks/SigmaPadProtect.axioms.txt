@@ -1,0 +1,3 @@
+'SigmaPad.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.round_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.protect' depends on axioms: [propext, Classical.choice, Quot.sound]

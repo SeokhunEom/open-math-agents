@@ -1,0 +1,4 @@
+'SigmaQuint.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.charge' depends on axioms: [propext, Classical.choice, Quot.sound]

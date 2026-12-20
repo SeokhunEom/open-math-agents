@@ -1,0 +1,3 @@
+'SigmaJets.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJets.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJets.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaPad.Left.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.Left.short' depends on axioms: [propext, Classical.choice, Quot.sound]

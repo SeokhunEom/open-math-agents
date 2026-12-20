@@ -1,0 +1,8 @@
+'SigmaTree.Same.keep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Same.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.trunc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Path.take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Path.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.Path.inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTree.pair' depends on axioms: [propext, Classical.choice, Quot.sound]

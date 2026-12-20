@@ -1,0 +1,5 @@
+'SigmaCoarse.norm_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.norm_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.exact_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCoarse.power' depends on axioms: [propext, Classical.choice, Quot.sound]

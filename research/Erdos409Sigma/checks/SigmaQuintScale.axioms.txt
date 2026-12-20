@@ -1,0 +1,3 @@
+'SigmaQuint.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaQuint.top' depends on axioms: [propext, Classical.choice, Quot.sound]

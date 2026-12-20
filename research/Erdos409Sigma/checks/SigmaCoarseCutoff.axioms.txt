@@ -1,0 +1,2 @@
+'SigmaCoarse.Light.narrow' depends on axioms: [propext, Quot.sound]
+'SigmaCoarse.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

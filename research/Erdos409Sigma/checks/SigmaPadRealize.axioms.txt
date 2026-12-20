@@ -1,0 +1,2 @@
+'SigmaPad.left_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.left' depends on axioms: [propext, Classical.choice, Quot.sound]

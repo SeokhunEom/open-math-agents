@@ -1,0 +1,5 @@
+'SigmaBox.integral_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.Entry.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.Entry.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBox.Entry.add' depends on axioms: [propext, Classical.choice, Quot.sound]

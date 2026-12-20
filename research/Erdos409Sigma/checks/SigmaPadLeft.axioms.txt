@@ -1,0 +1,2 @@
+'SigmaPad.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.Left.big' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaShift.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShift.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]

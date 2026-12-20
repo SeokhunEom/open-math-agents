@@ -1,0 +1,3 @@
+'SigmaPad.Jets.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.val_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPad.form_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
