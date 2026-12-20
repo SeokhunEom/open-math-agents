@@ -1,0 +1,7 @@
+'SigmaReach.Early.zero' depends on axioms: [propext, Quot.sound]
+'SigmaReach.Early.add' depends on axioms: [propext, Quot.sound]
+'SigmaReach.Early.succ' depends on axioms: [propext, Quot.sound]
+'SigmaReach.Early.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.plane' depends on axioms: [propext, Classical.choice, Quot.sound]

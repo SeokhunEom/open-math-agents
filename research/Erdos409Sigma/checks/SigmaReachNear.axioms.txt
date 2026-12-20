@@ -1,0 +1,5 @@
+'SigmaReach.Stage.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.caps' depends on axioms: [propext, Classical.choice, Quot.sound]

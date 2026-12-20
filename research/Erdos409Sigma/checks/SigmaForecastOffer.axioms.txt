@@ -1,0 +1,2 @@
+'SigmaForecast.Setup.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForecast.Setup.ready' depends on axioms: [propext, Classical.choice, Quot.sound]

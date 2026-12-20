@@ -1,0 +1,3 @@
+'SigmaGaps.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGaps.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGaps.slow' depends on axioms: [propext, Classical.choice, Quot.sound]

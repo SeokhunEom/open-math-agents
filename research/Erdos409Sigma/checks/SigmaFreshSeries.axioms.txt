@@ -1,0 +1,2 @@
+'SigmaFresh.Family.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFresh.Family.make' depends on axioms: [propext, Classical.choice, Quot.sound]

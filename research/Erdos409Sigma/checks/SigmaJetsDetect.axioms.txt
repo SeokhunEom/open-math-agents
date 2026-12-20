@@ -1,0 +1,3 @@
+'SigmaJets.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJets.differentiate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJets.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

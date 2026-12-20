@@ -1,0 +1,3 @@
+'SigmaRange.Dash.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Dash.change' depends on axioms: [propext, Quot.sound]
+'SigmaRange.base' depends on axioms: [propext, Classical.choice, Quot.sound]

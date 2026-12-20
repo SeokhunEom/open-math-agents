@@ -1,0 +1,3 @@
+'SigmaRange.Close.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Close.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Close.fields' depends on axioms: [propext, Classical.choice, Quot.sound]

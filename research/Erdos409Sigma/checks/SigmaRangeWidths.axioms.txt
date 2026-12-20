@@ -1,0 +1,3 @@
+'SigmaRange.Close.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Close.widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.rootSquare' depends on axioms: [propext, Classical.choice, Quot.sound]

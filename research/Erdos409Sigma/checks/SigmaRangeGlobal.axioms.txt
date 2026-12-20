@@ -1,0 +1,5 @@
+'SigmaRange.Album.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Album.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Album.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Album.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Album.caps' depends on axioms: [propext, Classical.choice, Quot.sound]

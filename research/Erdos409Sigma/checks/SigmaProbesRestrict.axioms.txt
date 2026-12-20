@@ -1,0 +1,4 @@
+'SigmaProbes.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.determined' depends on axioms: [propext, Classical.choice, Quot.sound]

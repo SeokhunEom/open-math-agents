@@ -1,0 +1,3 @@
+'SigmaRemove.span_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRemove.span_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRemove.Enough' depends on axioms: [propext, Classical.choice, Quot.sound]

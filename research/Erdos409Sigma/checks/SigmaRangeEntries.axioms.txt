@@ -1,0 +1,5 @@
+'SigmaRange.Held.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.high' depends on axioms: [propext, Classical.choice, Quot.sound]

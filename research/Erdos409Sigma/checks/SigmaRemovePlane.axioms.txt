@@ -1,0 +1,2 @@
+'SigmaRemove.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRemove.plane' depends on axioms: [propext, Classical.choice, Quot.sound]

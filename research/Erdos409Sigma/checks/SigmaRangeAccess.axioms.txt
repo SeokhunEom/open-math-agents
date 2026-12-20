@@ -1,0 +1,6 @@
+'SigmaRange.Slice.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Slice.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Slice.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Slice.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Slice.boxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Slice.run' depends on axioms: [propext, Classical.choice, Quot.sound]

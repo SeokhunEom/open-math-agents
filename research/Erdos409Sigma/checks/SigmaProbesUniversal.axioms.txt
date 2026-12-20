@@ -1,0 +1,2 @@
+'SigmaProbes.Tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.universal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaRewind.generalized_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]

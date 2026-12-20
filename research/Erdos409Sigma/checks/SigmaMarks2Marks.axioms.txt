@@ -1,0 +1,4 @@
+'SigmaTrack3.not_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.pure.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.pure.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaRewind.Series.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.Center.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.Center.room' depends on axioms: [propext, Classical.choice, Quot.sound]

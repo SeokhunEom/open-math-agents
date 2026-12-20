@@ -1,0 +1,3 @@
+'SigmaJets.bucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJets.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJets.late' depends on axioms: [propext, Classical.choice, Quot.sound]

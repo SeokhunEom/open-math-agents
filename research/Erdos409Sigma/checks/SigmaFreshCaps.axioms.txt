@@ -1,0 +1,3 @@
+'SigmaFresh.Family.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFresh.Family.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFresh.Family.wide' depends on axioms: [propext, Classical.choice, Quot.sound]

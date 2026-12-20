@@ -1,0 +1,2 @@
+'SigmaRewind.Break.past' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.no_full' depends on axioms: [propext, Classical.choice, Quot.sound]

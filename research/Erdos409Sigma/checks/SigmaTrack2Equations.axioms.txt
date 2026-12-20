@@ -1,0 +1,3 @@
+'SigmaTrack3.Track.Plane.types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.Plane.extend' depends on axioms: [propext, Classical.choice, Quot.sound]

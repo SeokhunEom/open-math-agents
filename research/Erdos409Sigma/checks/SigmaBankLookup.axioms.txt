@@ -1,0 +1,2 @@
+'SigmaBank.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBank.lookup' depends on axioms: [propext, Classical.choice, Quot.sound]

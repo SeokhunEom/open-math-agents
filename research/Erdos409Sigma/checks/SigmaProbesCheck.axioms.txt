@@ -1,0 +1,4 @@
+'SigmaProbes.Good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.Accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.low_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.passed' depends on axioms: [propext, Classical.choice, Quot.sound]

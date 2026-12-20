@@ -1,0 +1,3 @@
+'SigmaProbes.fresh_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.fresh_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.outside' depends on axioms: [propext, Classical.choice, Quot.sound]

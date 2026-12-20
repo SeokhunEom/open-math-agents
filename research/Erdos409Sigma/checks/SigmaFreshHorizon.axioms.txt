@@ -1,0 +1,3 @@
+'SigmaFresh.fence_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFresh.fence_slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFresh.horizon' depends on axioms: [propext, Classical.choice, Quot.sound]

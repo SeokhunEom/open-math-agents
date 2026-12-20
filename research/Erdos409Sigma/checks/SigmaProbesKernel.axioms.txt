@@ -1,0 +1,3 @@
+'SigmaProbes.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.Relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

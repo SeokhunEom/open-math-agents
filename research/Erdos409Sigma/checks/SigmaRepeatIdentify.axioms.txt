@@ -1,0 +1,2 @@
+'SigmaRepeat.identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRepeat.same' depends on axioms: [propext, Classical.choice, Quot.sound]

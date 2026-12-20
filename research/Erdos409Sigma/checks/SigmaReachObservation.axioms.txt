@@ -1,0 +1,6 @@
+'SigmaReach.startAt' depends on axioms: [propext, Quot.sound]
+'SigmaReach.nextAt' depends on axioms: [Quot.sound]
+'SigmaReach.Stage.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.edge' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaTrack3.products' depends on axioms: [propext, Quot.sound]
+'SigmaTrack3.turn' depends on axioms: [propext]
+'SigmaTrack3.packet' depends on axioms: [propext, Classical.choice, Quot.sound]

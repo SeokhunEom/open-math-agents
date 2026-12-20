@@ -1,0 +1,2 @@
+'SigmaForecast.Law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForecast.Law.progress' depends on axioms: [propext, Classical.choice, Quot.sound]

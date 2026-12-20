@@ -1,0 +1,2 @@
+'SigmaFresh.relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFresh.chooseFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

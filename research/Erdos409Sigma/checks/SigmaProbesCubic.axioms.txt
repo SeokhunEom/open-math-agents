@@ -1,0 +1,4 @@
+'SigmaProbes.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.form_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.form_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.check' depends on axioms: [propext, Classical.choice, Quot.sound]

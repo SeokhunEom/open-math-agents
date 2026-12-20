@@ -1,0 +1,2 @@
+'SigmaStride.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaStride.form_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

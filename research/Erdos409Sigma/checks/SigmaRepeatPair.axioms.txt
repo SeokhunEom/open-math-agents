@@ -1,0 +1,1 @@
+'SigmaRepeat.Seed.pair' depends on axioms: [propext, Classical.choice, Quot.sound]

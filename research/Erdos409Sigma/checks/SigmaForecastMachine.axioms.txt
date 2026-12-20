@@ -1,0 +1,2 @@
+'SigmaForecast.Machine.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForecast.Machine.run_succ' depends on axioms: [propext, Classical.choice, Quot.sound]

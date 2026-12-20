@@ -1,0 +1,3 @@
+'SigmaForecast.Setup.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForecast.Setup.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaForecast.Setup.use' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaGaps.ahead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGaps.intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGaps.occurs' depends on axioms: [propext, Classical.choice, Quot.sound]

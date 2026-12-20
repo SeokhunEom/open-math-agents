@@ -1,0 +1,2 @@
+'SigmaJets.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaJets.product' depends on axioms: [propext, Classical.choice, Quot.sound]

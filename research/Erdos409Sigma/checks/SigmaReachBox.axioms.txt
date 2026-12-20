@@ -1,0 +1,3 @@
+'SigmaReach.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.listed_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

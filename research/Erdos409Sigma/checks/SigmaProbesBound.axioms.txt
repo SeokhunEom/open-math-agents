@@ -1,0 +1,3 @@
+'SigmaProbes.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.low_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.fit_read' depends on axioms: [propext, Classical.choice, Quot.sound]

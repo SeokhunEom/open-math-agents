@@ -1,0 +1,4 @@
+'SigmaRewind.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.Break.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.Break.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.Break.fails' depends on axioms: [propext, Classical.choice, Quot.sound]

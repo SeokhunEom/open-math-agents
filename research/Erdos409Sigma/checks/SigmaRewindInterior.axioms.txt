@@ -1,0 +1,4 @@
+'SigmaRewind.Middle.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.Middle.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.move_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.Middle.dep' depends on axioms: [propext, Classical.choice, Quot.sound]

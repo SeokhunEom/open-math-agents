@@ -1,0 +1,4 @@
+'SigmaReach.captured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.Stage.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaReach.contain' depends on axioms: [propext, Classical.choice, Quot.sound]

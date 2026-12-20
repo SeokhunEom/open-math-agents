@@ -1,0 +1,3 @@
+'SigmaRange.Ruling.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Frame.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Frame.law' depends on axioms: [propext, Classical.choice, Quot.sound]

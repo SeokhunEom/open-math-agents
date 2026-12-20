@@ -1,0 +1,3 @@
+'SigmaRewind.onward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.full_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.dependent' depends on axioms: [propext, Classical.choice, Quot.sound]

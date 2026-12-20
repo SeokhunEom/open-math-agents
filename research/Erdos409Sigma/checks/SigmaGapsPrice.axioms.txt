@@ -1,0 +1,3 @@
+'SigmaGaps.price' depends on axioms: [propext]
+'SigmaGaps.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGaps.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]

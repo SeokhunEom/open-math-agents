@@ -1,0 +1,7 @@
+'SigmaRange.const' depends on axioms: [propext, Quot.sound]
+'SigmaRange.Dash.mono' depends on axioms: [propext, Quot.sound]
+'SigmaRange.Dash.mul' depends on axioms: [propext, Quot.sound]
+'SigmaRange.Dash.max' depends on axioms: [propext, Quot.sound]
+'SigmaRange.Dash.add' depends on axioms: [propext, Quot.sound]
+'SigmaRange.Dash.succ' depends on axioms: [propext, Quot.sound]
+'SigmaRange.fromSlow' depends on axioms: [propext, Quot.sound]

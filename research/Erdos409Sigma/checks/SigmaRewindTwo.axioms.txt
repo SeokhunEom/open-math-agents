@@ -1,0 +1,3 @@
+'SigmaRewind.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.two' depends on axioms: [propext, Classical.choice, Quot.sound]

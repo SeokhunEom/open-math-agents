@@ -1,0 +1,6 @@
+'SigmaRange.Room.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Room.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Ready.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Ready.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Slice.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Album.collect' depends on axioms: [propext, Classical.choice, Quot.sound]

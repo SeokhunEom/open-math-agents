@@ -1,0 +1,3 @@
+'SigmaGaps.divide' depends on axioms: [propext, Quot.sound]
+'SigmaGaps.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGaps.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]

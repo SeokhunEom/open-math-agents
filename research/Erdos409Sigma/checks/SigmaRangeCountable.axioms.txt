@@ -1,0 +1,2 @@
+'SigmaRange.chooseTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.dominate' depends on axioms: [propext, Classical.choice, Quot.sound]

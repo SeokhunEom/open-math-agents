@@ -1,0 +1,2 @@
+'SigmaRange.Album.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRange.Frame.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

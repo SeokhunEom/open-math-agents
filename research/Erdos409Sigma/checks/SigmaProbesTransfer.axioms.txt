@@ -1,0 +1,2 @@
+'SigmaProbes.equation_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaProbes.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

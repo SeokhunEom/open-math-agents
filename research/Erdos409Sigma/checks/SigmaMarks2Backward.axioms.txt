@@ -1,0 +1,3 @@
+'SigmaTrack3.Track.pure.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTrack3.Track.state' depends on axioms: [propext, Classical.choice, Quot.sound]

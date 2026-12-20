@@ -1,0 +1,2 @@
+'SigmaRewind.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRewind.breaks' depends on axioms: [propext, Classical.choice, Quot.sound]
