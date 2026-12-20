@@ -1,0 +1,3 @@
+'SigmaGale.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.local_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]

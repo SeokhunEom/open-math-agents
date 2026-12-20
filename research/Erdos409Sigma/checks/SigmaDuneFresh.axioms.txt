@@ -1,0 +1,2 @@
+'SigmaDune.Seed.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Seed.spread' depends on axioms: [propext, Classical.choice, Quot.sound]

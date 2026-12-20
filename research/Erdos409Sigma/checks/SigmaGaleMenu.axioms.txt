@@ -1,0 +1,5 @@
+'SigmaGale.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Charts.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Model.menu' depends on axioms: [propext, Classical.choice, Quot.sound]

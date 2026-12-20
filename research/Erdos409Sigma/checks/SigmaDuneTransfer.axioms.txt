@@ -1,0 +1,3 @@
+'SigmaDune.liftvol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.volrep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Scores' depends on axioms: [propext, Classical.choice, Quot.sound]

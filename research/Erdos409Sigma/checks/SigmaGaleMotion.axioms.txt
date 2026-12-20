@@ -1,0 +1,4 @@
+'SigmaGale.Model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Model.mem' depends on axioms: [propext, Classical.choice, Quot.sound]

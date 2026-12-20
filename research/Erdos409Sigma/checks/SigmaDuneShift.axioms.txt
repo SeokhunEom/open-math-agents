@@ -1,0 +1,2 @@
+'SigmaDune.Shift.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Shift.affine' depends on axioms: [propext, Classical.choice, Quot.sound]

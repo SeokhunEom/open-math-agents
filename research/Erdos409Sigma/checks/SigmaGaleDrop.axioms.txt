@@ -1,0 +1,1 @@
+'SigmaGale.Axis.drop' depends on axioms: [propext, Classical.choice, Quot.sound]

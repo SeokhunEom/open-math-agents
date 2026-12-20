@@ -1,0 +1,2 @@
+'SigmaGale.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.start' depends on axioms: [propext, Classical.choice, Quot.sound]

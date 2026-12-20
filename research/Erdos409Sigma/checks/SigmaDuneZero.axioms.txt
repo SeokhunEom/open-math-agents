@@ -1,0 +1,2 @@
+'SigmaDune.Setting.no_earns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Setting.no_credit' depends on axioms: [propext, Classical.choice, Quot.sound]

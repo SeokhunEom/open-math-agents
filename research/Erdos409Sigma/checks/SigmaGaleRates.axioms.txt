@@ -1,0 +1,3 @@
+'SigmaGale.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Model.deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Model.move' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaDune.High.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.High.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]

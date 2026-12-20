@@ -1,0 +1,4 @@
+'SigmaGale.Axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.axis_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Axis.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Axis.constant' depends on axioms: [propext, Classical.choice, Quot.sound]

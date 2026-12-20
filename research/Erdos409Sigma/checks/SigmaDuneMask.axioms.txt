@@ -1,0 +1,3 @@
+'SigmaDune.trim_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.cut_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.add_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

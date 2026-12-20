@@ -1,0 +1,1 @@
+'SigmaGale.Model.along' depends on axioms: [propext, Classical.choice, Quot.sound]

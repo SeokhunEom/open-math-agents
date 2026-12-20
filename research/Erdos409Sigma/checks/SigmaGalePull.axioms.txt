@@ -1,0 +1,2 @@
+'SigmaGale.Benefit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.project' depends on axioms: [propext, Classical.choice, Quot.sound]

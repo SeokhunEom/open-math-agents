@@ -1,0 +1,3 @@
+'SigmaDune.line_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.base_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.surface' depends on axioms: [propext, Classical.choice, Quot.sound]

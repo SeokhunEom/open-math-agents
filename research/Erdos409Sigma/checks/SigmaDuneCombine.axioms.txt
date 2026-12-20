@@ -1,0 +1,3 @@
+'SigmaDune.join' does not depend on any axioms
+'SigmaDune.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.combine' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SigmaDune.row_nz' depends on axioms: [propext, Quot.sound]
+'SigmaDune.jac_nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.pair_fee' depends on axioms: [propext, Classical.choice, Quot.sound]

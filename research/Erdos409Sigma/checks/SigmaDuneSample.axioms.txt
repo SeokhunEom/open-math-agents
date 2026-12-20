@@ -1,0 +1,2 @@
+'SigmaDune.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.line' depends on axioms: [propext, Classical.choice, Quot.sound]

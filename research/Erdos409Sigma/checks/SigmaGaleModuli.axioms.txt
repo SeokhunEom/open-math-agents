@@ -1,0 +1,5 @@
+'SigmaGale.root' depends on axioms: [propext]
+'SigmaGale.modAt' depends on axioms: [propext]
+'SigmaGale.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.positive' depends on axioms: [propext]
+'SigmaGale.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]

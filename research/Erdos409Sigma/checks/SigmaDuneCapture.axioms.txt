@@ -1,0 +1,3 @@
+'SigmaDune.Seed.setting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Seed.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Seed.closed' depends on axioms: [propext, Classical.choice, Quot.sound]

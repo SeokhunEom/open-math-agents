@@ -1,0 +1,4 @@
+'SigmaDune.Seed.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Seed.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Seed.not_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.Seed.transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]

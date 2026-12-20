@@ -1,0 +1,2 @@
+'SigmaDune.Offers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDune.obtain_offer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaGale.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.run' depends on axioms: [propext, Classical.choice, Quot.sound]

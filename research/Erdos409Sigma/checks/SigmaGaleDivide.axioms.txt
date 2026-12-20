@@ -1,0 +1,1 @@
+'SigmaGale.fall_two' depends on axioms: [propext, Classical.choice, Quot.sound]

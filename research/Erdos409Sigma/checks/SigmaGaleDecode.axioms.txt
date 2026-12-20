@@ -1,0 +1,2 @@
+'SigmaGale.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.readable' depends on axioms: [propext, Classical.choice, Quot.sound]

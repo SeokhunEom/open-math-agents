@@ -1,0 +1,2 @@
+'SigmaGale.AtMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.Axis.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

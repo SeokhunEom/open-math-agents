@@ -1,0 +1,3 @@
+'SigmaGale.height_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.both' depends on axioms: [propext, Classical.choice, Quot.sound]

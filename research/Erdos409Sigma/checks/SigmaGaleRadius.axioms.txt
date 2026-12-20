@@ -1,0 +1,3 @@
+'SigmaGale.Cheap.size' depends on axioms: [propext, Quot.sound]
+'SigmaGale.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.shifted' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'SigmaGale.Axis.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGale.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
