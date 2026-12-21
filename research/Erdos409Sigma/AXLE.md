@@ -1,67 +1,61 @@
-# Small hitting sets from equations on consecutive square bases
+# Uniformly many possible partners for two squared primes
 
-For [Erdős 409, step R2.H2.R3.H2](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination.R2.H2.R3.H2), let
+Fix a prime $q$. Across all putative counterexamples to [Erdős 409, step R2.H2](https://lefttosolve.com/p/Erdos409.erdos_409.variants.sigma_termination.R2.H2), how many distinct primes $r\ne q$ can occur in a long constant block of the form $q^2r^2$?
+
+[Theorem SigmaAxle.direct](SigmaAxleAll.lean#L1123) gives an absolute upper bound $M$ independent of $q$. More precisely, there are sets $L(q)$ of size at most $M$ and a single nonzero $P\in\mathbb Q[X,Y]$ with the following property. As in [the preceding result](SPOKE.md), put $c=q^2r^2$, write $\Delta=\sigma(c)-c$, and require the [repeated part](SigmaSpokeAll.lean#L275) of the orbit terms to equal $c$ for at least $2\Delta$ consecutive terms. Then $r\in L(q)$, $q\in L(r)$ and $P(q,r)=0$.
+
+The bound applies across starting values, locations and block lengths. It counts partners, so repeated occurrences of the same pair do not use up the bound. The proof gives neither an explicit $M$ nor termination.
+
+## Arithmetic statement
+
+Write $s=q+r$, $m=qr$ and
+
 $$
-X_i=a_iq_i^2\le N^5,\qquad X_{i+1}+1=(a_i+1)(q_i^2+q_i+1).
+D=(s-1)m+s^2+s+1,\qquad E=m^2-1.
 $$
-Both $a_i$ and $q_i$ are primes greater than $N$, with $a_i\equiv1\bmod12$ and $q_i\equiv2\bmod3$. A segment of length $L$ has $L$ transitions. Its differences are $(q_{i+1}-q_i,a_{i+1}-a_i)$ on those transitions.
 
-## The adjacent-base theorem
+For distinct primes, $D=\Delta$. The [underlying condition](SigmaAxleAll.lean#L413) only requires distinct integers $q,r>1$ and $\mathrm{rad}(D)\mid E$. The [polynomial constraint](SigmaAxleAll.lean#L812) and [uniform fibre bound](SigmaAxleAll.lean#L1055) hold for this larger set. [Two periods of translation](SigmaSpokeAll.lean#L1620) give the condition for the orbit.
 
-For each fixed $d$ there exists a length $L>0$ with the following property. For all sufficiently large $N$, choose **any** nonzero $P\in\mathbb Q[X,Y]$ of degree less than $d$ in each variable. Consider all length-$L$ segments of all prime chains satisfying
+## Five pairs of logarithmic differentials
+
+At an algebraically independent pair, take the basis $d\log q,d\log r$. For each row of the table, the right column is $DE$ times the [determinant of its logarithmic differentials](SigmaAxleAll.lean#L564). Write $T=m+2s+1$.
+
+| Coordinates | Scaled determinant |
+| --- | --- |
+| $q,r$ | $DE$ |
+| $q,E$ | $2m^2D$ |
+| $D,r$ | $E(qT+m(s-1))$ |
+| $q,D$ | $E(rT+m(s-1))$ |
+| $D,E$ | $2m^2(q-r)T$ |
+
+[Polynomial elimination](SigmaAxleAll.lean#L88) proves over any commutative ring that the simultaneous vanishing of all five expressions implies $10752(q+1)=10752(r+1)=0$. Consequently their common divisor over the integers divides $10752g$ with $g=\gcd(q+1,r+1)$. This controls the loss at each finite place, including the tangency at $q=r=-1$.
+
+Use the first row at infinity. At each finite place [choose a row](SigmaAxleAll.lean#L294) with maximal absolute value of its scaled determinant. All entries are supported on the primes dividing $mDE$, so the [lower bound for the sum over places](SigmaAxleAll.lean#L375) is
+
 $$
-P(q_i,q_{i+1})=0
+G=\log(DE)-\log(10752g)-\log\mathrm{rad}(mDE).
 $$
-at each transition of the segment. A **single set of at most $N^{96/97}$ signed differences** hits every such segment. We can also hit the input pairs $(q_i,a_i)$ with the same bound. Both lists can depend on $N,P$. The length and scale threshold are uniform. The polynomial may be reducible and may have arbitrary coefficients, vertical components and horizontal components.
 
-See [the pair theorem](SigmaAxlePaper.lean#L676) and [the difference theorem](SigmaAxlePaper.lean#L692). The Lean representation of $P$ is the matrix of coefficients of $X^iY^j$, $0\le i,j<d$.
+Here $\mathrm{rad}(mDE)\le mE$, and $(s+2)m\le 2D$. The [bound on the shifted gcd](SPOKE.md) gives $g^{10}\le C(s+2)^9$. Thus $G\ge \tfrac1{10}\log(s+2)-O(1)$ by [SigmaAxle.saving](SigmaAxleAll.lean#L437).
 
-The [list version](SigmaAxlePaper.lean#L741) allows up to $N^{1/194}$ such polynomials at a common scale. Each segment can choose its own member, used throughout that segment. The common difference set then has size at most $N^{193/194}$. In particular, [the target follows](SigmaAxlePaper.lean#L800) if for some fixed $d$ and every prescribed $L$ one can find a longer or equal fixed length $M$ and such lists covering at least one length-$L$ segment of every length-$M$ chain at each sufficiently large scale. **That existence statement is open.** The [five-coordinate result](FIVE.md) gives a different kind of equation.
+If the pairs escape every nonzero rational polynomial, choose a sequence eventually avoiding each one. The two coordinates in the rational ultrapower are algebraically independent, of bounded height relative to $\log(s+2)$. The [relative Jacobian bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/RelativeJacobian.lean) gives [the incompatible upper bound](SigmaAxleAll.lean#L666) $G\le O(1)+\tfrac1{20}\log(s+2)$. The diagonal argument in [SigmaAxle.closed](SigmaAxleAll.lean#L812) therefore yields one polynomial valid everywhere.
 
-## Proof
+## Exceptional fibres
 
-The key is to impose a condition on the bases alone and deduce common equations for actual prime pairs.
+For all but finitely many $q$, the one-variable polynomial $P(q,Y)$ is nonzero and has uniformly bounded degree. For each exceptional $q$, [a separate argument](SigmaAxleAll.lean#L964) bounds $r$. All primes dividing $D$ divide $q^8-1$. With $A=q^2+q+1$ the identity
 
-1. [Remove at most $2d$ exceptional values](SigmaAxlePaper.lean#L439) of the base. At every remaining value both specializations of $P$ are nonzero polynomials in the other variable. In a block $q_0,q_1,q_2,q_3$ with $q_1,q_2$ both regular, all four bases are algebraic over either middle base and the coefficients of $P$.
-
-2. To avoid any coefficient-height assumption, work in the rational ultrapower. For each directed equation select [finitely many actual monomial evaluation rows](SigmaRungPaper.lean#L175) spanning all the rows. Over a field containing the anchors and a given input, [a linear map](SigmaRungPaper.lean#L134) sends one nonzero specialized coefficient to $1$. Applying it to the coefficient matrix preserves vanishing at the anchors. Their span gives vanishing at the desired row. Thus the output is algebraic over the smaller field. This [works in all four directions](SigmaAxlePaper.lean#L245) needed at the two middle bases.
-
-3. If the pairs at index $k=1$ or $2$ escaped every bounded-degree curve, polynomial avoidance would give arbitrarily many independent copies of $(q_k,a_k)$ over an independent subset of the finite anchors. [Replace $a_k$ by $a_0$](SigmaAxlePaper.lean#L107) in all copies. The old coordinates are algebraic over the new ones by the prime transitions, so the dimension cannot drop. Now hold the anchors and $q_k$ fixed. The derivative of $a_3$ with respect to $a_0$ is
 $$
-\frac{\prod_{i=0}^2(q_i^2+q_i+1)}{q_1^2q_2^2q_3^2}.
+(2(q+1)r+A)^2-4(q+1)D=A(A-4(q+1))
 $$
-The denominator is coprime to the numerator since the three primes below the fraction bar are $2\bmod3$. It is at least $N a_0 q_k$ since $a_0\le N^3$ and $q_k\le N^2$. The [three-step arithmetic Jacobian argument](PINNED.md#shared-affine-lines) therefore [works with either middle base](SigmaAxlePaper.lean#L141). This contradiction yields [two bounded-degree plane curves](SigmaAxlePaper.lean#L376), one for each middle pair.
 
-4. At the center of a four-transition block take the product of these two curves and the vertical lines at all exceptional bases. The [center lies on the product](SigmaAxlePaper.lean#L524) if either neighbor is regular. An exceptional center lies on it automatically. If both neighbors are exceptional, two bases separated by one row belong to a fixed set of at most $(2d)^2$ possible ordered pairs. [The separated-base estimate](SigmaSkippingAll.lean#L197) costs at most $N^{95/96}$ pairs for each choice.
+has nonzero right side. The [support form of abc](SigmaSpokeProof.lean#L99) bounds the square root on the left in terms of $q$ alone. Combining the finitely many exceptional bounds with the ordinary polynomial degree bound yields the uniform result.
 
-5. On the remaining segments all internal centers lie on one common curve. Use [the moving-curve hitting theorem](ATLAS.md), which costs at most $N^{24/25}$ pairs. [Combining the two bounds](SigmaAxlePaper.lean#L586) gives $N^{96/97}$ for large $N$. Each input pair determines its successor uniquely when one exists.
+## Independent check
 
-## Three successive predictions
+Use the Lean 4.34.1 binary, built Mathlib revision d13f23b723b8a846827a245b89c10fc7d3f11612 and the lean directory of [OpenAI Math at 0a7d702](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean). Run the following from this directory.
 
-There is a different, stronger bound for nonzero specializations. On each window of three transitions assume that three polynomial equations predict the next three bases in order. Each can use every earlier base in that window, and after substituting these inputs each equation must be a nonzero polynomial in its output. Several possible outputs are allowed. A fixed finite number of triples of equations is available, with a fixed degree bound and no height bound. Each overlapping window can choose its triple independently.
+```sh
+python3 check-axle-proof.py --lean "$LEAN" --mathlib "$MATHLIB" --oai-root "$OAI_ROOT"
+```
 
-[**SigmaRung.curve**](SigmaRungPaper.lean#L429) gives a common plane equation for the first pair under a given triple. Multiplication and the moving-curve bound then give a list of at most $N^{24/25}$ [pairs](SigmaRungPaper.lean#L474) or [differences](SigmaRungPaper.lean#L525) hitting every sufficiently long segment of this kind. The [one-step version](SigmaRungPaper.lean#L637) permits a different choice among finitely many plane equations at every step.
-
-## A separate constraint on quartic paths
-
-For four rational quadratic polynomials $P_i$ consider three identities in $t$,
-$$
-(P_i(t)+1)(t^2+t+1)-1=T_i(t)^2P_{i+1}(T_i(t)),\quad
-T_i(t)=m_i(t-x_i)+x_{i+1},\quad m_i\ne0.
-$$
-Suppose $P_i(x_i)\ge3$ for $i=0,1,2$. Put $r_i=x_i-x_{i+1}/m_i$. Then [**SigmaInlet.three_shifts**](SigmaInletPaper.lean#L335) proves
-$$
-|r_0|<6\quad\text{or}\quad |r_1|<18\quad\text{or}\quad |r_2|<18.
-$$
-This uses the polynomial identities on the entire rational line. No bound on the slopes is needed.
-
-## Verification
-
-Use [the pinned checkouts](README.md#reproduction) and run
-
-~~~sh
-python3 -u check_axle.py --oai-root /path/to/math/lean \
-  --lean /path/to/lean-4.34.1/bin/lean --mathlib /path/to/mathlib4 --jobs 3
-~~~
-
-This selects 385 application modules and 916 external modules for Lean 4.34.1. The [manifest](axle.json) records SHA-256 digests and expected axiom reports for the three additions.
+The checker verifies the source manifest, compiles the 916 external modules and four local modules in a new directory, compares all axiom reports and runs kernel replay. The [log](checks/axle-proof.log), [auxiliary reports](checks/SigmaAxleTools.axioms.txt) and [application reports](checks/SigmaAxleAll.axioms.txt) accompany the proof. This research uses the additional OpenAI Math modules and Lean 4.34.1.

@@ -1,0 +1,7 @@
+'SigmaVojta.eval_quot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.cheap_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaVojta.inf_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.cost_rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.makeModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaUltralog.bounded_input' depends on axioms: [propext, Classical.choice, Quot.sound]
