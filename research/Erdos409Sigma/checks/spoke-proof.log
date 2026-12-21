@@ -1,0 +1,18 @@
+Source hashes checked for 507 modules, Lean 4.34.1
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release) d13f23b723b8a846827a245b89c10fc7d3f11612
+Built 50/507
+Built 100/507
+Built 150/507
+Built 200/507
+Built 250/507
+Built 300/507
+Built 350/507
+Built 400/507
+Built 450/507
+Built 500/507
+Built 507/507
+Kernel replay OK: OAI, 507 module(s)
+596d66fce0fc1a079091dee482879901b15739ce103ae88074294a63c6f8147e SigmaSpokeAll.lean 92 axiom reports matched
+Kernel replay OK: SigmaSpokeAll, 1 module(s)
+db73f5c18cd1aa4751cd8d9b1e13e3e0e03dfebb370e0eeb38e1d344ded890d2 SigmaSpokeProof.lean 3 axiom reports matched
+Kernel replay OK: SigmaSpokeProof, 1 module(s)
