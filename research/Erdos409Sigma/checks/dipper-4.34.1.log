@@ -1,0 +1,6 @@
+SigmaDipperAll.lean d0724905b0b1a05e96aae4d9608806b717e1bbef3e12a502e9eec1fef8aa019f
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+36 axiom checks matched
+replaying SigmaDipperAll
+kernel replay succeeded
