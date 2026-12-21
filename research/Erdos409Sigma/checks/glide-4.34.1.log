@@ -1,0 +1,6 @@
+SigmaGlideAll.lean 4dd266127af40d30dfb79cdb6766d7d9c2da5ed017095c6570e2fbe2dfb209b0
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+81 axiom checks matched
+replaying SigmaGlideAll
+kernel replay succeeded
