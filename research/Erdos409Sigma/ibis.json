@@ -1,0 +1,230 @@
+{
+  "SigmaIbisFinite": {
+    "sha256": "5b6f1132c1eeffec767882a8d8d2965d1747a22777ff6778352c54274119a2ce",
+    "axioms": "'SigmaIbis.scale_list' depends on axioms: [propext]\n'SigmaIbis.scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.filter_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.tri' does not depend on any axioms\n'SigmaIbis.tri_pos' does not depend on any axioms\n'SigmaIbis.tri_dvd' depends on axioms: [propext]\n'SigmaIbis.residue' depends on axioms: [propext]\n'SigmaIbis.fermat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.ListQ' does not depend on any axioms\n'SigmaIbis.fixed' depends on axioms: [propext]\n'SigmaIbis.checkPow' depends on axioms: [propext]\n'SigmaIbis.cap_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.Listed' depends on axioms: [propext]\n'SigmaIbis.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.first' does not depend on any axioms\n'SigmaIbis.visit' depends on axioms: [propext]\n'SigmaIbis.scan' depends on axioms: [propext]\n'SigmaIbis.sweep' depends on axioms: [propext]\n'SigmaIbis.past' depends on axioms: [propext, Quot.sound]\n'SigmaIbis.pick' depends on axioms: [propext, Quot.sound]\n'SigmaIbis.global' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.class_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisTable": {
+    "sha256": "e5101ba6651eae2ffa5add2fa34d7c9d53f19396b8b1697c27184799abefcb54",
+    "axioms": "'SigmaIbis.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.compare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.large_key' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.default_key' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.Good' depends on axioms: [propext]\n'SigmaIbis.fixed_pos' depends on axioms: [propext]\n'SigmaIbis.norm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.member' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.Full' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.Complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.enough' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.Beyond' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.skipped' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.extend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.full_case' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.base' depends on axioms: [propext]\n'SigmaIbis.rank' depends on axioms: [propext]\n'SigmaIbis.Sane' depends on axioms: [propext]\n'SigmaIbis.checkKey' depends on axioms: [propext]\n'SigmaIbis.sane' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.base_big' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.base_good' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.fork' depends on axioms: [propext, Quot.sound]\n'SigmaIbis.Covers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.branch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.root' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisAll": {
+    "sha256": "c02db127c46e3780f35dc9eeb7d519c450b0fb9dc75e79662da352ac4fc622a1",
+    "axioms": "'SigmaIbis.Hit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.Hit.size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.Hit.mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.one_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.drop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.hits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.many' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisOrbit": {
+    "sha256": "c89ff3c29fb4b3d3a3fbb7a4be21530a706331816d9408d6108baf7fb47ddafb",
+    "axioms": "'SigmaIbis.Many' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.consequence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.direct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisBalanced": {
+    "sha256": "89b3641f2fbf2b98f02126e4c6485702fb395c9bba5112fbf06910ce1b7df4b6",
+    "axioms": "'SigmaIbis.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.self_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisDirect": {
+    "sha256": "2c2dc76eb9680ca4e46fa2357d467a049148ebc24c3bee74d46431ecf1b10d30",
+    "axioms": "'SigmaIbis.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaIbis.exact_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisPoints": {
+    "sha256": "6bc9637bfdb0d094031993f64f56acd80e988f94dab7794c28c8822a446fcd46",
+    "axioms": "'SigmaIbis.Trillion.support' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV00": {
+    "sha256": "11872bc0dd5bdfe5d156db3ed254d53d672b273d3cca02f3f73a29db04dbaf83",
+    "axioms": "'SigmaIbis.Trillion.g491' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV01": {
+    "sha256": "e0bad4c43d69337e48fc19149ab2c221f55ecd975ac870b94d585b1b89c7cffd",
+    "axioms": "'SigmaIbis.Trillion.g1151' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV02": {
+    "sha256": "d9ba367733500b87951ed5931d8f92007dcb8b3a61d24f508729689173fcd2fa",
+    "axioms": "'SigmaIbis.Trillion.g1877' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV03": {
+    "sha256": "066cf6e07646bfa1785a46dfaa2a0fdf284b6441b166ea76b131f438ad7e02f5",
+    "axioms": "'SigmaIbis.Trillion.g2591' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV04": {
+    "sha256": "a2372bea490008eeed89838565f33278b416bd209b094f55af202f6560f9094d",
+    "axioms": "'SigmaIbis.Trillion.g3359' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV05": {
+    "sha256": "7a2e70265982608054bd5035f4a58d0a7d2cf010f51ec5f608815cd7fabd9545",
+    "axioms": "'SigmaIbis.Trillion.g4139' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV06": {
+    "sha256": "5e5e2b55c26629a8c542acaa9b13a18871742bea29bd9fb7e61528cb4cf38c4e",
+    "axioms": "'SigmaIbis.Trillion.g4967' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV07": {
+    "sha256": "0b4886728aa775a397baa5babce2c05a111edad152f73e57365ba02024111233",
+    "axioms": "'SigmaIbis.Trillion.g5801' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV08": {
+    "sha256": "511405d8f41a8fc52db9926cf56167b265fd839d38ef9ac5fa686c9331d82a26",
+    "axioms": "'SigmaIbis.Trillion.g6653' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV09": {
+    "sha256": "bbd1ca5b56750c45276576b502371aa9aa805de1a7aa18986a6182489d5550c4",
+    "axioms": "'SigmaIbis.Trillion.g7499' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV10": {
+    "sha256": "3327685ee1ba059d404f4c3dfadb95266e3513ce6a9d0356b4a27bfef37d7be9",
+    "axioms": "'SigmaIbis.Trillion.g8297' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV11": {
+    "sha256": "7f963ac911688e13f1068a1e1c3f18a960dfbd6165bbbb72822476a1332c60a4",
+    "axioms": "'SigmaIbis.Trillion.g9257' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV12": {
+    "sha256": "d1acdc0ced51191fc0dfe3d7f63030abe983fbeff3a62853d291783f74465922",
+    "axioms": "'SigmaIbis.Trillion.g11471' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV13": {
+    "sha256": "cac1d7ea0466ced051d14f6c53895bb826be6fc204e285bcf16a2bc2a0b22e86",
+    "axioms": "'SigmaIbis.Trillion.g26111' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV14": {
+    "sha256": "d1917f9e16cafb0e26ca85c0128dc62a4ecec2675101ada5045c4f4eb9960791",
+    "axioms": "'SigmaIbis.Trillion.g70841' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV15": {
+    "sha256": "f657b00937b84c75a52eb08cf02a05df4a3838b63fcff9df0071d65eacc54488",
+    "axioms": "'SigmaIbis.Trillion.g167891' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV16": {
+    "sha256": "065938c6595019393ed3e6836a9bd94b06b3c9484163cd20114a07dfb489301e",
+    "axioms": "'SigmaIbis.Trillion.g370571' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV17": {
+    "sha256": "02b994ea68281e74a83a7f1c0bd9cf21db11fc99a2caf8beaed0ef7854f96f5f",
+    "axioms": "'SigmaIbis.Trillion.g1333691' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV18": {
+    "sha256": "78c9bedf9468cf31932026e618dcf537c626efa04e2095b95b52099b21699db4",
+    "axioms": "'SigmaIbis.Trillion.g3882881' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV19": {
+    "sha256": "81936af4ce80fec3106115c52d20e5e0b381ea1889393216393dec3a51fc4616",
+    "axioms": "'SigmaIbis.Trillion.g12760031' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV20": {
+    "sha256": "730c8e442801d9953e9a2bd0fbfe2257eac099040625ecad5caafb1fdc14976c",
+    "axioms": "'SigmaIbis.Trillion.g50391431' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV21": {
+    "sha256": "9e9968f0fdec9d970b0f64fc7f1600472b17a1e3fe767b8f07c071ccb0c0363a",
+    "axioms": "'SigmaIbis.Trillion.g169942181' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV22": {
+    "sha256": "0a89b13656705976519f2d56b9c0113141a178cb03052349c6ec3f773c6a7175",
+    "axioms": "'SigmaIbis.Trillion.g577636091' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV23": {
+    "sha256": "60ae14e1c0f6c0b4e4c7ae8d17528fff2deaffe3d6700614d7093a649141a326",
+    "axioms": "'SigmaIbis.Trillion.g2583218411' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV24": {
+    "sha256": "2aa5a5f4854cdd581e729016d6555e6a2f7899be0b147b2ea66f21b12d2beef9",
+    "axioms": "'SigmaIbis.Trillion.g13080080081' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV25": {
+    "sha256": "8e41492218ee6d4b555578742550dbe64e186831d46297d5abdfc4dcaa321451",
+    "axioms": "'SigmaIbis.Trillion.g92674457651' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV26": {
+    "sha256": "591c7a220262dcfc3c38ece57b496e4f1e6a3a8dd86258f779ff17ac144f0c1e",
+    "axioms": "'SigmaIbis.Trillion.g465900166691' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV27": {
+    "sha256": "bc3725eaae2e992a5e4e5311d4d876a8bd4b0abd5ac5b934c7eeec3343dbc999",
+    "axioms": "'SigmaIbis.Trillion.g4342701505151' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV28": {
+    "sha256": "beb949bb3ea84b77fb329241c081b73b48baba71bc6d1b0b99833857a92c11c6",
+    "axioms": "'SigmaIbis.Trillion.g77141392682561' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV29": {
+    "sha256": "debf7e1cef9a23fe3c5ce8ce84b641455156b8132ebcf7ae8a298955c2cbf034",
+    "axioms": "'SigmaIbis.Trillion.g1751522596171661' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisV30": {
+    "sha256": "1f9b0d117fdd7c63c46ea503dd95b414cf7f30fd437fa8283d4e14c4a3cee85e",
+    "axioms": "'SigmaIbis.Trillion.g9634129757349401' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisData": {
+    "sha256": "e7f1176cf2f6a63fda758c592155735a9aa96c975e9490d05a381951467eea5d",
+    "axioms": "'SigmaIbis.Trillion.mu' depends on axioms: [propext]\n"
+  },
+  "SigmaIbisC00": {
+    "sha256": "4411593fcfcabcf4c69ee70c0746ed2877b4dd7da4a8a3702fa2ea04e7e8e735",
+    "axioms": "'SigmaIbis.Trillion.cover331' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC01": {
+    "sha256": "5cab27d11a4214f42f955dfcd2f11717cb60f2097f0926eb855e707f4b1a0f1e",
+    "axioms": "'SigmaIbis.Trillion.cover1193' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC02": {
+    "sha256": "f94a590b759ab20408e742efc6254a55a61bcbc0045fc44ca829b4050e405c06",
+    "axioms": "'SigmaIbis.Trillion.cover2399' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC03": {
+    "sha256": "a65271aa68c780a7941874f184b905c927e598f3e686b926102d400beaf896de",
+    "axioms": "'SigmaIbis.Trillion.cover3467' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC04": {
+    "sha256": "b49bc54f5e0f909857db646a14c0ef72174f949e6bf1de075a29579d2cea2ce1",
+    "axioms": "'SigmaIbis.Trillion.cover4733' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC05": {
+    "sha256": "cc7d8d170ff6eaf5a34977a67068369f32194bc95ed70e32a7a627e39a47f66c",
+    "axioms": "'SigmaIbis.Trillion.cover5849' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC06": {
+    "sha256": "4f870929d53dc5c7113b1c60c812651c6e1b2d1955623bc62eb68fc26a081701",
+    "axioms": "'SigmaIbis.Trillion.cover7001' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC07": {
+    "sha256": "366c866ca51fd8b0ae5cd57a73a6caa9b87a0c671096797ac6ff2183e891c7d3",
+    "axioms": "'SigmaIbis.Trillion.cover8219' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC08": {
+    "sha256": "53bb85a45c4b97464aadcb323861064fb1db31bc4baa05948f4205282acf8043",
+    "axioms": "'SigmaIbis.Trillion.cover9377' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC09": {
+    "sha256": "ffb5e7ba4e0afa3a5e41c5d6318a0a9bddbcd3c8718a270cc43cf58d960415fb",
+    "axioms": "'SigmaIbis.Trillion.cover27581' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC10": {
+    "sha256": "39c74f74c9855f039fcbbc89ab3c4c962ac5d6005ac88026f8ef9b9e6986cc0d",
+    "axioms": "'SigmaIbis.Trillion.cover305411' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC11": {
+    "sha256": "8e8f4e54585ca29900a4a65a81b5e2634e66ed8d8cd19f432189d6b8cee2bf26",
+    "axioms": "'SigmaIbis.Trillion.cover5336717' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC12": {
+    "sha256": "209b0b4f1a5c7c42d7355fc7074223bba12dffa5febd6596582a2e112feca82e",
+    "axioms": "'SigmaIbis.Trillion.cover189340631' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC13": {
+    "sha256": "9b9cbebd7d0d628482cb26fab4ed51cb2778f8d9caec4eb3e7306ab83be1e7a3",
+    "axioms": "'SigmaIbis.Trillion.cover8787218411' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC14": {
+    "sha256": "bc70ebbb22a0c67e987c0883549c3eb4795f9275f221017931c13af1f55edf73",
+    "axioms": "'SigmaIbis.Trillion.cover1011773182751' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC15": {
+    "sha256": "27914b520e033cc5fb2c8c0cbb92e6528ecdc864dac7714c0fb77cb9e82d9592",
+    "axioms": "'SigmaIbis.Trillion.cover6238347916063121' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisC16": {
+    "sha256": "c0b940687f376983669539ce7cf5995753c44685db04aad0c376c9fbd59a98fe",
+    "axioms": "'SigmaIbis.Trillion.cover8237' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaIbisTrillionAll": {
+    "sha256": "54619ecb7deffc193a42b1a1900ae7f1704cb222646f23072438c0aa573be446",
+    "axioms": "'SigmaIbis.Trillion.verified' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+}
