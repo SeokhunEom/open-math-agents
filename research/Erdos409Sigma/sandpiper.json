@@ -1,0 +1,150 @@
+{
+  "SigmaSandpiperCheckAll": {
+    "sha256": "b7c3851492d893c9ac0f80fbee38df37df2822c389102fed593713e37eacf2d1",
+    "axioms": "'SigmaSandpiper.fast' depends on axioms: [propext]\n'SigmaSandpiper.fast_eq' depends on axioms: [propext, Quot.sound]\n'SigmaSandpiper.fast_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.Primes' depends on axioms: [propext]\n'SigmaSandpiper.head' depends on axioms: [propext]\n'SigmaSandpiper.empty' depends on axioms: [propext, Quot.sound]\n'SigmaSandpiper.factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.test' depends on axioms: [propext]\n'SigmaSandpiper.lucas' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.score' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.prime' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.of_prod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.list_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.listed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.sum_bound_list' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.Drops' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.Row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.OK' depends on axioms: [propext]\n'SigmaSandpiper.row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.barred' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.Tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.finish' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.push' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.Table' does not depend on any axioms\n'SigmaSandpiper.defaultCost' depends on axioms: [propext]\n'SigmaSandpiper.cost' does not depend on any axioms\n'SigmaSandpiper.rank' depends on axioms: [propext]\n'SigmaSandpiper.Bounded' does not depend on any axioms\n'SigmaSandpiper.limited' depends on axioms: [propext]\n'SigmaSandpiper.normal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.gap' depends on axioms: [propext]\n'SigmaSandpiper.clear' depends on axioms: [propext, Quot.sound]\n'SigmaSandpiper.Covers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.branch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.Verified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.root' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperAll": {
+    "sha256": "dcc70109e07e8391e52b592b620f3bda2c1048a6e78bfcbe2926ea0acbaa3d85",
+    "axioms": "'SigmaSandpiper.Heavy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.twice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.one_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.drop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.trim' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.trim_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.log_lo' depends on axioms: [propext]\n'SigmaSandpiper.budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.letter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.Hit' depends on axioms: [propext]\n'SigmaSandpiper.hits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.realize' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.span' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.many' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.Hit.size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperBalanced": {
+    "sha256": "3199bb7ef3e94014b920b878fd66f25fe678a70e579be0e665a675857e1a6ba8",
+    "axioms": "'SigmaSandpiper.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.self_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperOrbit": {
+    "sha256": "17ebe54f1c764814e734c642c3a218ba7eb9a4f2cc3a13defd96ace1aad8fb39",
+    "axioms": "'SigmaSandpiper.Many' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.consequence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.direct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.bounded_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperDirect": {
+    "sha256": "6f398a79971f1c5501aabe96116da7fd972fe9757903e3aadb5f06def7d5d946",
+    "axioms": "'SigmaSandpiper.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaSandpiper.trillion' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP00": {
+    "sha256": "917b414bedc21b9bad17109da9486924dd748708b1e062f5aad21a8bf7b666ff",
+    "axioms": "'SigmaSandpiper.Trillion.pr2659' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP01": {
+    "sha256": "3f733973eb3fb0eeec6a1e8419e0aa035238dab798f8255d1f472da766955322",
+    "axioms": "'SigmaSandpiper.Trillion.pr6361' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP02": {
+    "sha256": "fd9b17bc4d294c944b09e27718d6d8c1fa26e94f04aef4d9f12c6a52e3fc057f",
+    "axioms": "'SigmaSandpiper.Trillion.pr12457' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP03": {
+    "sha256": "914a670dc6a8cb55edc61bdc4bdef319bd45514d57e329e4aedab7e60e1182be",
+    "axioms": "'SigmaSandpiper.Trillion.pr23017' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP04": {
+    "sha256": "e301575436a653d5e26cfc04d46b3a92dc5aab45bad79f248852f76ff2feab0b",
+    "axioms": "'SigmaSandpiper.Trillion.pr45319' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP05": {
+    "sha256": "5671bd07d24ba58858b90f203f346d5c02af1bcdcc1573b8592782aa44f9ebfa",
+    "axioms": "'SigmaSandpiper.Trillion.pr96953' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP06": {
+    "sha256": "3ddaaf8182b86ac146dc76ae9a2c30e1db202288dc09c9255f9d27c3155578cb",
+    "axioms": "'SigmaSandpiper.Trillion.pr215393' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP07": {
+    "sha256": "86eebd9752239deb8dbfb956dd0db5dde2e8f9d8cb1377cebe229d4db53b736b",
+    "axioms": "'SigmaSandpiper.Trillion.pr482071' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP08": {
+    "sha256": "7a98d72c1cd3593798c6594134015571d80fbe647949ba02db394c6aa26fe18a",
+    "axioms": "'SigmaSandpiper.Trillion.pr1268053' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP09": {
+    "sha256": "a6f3b61654b0449d34705217b90bc732af943621f0e88b4af13b54b6579af886",
+    "axioms": "'SigmaSandpiper.Trillion.pr3882881' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP10": {
+    "sha256": "d86845a50130b0b05b524587fec01600b915f9b13dbf62cb88c028e34acfc925",
+    "axioms": "'SigmaSandpiper.Trillion.pr13715987' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP11": {
+    "sha256": "19df3e09fc2c719bc59e0ff76e3664b51d6452e57800f5440039905750a149c8",
+    "axioms": "'SigmaSandpiper.Trillion.pr64450843' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP12": {
+    "sha256": "10e6656ce86e428d617bd3fa57949b64ddbc38614360b425d0bb6659d3f4a3f3",
+    "axioms": "'SigmaSandpiper.Trillion.pr428195689' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP13": {
+    "sha256": "ad4120abcd77d9d931b953d0f46a478e8c54d29287b4bd9843f48bd224f4286e",
+    "axioms": "'SigmaSandpiper.Trillion.pr5027022703' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP14": {
+    "sha256": "8dd7558dcd19193e4155bbce7368f662176d081c0a2a6543a37d972afe4288ac",
+    "axioms": "'SigmaSandpiper.Trillion.pr156249262489' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP15": {
+    "sha256": "d73a4da1e472a5c8f2a29dc1d3d445929d8fefaf52f4e0e6864e00d3d34c3be6",
+    "axioms": "'SigmaSandpiper.Trillion.pr43303504547803' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperP16": {
+    "sha256": "4f1e0d3814d4356e34b92ba437fa1f8067954f5ec06839e60fadecd7c2a125a1",
+    "axioms": "'SigmaSandpiper.Trillion.pr9874520104525544254900316323' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperData": {
+    "sha256": "2fb458075d91f29f6a6df35a7e3a5568ef378f4a2b38c59109586d554d08776e",
+    "axioms": "'SigmaSandpiper.Trillion.mu' depends on axioms: [propext]\n"
+  },
+  "SigmaSandpiperC00": {
+    "sha256": "e157dfbf46a1af779fe4c49c9038789a702bc83d19a218954ccaef8485783eb3",
+    "axioms": "'SigmaSandpiper.Trillion.cover857' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC01": {
+    "sha256": "3e573a524b71d401f2e2277652330e50a056162d7f4071663b6d7be9e47c2b96",
+    "axioms": "'SigmaSandpiper.Trillion.cover2039' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC02": {
+    "sha256": "0656c0b86639cd1a27e5bb367cfae6da46966ee205876761c62d42ed1b0598e9",
+    "axioms": "'SigmaSandpiper.Trillion.cover3331' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC03": {
+    "sha256": "54b06efb022dfcb4369d69eaf91eb4872d4913bc531b18a355d284ca484bc12f",
+    "axioms": "'SigmaSandpiper.Trillion.cover4733' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC04": {
+    "sha256": "5e3bac6dcf2b48834450c1e01046ea5dbc083c82ad70f91a8c378af8ffa94758",
+    "axioms": "'SigmaSandpiper.Trillion.cover6211' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC05": {
+    "sha256": "a349c327932caa1bf606a41d47a083f8a5d22195978ff45e65ecc3a52c2c7e2d",
+    "axioms": "'SigmaSandpiper.Trillion.cover7621' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC06": {
+    "sha256": "c2214f44dad516257940059320403d6d19f649048fb1c8ed1bdcb7a25d36ebf3",
+    "axioms": "'SigmaSandpiper.Trillion.cover9049' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC07": {
+    "sha256": "97f6d9b59a0cb73fd6948d9fe120e1014b2b8f137b1c715265590e7b11e7f20b",
+    "axioms": "'SigmaSandpiper.Trillion.cover27581' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC08": {
+    "sha256": "5b104c378825f3f617bc01688071933751ad3eb9ea3f5334be4f19e8f994b491",
+    "axioms": "'SigmaSandpiper.Trillion.cover603791' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC09": {
+    "sha256": "616e80086e1151ea95803829343108781aedcb2441d6aad04b3ed06cc499fe8a",
+    "axioms": "'SigmaSandpiper.Trillion.cover30164711' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC10": {
+    "sha256": "f210ebd6e55c2b799131c151827b539dfd47e63e8f98810c4f72750e8a3f0fb2",
+    "axioms": "'SigmaSandpiper.Trillion.cover2555135831' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC11": {
+    "sha256": "75c8ae018195872ea07ffa6e4e93155652d885bb6fb12621bbd4eb4bade5d241",
+    "axioms": "'SigmaSandpiper.Trillion.cover1011773182751' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperC12": {
+    "sha256": "6542ccf4e1e57d19a26578a4891604f7f885d2f621222664d7f7715a5a67184d",
+    "axioms": "'SigmaSandpiper.Trillion.cover8237' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaSandpiperTrillionAll": {
+    "sha256": "b3ca18cf5d52a88abbff9db5485cff5782cc5effd701e83baa7f203c1b354782",
+    "axioms": "'SigmaSandpiper.Trillion.verified' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+}
