@@ -1,0 +1,3 @@
+'SigmaCrane.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrane.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCrane.separate_run' depends on axioms: [propext, Classical.choice, Quot.sound]
