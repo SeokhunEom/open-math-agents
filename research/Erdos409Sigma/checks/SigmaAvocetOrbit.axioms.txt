@@ -1,0 +1,3 @@
+'SigmaAvocet.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAvocet.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaAvocet.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
