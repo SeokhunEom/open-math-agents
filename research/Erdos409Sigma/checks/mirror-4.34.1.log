@@ -1,0 +1,6 @@
+SigmaMirrorAll.lean b707ef9551c7cd663676355ab7286abd40aad3247d2524df415cd6bfcf54ff50
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+125 axiom checks matched
+replaying SigmaMirrorAll
+kernel replay succeeded
