@@ -1,0 +1,59 @@
+'SigmaBittern.Same' does not depend on any axioms
+'SigmaBittern.Gaps' does not depend on any axioms
+'SigmaBittern.Often' does not depend on any axioms
+'SigmaBittern.Gaps.late' depends on axioms: [propext, Quot.sound]
+'SigmaBittern.Split' does not depend on any axioms
+'SigmaBittern.Code' does not depend on any axioms
+'SigmaBittern.Forward' does not depend on any axioms
+'SigmaBittern.shorter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.same_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.Permutes.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.Permutes.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.fixed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.fixed_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.Bounds' does not depend on any axioms
+'SigmaBittern.Law' does not depend on any axioms
+'SigmaBittern.Avoid' depends on axioms: [propext]
+'SigmaBittern.Shadow' depends on axioms: [propext, Quot.sound]
+'SigmaBittern.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.Step' depends on axioms: [propext, Quot.sound]
+'SigmaBittern.evaluate' depends on axioms: [propext, Quot.sound]
+'SigmaBittern.amount' depends on axioms: [propext]
+'SigmaBittern.center' depends on axioms: [propext, Quot.sound]
+'SigmaBittern.Centered' does not depend on any axioms
+'SigmaBittern.length' depends on axioms: [propext, Quot.sound]
+'SigmaBittern.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.Deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.Slope' does not depend on any axioms
+'SigmaBittern.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.Ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.cross' depends on axioms: [propext, Quot.sound]
+'SigmaBittern.Reads' does not depend on any axioms
+'SigmaBittern.Offset' does not depend on any axioms
+'SigmaBittern.adjusted' depends on axioms: [propext]
+'SigmaBittern.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.Powers' does not depend on any axioms
+'SigmaBittern.Periodic' does not depend on any axioms
+'SigmaBittern.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBittern.periodic' depends on axioms: [propext, Quot.sound]
+'SigmaBittern.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
