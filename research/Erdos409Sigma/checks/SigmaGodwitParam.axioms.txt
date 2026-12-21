@@ -1,0 +1,3 @@
+'SigmaGodwit.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGodwit.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGodwit.separate_run' depends on axioms: [propext, Classical.choice, Quot.sound]
