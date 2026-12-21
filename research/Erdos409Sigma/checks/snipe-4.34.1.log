@@ -1,0 +1,9 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+SigmaWingAll.lean a2303b530569162791444fdf28c7dd70eb1aef4a781bb4441f63b6ee4b2934a8
+207 axiom checks matched
+replaying SigmaWingAll
+SigmaSnipeAll.lean a33476a8f022d95cfd7b7858015965534febffbc1219257b976cf03617269473
+68 axiom checks matched
+replaying SigmaSnipeAll
+kernel replay succeeded
