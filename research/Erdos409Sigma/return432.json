@@ -1,0 +1,10 @@
+{
+  "SigmaShearwaterCore": {
+    "sha256": "27ba4533ec46d8b9cbea2d6121ed10b013b4d592f011c245fcfdf3f56a77a007",
+    "axioms": "'SigmaShearwater.ordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.equal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.choices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.chain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.cube' depends on axioms: [propext, Quot.sound]\n'SigmaShearwater.two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.return432' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SigmaShearwaterAll": {
+    "sha256": "e34f394959f321ac6d2e6d0f741747bfeb27a749a5fdeb96ce697e5089f70e0a",
+    "axioms": "'SigmaShearwater.matched' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.signed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SigmaShearwater.of_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+}

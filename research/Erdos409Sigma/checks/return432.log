@@ -1,0 +1,91 @@
+Source hashes checked for 916 modules, Lean 4.34.1
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release) d13f23b723b8a846827a245b89c10fc7d3f11612
+Built 50/916
+Built 100/916
+Built 150/916
+Built 200/916
+Built 250/916
+Built 300/916
+Built 350/916
+Built 400/916
+Built 450/916
+Built 500/916
+Built 550/916
+Built 600/916
+Built 650/916
+Built 700/916
+Built 750/916
+Built 800/916
+Built 850/916
+Built 900/916
+Built 916/916
+Kernel replay OK: OAI, 916 module(s)
+a8745d229069ccb0286fcd8a350aa55af8dcdda2331901986571cb20a8e0079c  SigmaVojtaAll.lean
+350e1024921ffbff8fec9445a199bd09b945e07c5f779bd18109ea45f21d73b5  SigmaVojtaContinuation.lean
+6860dc065c7f544daede69fabf8e02aa97b875b3597180d5b5dcff6ee7f39c10  SigmaArcAll.lean
+8e9e5dd8ff5380326e444865552b5da1314f3639d65b7f7688f46949b97321a8  SigmaVojtaOrbit.lean
+f2aa37cf104c19807a3ca2b5a79aa4b81725d45a74391f49ff5b96d45e581416  SigmaThreeMinAll.lean
+Kernel replay OK: SigmaVojtaAll, 1 module(s)
+Kernel replay OK: SigmaVojtaContinuation, 1 module(s)
+80da2bfb15c32be49d0726f67184e646126df10e6d7e1e92f95fb89ca9e624fe  SigmaUltralogAll.lean
+8dd3cc54eacfbc60f1d9e7c53c3b9e0cf54298daf4d16c839689de93afff9767  SigmaMovingAll.lean
+'SigmaMoving.narrow' does not depend on any axioms
+'SigmaMoving.medium' does not depend on any axioms
+'SigmaMoving.wide' does not depend on any axioms
+Kernel replay OK: SigmaArcAll, 1 module(s)
+Kernel replay OK: SigmaVojtaOrbit, 1 module(s)
+3436c19f893df741244acd89aa27453a9a872be12be740f95a74795682d5f388  SigmaProgressionAll.lean
+d2583810b3d97abf59d3e59525becb758e8a0ba35ca22219653c71a40953bd4b  SigmaUltralogAffineAll.lean
+'SigmaUltralog.Built.div' does not depend on any axioms
+Kernel replay OK: SigmaThreeMinAll, 1 module(s)
+Kernel replay OK: SigmaUltralogAll, 1 module(s)
+cfcc7574b53c8d438beb24c064d96d0d9ff6986f62d53fe01beaf6db1a6cd559  SigmaPairTarget.lean
+1cc66fe5e3ee84a945b9c8b4a00fb0dfd0641b562fe07d62d16766253b016b89  SigmaRankAll.lean
+Kernel replay OK: SigmaMovingAll, 1 module(s)
+Kernel replay OK: SigmaProgressionAll, 1 module(s)
+6306b4590e07ddde465cf60b6687e09d3b2e1ede0b4f3fcd5289afd360c2db62  SigmaSieveAll.lean
+873769d4d33eb38bc2a7e48f00355f1d18c34ed45f22fb9d07790f1f5cbe9c1d  SigmaTurningAll.lean
+'SigmaTurning.block_pos' does not depend on any axioms
+'SigmaTurning.span_ge' does not depend on any axioms
+Kernel replay OK: SigmaUltralogAffineAll, 1 module(s)
+Kernel replay OK: SigmaPairTarget, 1 module(s)
+92c5c0b10152ee12cf73e2b3b6fa8bc331edc4eda7afdef26172933e8d9c9049  SigmaSkewAll.lean
+388a4861491733e8416936748fa4569b989adacbded8205b297e31c416c88910  SigmaAtlasAll.lean
+Kernel replay OK: SigmaRankAll, 1 module(s)
+Kernel replay OK: SigmaSieveAll, 1 module(s)
+2fef3b531abe4a37c3d6ab90245f4a5993133904ccb69a769258c86e32596081  SigmaDriftAll.lean
+8b91c0f134bdbc9fd771bfe4dafa023d296d4db11ffac0998e111adf2870e1e7  SigmaDyadicAll.lean
+Kernel replay OK: SigmaTurningAll, 1 module(s)
+Kernel replay OK: SigmaSkewAll, 1 module(s)
+e2ffaf548884c4844e54bcd0633322ee31abb6a10e9ca814c69e373ec7dfa9a4  SigmaLatticeAll.lean
+d7c5f77a986b1deecbc3c18f14b2e39f1d10214fdcb86b08c66972ec556209c5  SigmaPolyGraphAll.lean
+Kernel replay OK: SigmaAtlasAll, 1 module(s)
+Kernel replay OK: SigmaDriftAll, 1 module(s)
+a8972426cf2d64871ff9e05b2ca6c3867590c22ea6e3fdf724620b2dba15254e  SigmaContinuationAll.lean
+Kernel replay OK: SigmaDyadicAll, 1 module(s)
+0ee2656e7e4aa1d660f262a55b0ef84df410adacba58fd2a2148875c5944d32c  SigmaRecurrencePure.lean
+Kernel replay OK: SigmaLatticeAll, 1 module(s)
+0bd8b4dbc94cb081a851e5fe4a4d675bb67816ee30fd6638c4d1c500a1fa3c2d  SigmaRigidPathsAll.lean
+Kernel replay OK: SigmaPolyGraphAll, 1 module(s)
+c7e56d190fb4ddff7edc219958659d7213ebb2d0ab32db2b6c019c595fc4b307  SigmaOarPaper.lean
+beaead4449ec62724ada0e239bff03c35c2aa3e3d90cc2f430c3aa3d7037fd50  SigmaShapeBoundsAll.lean
+Kernel replay OK: SigmaContinuationAll, 1 module(s)
+Kernel replay OK: SigmaRecurrencePure, 1 module(s)
+27ba4533ec46d8b9cbea2d6121ed10b013b4d592f011c245fcfdf3f56a77a007  SigmaShearwaterCore.lean
+fdaef683336412f201890d8dcf1a02d0eee56883a7b922254a03aa24b489e8c4  SigmaMossPaper.lean
+'SigmaMoss.cost_le' does not depend on any axioms
+Kernel replay OK: SigmaRigidPathsAll, 1 module(s)
+Kernel replay OK: SigmaOarPaper, 1 module(s)
+4a4cc935798e151eaca3676763595ddd4a0102d3314decfc2371148861be9b57  SigmaMossListPaper.lean
+Kernel replay OK: SigmaShapeBoundsAll, 1 module(s)
+Kernel replay OK: SigmaShearwaterCore, 1 module(s)
+Kernel replay OK: SigmaMossPaper, 1 module(s)
+805d8b6afcaca56b9e7443c0b8af521a9fcf548b7116283449a7f0b93c6997f9  SigmaWillowPaper.lean
+Kernel replay OK: SigmaMossListPaper, 1 module(s)
+b3a7600fd3610b9a5786590aa3697357c08c10db969b5c9d64e553a9932726c9  SigmaWillowListPaper.lean
+e34f394959f321ac6d2e6d0f741747bfeb27a749a5fdeb96ce697e5089f70e0a  SigmaShearwaterAll.lean
+Kernel replay OK: SigmaWillowListPaper, 1 module(s)
+Kernel replay OK: SigmaShearwaterAll, 1 module(s)
+Kernel replay OK: SigmaWillowPaper, 1 module(s)
+Checked all 30 selected applications.
+1490 axiom reports
