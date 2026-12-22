@@ -1,0 +1,3 @@
+'SigmaDove.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDove.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaDove.separate_run' depends on axioms: [propext, Classical.choice, Quot.sound]
