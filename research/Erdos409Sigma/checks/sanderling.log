@@ -1,0 +1,112 @@
+Source hashes checked for 916 modules, Lean 4.34.1
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release) d13f23b723b8a846827a245b89c10fc7d3f11612
+Built 50/916
+Built 100/916
+Built 150/916
+Built 200/916
+Built 250/916
+Built 300/916
+Built 350/916
+Built 400/916
+Built 450/916
+Built 500/916
+Built 550/916
+Built 600/916
+Built 650/916
+Built 700/916
+Built 750/916
+Built 800/916
+Built 850/916
+Built 900/916
+Built 916/916
+Kernel replay OK: OAI, 916 module(s)
+Kernel replay OK: SigmaLatticeAll, 1 module(s)
+Kernel replay OK: SigmaParulaAll, 1 module(s)
+Kernel replay OK: SigmaQuarticLocal, 1 module(s)
+Kernel replay OK: SigmaArcAll, 1 module(s)
+Kernel replay OK: SigmaMovingAll, 1 module(s)
+Kernel replay OK: SigmaTurningAll, 1 module(s)
+Kernel replay OK: SigmaQuarticSpecializationAll, 1 module(s)
+Kernel replay OK: SigmaIntegralPathsAll, 1 module(s)
+Kernel replay OK: SigmaInletPaper, 1 module(s)
+Kernel replay OK: SigmaSmallStepsAll, 1 module(s)
+Kernel replay OK: SigmaQuarticPlaceAll, 1 module(s)
+Kernel replay OK: SigmaLocalShapeAll, 1 module(s)
+Kernel replay OK: SigmaQuarticUniformAll, 1 module(s)
+Kernel replay OK: SigmaSafeSamplesAll, 1 module(s)
+Kernel replay OK: SigmaTranslatedAll, 1 module(s)
+Kernel replay OK: SigmaLinnetAll, 1 module(s)
+Kernel replay OK: SigmaLongPathsAll, 1 module(s)
+Kernel replay OK: SigmaVojtaAll, 1 module(s)
+Kernel replay OK: SigmaLastRowsAll, 1 module(s)
+Kernel replay OK: SigmaShiftsAll, 1 module(s)
+Kernel replay OK: SigmaAffineSize, 1 module(s)
+Kernel replay OK: SigmaLocalLiftAll, 1 module(s)
+Kernel replay OK: SigmaAffineDigits, 1 module(s)
+Kernel replay OK: SigmaShortStartAll, 1 module(s)
+Kernel replay OK: SigmaAffineCubic, 1 module(s)
+Kernel replay OK: SigmaQuarticAll, 1 module(s)
+Kernel replay OK: SigmaAffineRoot, 1 module(s)
+Kernel replay OK: SigmaHazelPaper, 1 module(s)
+Kernel replay OK: SigmaAffineTable, 1 module(s)
+Kernel replay OK: SigmaAffineEstimate, 1 module(s)
+Kernel replay OK: SigmaHollyPaper, 1 module(s)
+Kernel replay OK: SigmaFernPaper, 1 module(s)
+Kernel replay OK: SigmaAffinePencil, 1 module(s)
+Kernel replay OK: SigmaAffineChange, 1 module(s)
+Kernel replay OK: SigmaCypressPaper, 1 module(s)
+Kernel replay OK: SigmaAffineChart, 1 module(s)
+Kernel replay OK: SigmaIvyPaper, 1 module(s)
+Kernel replay OK: SigmaPetrelPaper, 1 module(s)
+Kernel replay OK: SigmaAffineValues, 1 module(s)
+Kernel replay OK: SigmaGannetPaper, 1 module(s)
+Kernel replay OK: SigmaAffineModulus, 1 module(s)
+Kernel replay OK: SigmaAffineExact, 1 module(s)
+Kernel replay OK: SigmaFulmarPaper, 1 module(s)
+Kernel replay OK: SigmaKittiwakePaper, 1 module(s)
+Kernel replay OK: SigmaAffineWitness, 1 module(s)
+Kernel replay OK: SigmaAffineMargin, 1 module(s)
+Kernel replay OK: SigmaLoftAll, 1 module(s)
+Kernel replay OK: SigmaAffineTransport, 1 module(s)
+Kernel replay OK: SigmaRedpollAll, 1 module(s)
+Kernel replay OK: SigmaAffineIdentity, 1 module(s)
+Kernel replay OK: SigmaAlbatrossAll, 1 module(s)
+Kernel replay OK: SigmaAnhingaAll, 1 module(s)
+Kernel replay OK: SigmaAffineRational, 1 module(s)
+Kernel replay OK: SigmaAffineMatching, 1 module(s)
+Kernel replay OK: SigmaQuarticSourceAll, 1 module(s)
+Kernel replay OK: SigmaQuarticSumAll, 1 module(s)
+Kernel replay OK: SigmaAffinePositive, 1 module(s)
+Kernel replay OK: SigmaAffineDegrees, 1 module(s)
+Kernel replay OK: SigmaQuarticGrowthAll, 1 module(s)
+Kernel replay OK: SigmaQuarticHeightAll, 1 module(s)
+Kernel replay OK: SigmaDyadicAll, 1 module(s)
+Kernel replay OK: SigmaTwinStep, 1 module(s)
+Kernel replay OK: SigmaQuarticTheorem, 1 module(s)
+Kernel replay OK: SigmaTwinSquare, 1 module(s)
+Kernel replay OK: SigmaTwinFrobenius, 1 module(s)
+Kernel replay OK: SigmaTwinReduction, 1 module(s)
+Kernel replay OK: SigmaTwinAffine, 1 module(s)
+Kernel replay OK: SigmaTwinLift, 1 module(s)
+Kernel replay OK: SigmaTwinSeparate, 1 module(s)
+Kernel replay OK: SigmaTwinBound, 1 module(s)
+Kernel replay OK: SigmaTwinColumns, 1 module(s)
+Kernel replay OK: SigmaTwinTwo, 1 module(s)
+Kernel replay OK: SigmaTwinCoefficients, 1 module(s)
+Kernel replay OK: SigmaTwinRead, 1 module(s)
+Kernel replay OK: SigmaTwinUnits, 1 module(s)
+Kernel replay OK: SigmaTwinGraphs, 1 module(s)
+Kernel replay OK: SigmaTwinVisits, 1 module(s)
+Kernel replay OK: SigmaTwinLength, 1 module(s)
+Kernel replay OK: SigmaAffineLinear, 1 module(s)
+Kernel replay OK: SigmaAffineExclude, 1 module(s)
+Kernel replay OK: SigmaAffineSamples, 1 module(s)
+Kernel replay OK: SigmaAffinePath, 1 module(s)
+Kernel replay OK: SigmaAffineConstant, 1 module(s)
+Kernel replay OK: SigmaAffineDouble, 1 module(s)
+Kernel replay OK: SigmaAffineLength, 1 module(s)
+Kernel replay OK: SigmaAffinePrime, 1 module(s)
+Kernel replay OK: SigmaRazorbillAll, 1 module(s)
+Kernel replay OK: SigmaPhalaropeAll, 1 module(s)
+Kernel replay OK: SigmaQuarticBandAll, 1 module(s)
+Checked all 89 selected applications.
