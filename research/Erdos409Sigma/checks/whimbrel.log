@@ -1,3 +1,4 @@
+Checking 2608 applications including 76 new axiom reports
 Source hashes checked for 916 modules, Lean 4.34.1
 Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release) d13f23b723b8a846827a245b89c10fc7d3f11612
 Built 50/916
@@ -20,29 +21,22 @@ Built 850/916
 Built 900/916
 Built 916/916
 Kernel replay OK: OAI, 916 module(s)
-596d66fce0fc1a079091dee482879901b15739ce103ae88074294a63c6f8147e SigmaSpokeAll.lean 92 axiom reports matched
-Kernel replay OK: SigmaSpokeAll, 1 module(s)
-db73f5c18cd1aa4751cd8d9b1e13e3e0e03dfebb370e0eeb38e1d344ded890d2 SigmaSpokeProof.lean 3 axiom reports matched
-Kernel replay OK: SigmaSpokeProof, 1 module(s)
-c3f0f9213d80609d3263f237b7d0e5205da20841571ac685e96108268178b632 SigmaAxleTools.lean 7 axiom reports matched
-Kernel replay OK: SigmaAxleTools, 1 module(s)
-1002b2ee649e8dbf5666ac0c5b4f44551b6483ce133c8edd3c6bde49bfa31131 SigmaAxleAll.lean 57 axiom reports matched
-Kernel replay OK: SigmaAxleAll, 1 module(s)
-d0724905b0b1a05e96aae4d9608806b717e1bbef3e12a502e9eec1fef8aa019f SigmaDipperAll.lean 36 axiom reports matched
-Kernel replay OK: SigmaDipperAll, 1 module(s)
-1a48843b8acb346d355ef5789aa5352b95af7d34bce28671db8d9087771217e1 SigmaTealAll.lean 56 axiom reports matched
-Kernel replay OK: SigmaTealAll, 1 module(s)
-b82a67f676ebe3657843f982b5a1599a7f7c6596ff441e1493d1ae3f32b7003c SigmaSoraAll.lean 20 axiom reports matched
-Kernel replay OK: SigmaSoraAll, 1 module(s)
-d1018c227bae52128967931c1ee47f9b47f43658219c97a8e258bcde15480cb0 SigmaEiderAll.lean 36 axiom reports matched
-Kernel replay OK: SigmaEiderAll, 1 module(s)
-b84b6e2b1241e9635783d75636061f1e3c834e93633a2094c804683ed7c74521 SigmaAvocetAll.lean 86 axiom reports matched
-Kernel replay OK: SigmaAvocetAll, 1 module(s)
-363fbed6f81568c40a3d8460cee61a6ee4eeea3c07f12981cd41942df3cdb0ca SigmaAvocetOrbit.lean 3 axiom reports matched
-Kernel replay OK: SigmaAvocetOrbit, 1 module(s)
-3e84d5f8757f4862104445e701a5a28b0922ce93ed1831cd11504ebf9729845b SigmaWhimbrelAll.lean 12 axiom reports matched
-Kernel replay OK: SigmaWhimbrelAll, 1 module(s)
-057c0faaa4ad46f7f5483696e54cb7b1c32299053d9d0fea98ccfeffe4b57672 SigmaWhimbrelDegree.lean 23 axiom reports matched
-Kernel replay OK: SigmaWhimbrelDegree, 1 module(s)
-2cb315708bd02f5666840be244e87b229b8998e4da783f9fc090f68d1fdd3e0c SigmaWhimbrelParam.lean 3 axiom reports matched
-Kernel replay OK: SigmaWhimbrelParam, 1 module(s)
+200 application modules replayed
+400 application modules replayed
+600 application modules replayed
+800 application modules replayed
+1000 application modules replayed
+1200 application modules replayed
+1400 application modules replayed
+1600 application modules replayed
+1800 application modules replayed
+2000 application modules replayed
+2200 application modules replayed
+2400 application modules replayed
+Kernel replay OK: SigmaEstuaryAll, 1 module(s)
+Kernel replay OK: SigmaLagoonAll, 1 module(s)
+Kernel replay OK: SigmaMarshAll, 1 module(s)
+2600 application modules replayed
+Kernel replay OK: SigmaSoundingAll, 1 module(s)
+Kernel replay OK: SigmaFrithAll, 1 module(s)
+Checked all 2608 selected applications.
