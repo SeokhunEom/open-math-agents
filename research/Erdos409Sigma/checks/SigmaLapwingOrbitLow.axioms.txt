@@ -1,0 +1,2 @@
+'SigmaLapwing.Low.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaLapwing.Low.direct' depends on axioms: [propext, Classical.choice, Quot.sound]

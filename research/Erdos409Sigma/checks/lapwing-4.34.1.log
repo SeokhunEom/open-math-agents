@@ -1,0 +1,27 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+SigmaExtensionAll.lean b78068414f896758dc4256241ad6533eff9f4be176ac842cf849512186294596
+70 axiom checks matched
+replaying SigmaExtensionAll
+SigmaPloverPaper.lean a08b50bd65e591fe567802a52ce5039d597cd936eeb90afe530f5fa47991fbdb
+11 axiom checks matched
+replaying SigmaPloverPaper
+SigmaOuzelPaper.lean f4e88489777b5d4f6bdbc99435454072e31c15ac3f804c78393a2078964f9fb2
+45 axiom checks matched
+replaying SigmaOuzelPaper
+SigmaAukPaper.lean 1f3fe4b7e26683db6c90ab5650ab531ee51a1ab253377d990ed6d514ec8f42de
+11 axiom checks matched
+replaying SigmaAukPaper
+SigmaPuffinPaper.lean 1faa479df4aff051697f4f0a3fd75d8fe4b88b08298cb5200157d13980c2c711
+25 axiom checks matched
+replaying SigmaPuffinPaper
+SigmaTernPaper.lean aa59e7a58752768ec4ef22d04434a245da7f4eb7689ae081c29653c93492df30
+42 axiom checks matched
+replaying SigmaTernPaper
+SigmaGullPaper.lean aa96016882aec5a00fbb9d39dc0f6361c751866fae69546387d48952c78cf174
+34 axiom checks matched
+replaying SigmaGullPaper
+SigmaLapwingAll.lean 1f79e53e1d6ecf25815d21c6827b1cd00f81a99f2341da2a4118d33d6e877569
+26 axiom checks matched
+replaying SigmaLapwingAll
+kernel replay succeeded

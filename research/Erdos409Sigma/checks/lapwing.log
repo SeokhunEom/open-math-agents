@@ -1,0 +1,38 @@
+Checking 2466 applications including 28 new axiom reports
+Source hashes checked for 916 modules, Lean 4.34.1
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release) d13f23b723b8a846827a245b89c10fc7d3f11612
+Built 50/916
+Built 100/916
+Built 150/916
+Built 200/916
+Built 250/916
+Built 300/916
+Built 350/916
+Built 400/916
+Built 450/916
+Built 500/916
+Built 550/916
+Built 600/916
+Built 650/916
+Built 700/916
+Built 750/916
+Built 800/916
+Built 850/916
+Built 900/916
+Built 916/916
+Kernel replay OK: OAI, 916 module(s)
+200 application modules replayed
+400 application modules replayed
+600 application modules replayed
+800 application modules replayed
+1000 application modules replayed
+Kernel replay OK: SigmaLapwingAll, 1 module(s)
+1200 application modules replayed
+1400 application modules replayed
+1600 application modules replayed
+1800 application modules replayed
+2000 application modules replayed
+2200 application modules replayed
+2400 application modules replayed
+Kernel replay OK: SigmaLapwingOrbitLow, 1 module(s)
+Checked all 2466 selected applications.
