@@ -1,0 +1,18 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+SigmaParulaAll.lean c43f4ada14610c9ff45722f1a3a9817e6386efd22b60c52f9eb1e24bebeb15b9
+122 axiom checks matched
+replaying SigmaParulaAll
+SigmaQuarticLocal.lean dcdadb2f6bcfc8862be6afcf68aaab9e4dcff39098621ef5b0048024128bbf6a
+216 axiom checks matched
+replaying SigmaQuarticLocal
+SigmaQuarticSpecializationAll.lean f294e09d3d665f61b93dc51e706252665c7e543e2b8c6316b5d8c6754ed65f1f
+16 axiom checks matched
+replaying SigmaQuarticSpecializationAll
+SigmaQuarticPlaceAll.lean 528328b5185f84622e5baa13c819cd20be084767d529c0fb68c47fb45bba23f9
+66 axiom checks matched
+replaying SigmaQuarticPlaceAll
+SigmaQuarticUniformAll.lean b4319086b633eb9958e18a215caa1c8ae55648273ec0f16e9959e2bac0b100f2
+44 axiom checks matched
+replaying SigmaQuarticUniformAll
+kernel replay succeeded
