@@ -1,0 +1,7 @@
+'SigmaHeadland.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeadland.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeadland.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeadland.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeadland.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeadland.represent_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHeadland.represent' depends on axioms: [propext, Classical.choice, Quot.sound]

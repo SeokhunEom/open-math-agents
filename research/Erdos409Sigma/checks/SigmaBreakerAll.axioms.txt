@@ -1,0 +1,8 @@
+'SigmaBreaker.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreaker.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreaker.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreaker.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreaker.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreaker.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreaker.closed_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreaker.closed' depends on axioms: [propext, Classical.choice, Quot.sound]

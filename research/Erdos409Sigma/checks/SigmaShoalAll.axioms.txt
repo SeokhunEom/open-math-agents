@@ -1,0 +1,8 @@
+'SigmaShoal.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoal.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoal.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoal.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoal.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoal.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoal.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoal.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]

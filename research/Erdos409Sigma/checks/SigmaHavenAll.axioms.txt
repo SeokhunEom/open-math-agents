@@ -1,0 +1,5 @@
+'SigmaHaven.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHaven.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHaven.beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHaven.unlisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHaven.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
