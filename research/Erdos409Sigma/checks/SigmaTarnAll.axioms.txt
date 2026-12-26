@@ -1,0 +1,3 @@
+'SigmaTarn.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTarn.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaTarn.projected' depends on axioms: [propext, Classical.choice, Quot.sound]

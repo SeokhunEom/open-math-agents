@@ -1,0 +1,3 @@
+'SigmaRoadstead.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoadstead.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRoadstead.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

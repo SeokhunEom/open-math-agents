@@ -1,0 +1,4 @@
+'SigmaBreakwater.Universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreakwater.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreakwater.row_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaBreakwater.dependent' depends on axioms: [propext, Classical.choice, Quot.sound]

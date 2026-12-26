@@ -1,0 +1,7 @@
+'SigmaInletWide.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaInletWide.readable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaInletWide.broad_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaInletWide.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaInletWide.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaInletWide.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaInletWide.right' depends on axioms: [propext, Classical.choice, Quot.sound]

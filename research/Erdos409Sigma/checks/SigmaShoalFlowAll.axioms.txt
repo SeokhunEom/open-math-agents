@@ -1,0 +1,5 @@
+'SigmaShoalFlow.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoalFlow.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoalFlow.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoalFlow.represent_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShoalFlow.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
