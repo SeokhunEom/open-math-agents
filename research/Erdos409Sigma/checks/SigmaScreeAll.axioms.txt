@@ -1,0 +1,6 @@
+'SigmaScree.marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScree.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScree.patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScree.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScree.patch_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaScree.separate' depends on axioms: [propext, Classical.choice, Quot.sound]

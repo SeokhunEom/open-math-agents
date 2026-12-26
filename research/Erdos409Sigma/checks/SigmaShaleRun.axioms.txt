@@ -1,0 +1,13 @@
+'SigmaHolm.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.Run.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.Run.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.Run.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.Run.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.Run.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.append' does not depend on any axioms
+'SigmaHolm.preserves' does not depend on any axioms
+'SigmaHolm.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.Run.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.Run.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHolm.Run.current' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SigmaShale.RealGuards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

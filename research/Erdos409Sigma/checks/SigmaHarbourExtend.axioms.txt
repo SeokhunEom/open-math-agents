@@ -1,0 +1,5 @@
+'SigmaHarbourPacket.supplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbourPacket.nested' depends on axioms: [propext]
+'SigmaHarbourPacket.inside' depends on axioms: [propext]
+'SigmaHarbourPacket.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbourPacket.extend_of' depends on axioms: [propext, Classical.choice, Quot.sound]

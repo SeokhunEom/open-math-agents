@@ -1,0 +1,3 @@
+'SigmaShale.Window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.rough' depends on axioms: [propext, Classical.choice, Quot.sound]

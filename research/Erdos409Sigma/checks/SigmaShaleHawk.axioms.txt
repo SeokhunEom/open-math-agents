@@ -1,0 +1,7 @@
+'SigmaShale.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.two' depends on axioms: [propext, Classical.choice, Quot.sound]

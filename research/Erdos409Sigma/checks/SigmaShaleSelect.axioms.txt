@@ -1,0 +1,5 @@
+'SigmaShale.guess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.thrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaShale.shorter' depends on axioms: [propext, Classical.choice, Quot.sound]

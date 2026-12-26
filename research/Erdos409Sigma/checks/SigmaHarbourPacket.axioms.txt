@@ -1,0 +1,4 @@
+'SigmaHarbourPacket.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbourPacket.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbourPacket.next_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbourPacket.Round' depends on axioms: [propext, Classical.choice, Quot.sound]

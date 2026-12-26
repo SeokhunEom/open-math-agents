@@ -1,0 +1,2 @@
+'SigmaCairn.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaCairn.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
