@@ -1,0 +1,7 @@
+'SigmaGroin.Around' depends on axioms: [propext]
+'SigmaGroin.around' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.Around.shift' depends on axioms: [propext, Quot.sound]
+'SigmaGroin.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.possible' depends on axioms: [propext, Classical.choice, Quot.sound]

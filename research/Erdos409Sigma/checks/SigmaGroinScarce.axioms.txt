@@ -1,0 +1,6 @@
+'SigmaGroin.Covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.scarce_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.scarce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.missing' depends on axioms: [propext, Classical.choice, Quot.sound]

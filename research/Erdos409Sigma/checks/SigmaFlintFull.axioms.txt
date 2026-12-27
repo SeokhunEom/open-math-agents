@@ -1,0 +1,8 @@
+'SigmaFlint.Transition.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.earns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.full_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.forward' depends on axioms: [propext, Classical.choice, Quot.sound]

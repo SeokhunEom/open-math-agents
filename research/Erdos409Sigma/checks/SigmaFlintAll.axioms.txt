@@ -1,0 +1,7 @@
+'SigmaFlint.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.coprime_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.clash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.critical' depends on axioms: [propext, Classical.choice, Quot.sound]

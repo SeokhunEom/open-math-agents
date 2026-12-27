@@ -1,0 +1,7 @@
+'SigmaGroin.Kind' does not depend on any axioms
+'SigmaGroin.State' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.Recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.recurring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.Obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.above' depends on axioms: [propext, Classical.choice, Quot.sound]

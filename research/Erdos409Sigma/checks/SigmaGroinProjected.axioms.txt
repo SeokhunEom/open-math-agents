@@ -1,0 +1,11 @@
+'SigmaGroin.location' does not depend on any axioms
+'SigmaGroin.next' does not depend on any axioms
+'SigmaGroin.Region' depends on axioms: [propext]
+'SigmaGroin.Nearby' depends on axioms: [propext, Quot.sound]
+'SigmaGroin.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.Nearby.cap' depends on axioms: [propext, Quot.sound]
+'SigmaGroin.Nearby.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.Site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.Point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

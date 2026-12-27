@@ -1,0 +1,3 @@
+'SigmaMooring.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaMooring.scarce_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaMooring.scarce' depends on axioms: [propext, Classical.choice, Quot.sound]

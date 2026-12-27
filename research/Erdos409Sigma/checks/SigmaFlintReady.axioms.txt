@@ -1,0 +1,2 @@
+'SigmaFlint.Ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Mixed.mk' depends on axioms: [propext, Classical.choice, Quot.sound]

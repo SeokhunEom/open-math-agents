@@ -1,0 +1,6 @@
+'SigmaHarbour.Sequence.rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbour.Sequence.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbour.Sequence.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbour.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbour.Bundle.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaHarbour.bundle_of' depends on axioms: [propext, Classical.choice, Quot.sound]

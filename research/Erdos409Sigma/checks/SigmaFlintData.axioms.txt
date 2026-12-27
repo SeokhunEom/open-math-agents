@@ -1,0 +1,8 @@
+'SigmaFlint.Transition.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.to_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.qnz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.anz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.cnz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaFlint.Transition.large' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SigmaGroin.Lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.plain_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.fourth_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGroin.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
